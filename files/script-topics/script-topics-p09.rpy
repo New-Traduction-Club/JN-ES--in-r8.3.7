@@ -3477,7 +3477,7 @@ translate spanish talk_daily_joke_d7927131:
 translate spanish talk_daily_joke_64cdc1a2:
 
     # n 1fcsaj "A-{w=0.2}hem!"
-    n 1fcsaj "¡E-{w=0.2}jem!"
+    n 1fcsaj "¡E-{w=0.2}Ejem!"
 
 # game/scripttopics.rpy:10656
 translate spanish talk_daily_joke_425be775:

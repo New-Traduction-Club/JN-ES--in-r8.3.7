@@ -2847,7 +2847,7 @@ translate spanish holiday_christmas_eve_bd19cdc3:
 translate spanish holiday_christmas_eve_3f6b7dc6:
 
     # n 1fcsbglsbr "...I{w=0.2}-I'm just not stuck in the {i}Christmas past{/i},{w=0.2} that's all!{w=0.75}{nw}"
-    n 1fcsbglsbr "E{w=0.2}-s que no estoy anclada en las Navidades pasadas,{w=0.2} ¡eso es todo!{w=0.75}{nw}"
+    n 1fcsbglsbr "E{w=0.2}-Es que no estoy anclada en las Navidades pasadas,{w=0.2} ¡eso es todo!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4503
 translate spanish holiday_christmas_eve_436106bb:

@@ -2336,7 +2336,7 @@ translate spanish greeting_morning_starshine_40124f6c:
 translate spanish greeting_morning_starshine_c6d29e8d:
 
     # n 4ccsajlsbr "A-{w=0.2}hem!"
-    n 4ccsajlsbr "¡E-{w=0.2}jem!"
+    n 4ccsajlsbr "¡E-{w=0.2}Ejem!"
 
 # game/scriptgreetings.rpy:2527
 translate spanish greeting_morning_starshine_8ead4aba:
@@ -2588,7 +2588,7 @@ translate spanish greeting_morning_german_65289c88:
 translate spanish greeting_morning_german_4637bfab:
 
     # n 7fcsaw "A-{w=0.2}hem."
-    n 7fcsaw "E-{w=0.2}jem."
+    n 7fcsaw "E-{w=0.2}Ejem."
 
 # game/scriptgreetings.rpy:2651
 translate spanish greeting_morning_german_f1d71355:

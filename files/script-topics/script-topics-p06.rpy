@@ -603,7 +603,7 @@ translate spanish talk_skateboarding_b038b7c9:
 translate spanish talk_skateboarding_6d75ffec:
 
     # extend 1fchbg " I probably still have it around here somewhere too!{w=0.75}{nw}"
-    extend 1fchbg " ¡Seguro que todavía lo tengo por aquí en algún lado!{w=0.75}{nw}"
+    extend 1fchbg " ¡seguro que todavía lo tengo por aquí en algún lado!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:6445
 translate spanish talk_skateboarding_5b93b0c1:
@@ -1371,7 +1371,7 @@ translate spanish talk_windup_subscriptions_6ca6f295:
 translate spanish talk_windup_subscriptions_c41ceeb0:
 
     # extend 2flrsl " but what's up with everyone and their {i}dog{/i} trying to sign you up?!"
-    extend 2flrsl " ¡¿Pero por qué todo quisqui intenta que te suscribas?!"
+    extend 2flrsl " ¡¿pero por qué todo quisqui intenta que te suscribas?!"
 
 # game/scripttopics.rpy:6664
 translate spanish talk_windup_subscriptions_49f3c9f5:
