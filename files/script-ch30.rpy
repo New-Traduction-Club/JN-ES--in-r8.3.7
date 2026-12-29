@@ -52,7 +52,7 @@ translate spanish try_force_quit_ea5b1917:
 translate spanish try_force_quit_91edbc90:
 
     # extend 2fcsupsbr " I don't even get a 'goodbye' now?"
-    extend 2fcsupsbr " ¿Ya ni siquiera me merezco un «adiós»?"
+    extend 2fcsupsbr " ¿Ya ni siquiera me merezco un 'adiós'?"
 
 # game/scriptch30.rpy:883
 translate spanish try_force_quit_faafa34b:

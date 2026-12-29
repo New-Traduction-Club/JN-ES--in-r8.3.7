@@ -400,7 +400,7 @@ translate spanish joke_upset_cat_fa5f1f4f:
 translate spanish joke_upset_cat_d17fbad0:
 
     # extend 1fwlbg " for the exit!"
-    extend ""
+    extend 1fwlbg " ¡Y sale por patas!"
 
 # game/scriptjokes.rpy:802
 translate spanish joke_cute_chicks_ae295907:
@@ -2158,13 +2158,13 @@ translate spanish joke_action_figures_d71c8d65:
 translate spanish joke_action_figures_c4e2464d:
 
     # n 1fcsflsbr "...{i}Action{/i}{w=0.75}{nw}"
-    n 1fcsflsbr "Las figuras de... acción.{w=0.75}{nw}"
+    n 1fcsflsbr "Las figuras de...{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1277
 translate spanish joke_action_figures_3b06e593:
 
     # extend 1fsqflsbr " figures."
-    extend ""
+    extend 1fsqflsbr " ¡acción!"
 
 # game/scriptjokes.rpy:1282
 translate spanish joke_befriending_sharks_c888a5a7:
@@ -3832,13 +3832,13 @@ translate spanish joke_sting_operation_243b9bf0:
 translate spanish joke_sting_operation_2978487e:
 
     # extend 1fsqbg " {i}sting{/i}{w=0.75}{nw}"
-    extend 1fsqbg " operación aguijón!{w=0.75}{nw}"
+    extend 1fsqbg " operación{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1675
 translate spanish joke_sting_operation_a72e4720:
 
     # extend 1fchgn " operation!"
-    extend ""
+    extend 1fchgn " aguijón!"
 
 # game/scriptjokes.rpy:1680
 translate spanish joke_sculptors_steak_marbled_9cf1c2c2:

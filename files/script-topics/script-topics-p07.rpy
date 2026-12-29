@@ -999,7 +999,7 @@ translate spanish talk_maintaining_proper_hygiene_688e6195:
 translate spanish talk_maintaining_proper_hygiene_55306699:
 
     # extend 1fcsbg " 'I deserve to feel and look good too.'."
-    extend 1fcsbg " «Yo también me merezco sentirme y verme bien»."
+    extend 1fcsbg " 'Yo también me merezco sentirme y verme bien'."
 
 # game/scripttopics.rpy:7650
 translate spanish talk_maintaining_proper_hygiene_d1d84c52:
@@ -3069,7 +3069,7 @@ translate spanish talk_how_to_make_friends_cbd54c35:
 translate spanish talk_how_to_make_friends_9b08ed8d:
 
     # n 2fsrbo "Someone being a 'friend' is {i}no{/i} excuse for them to act like a jerk whenever they want {w=0.1}-{w=0.5}{nw}"
-    n 2fsrbo "Que alguien sea un «amigo» no es excusa para que se comporte como un capullo siempre que le apetezca...{w=0.5}{nw}"
+    n 2fsrbo "Que alguien sea un 'amigo' no es excusa para que se comporte como un capullo siempre que le apetezca...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:8186
 translate spanish talk_how_to_make_friends_29d59688:
