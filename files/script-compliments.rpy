@@ -1036,7 +1036,7 @@ translate spanish compliment_cute_e6cf630c:
 translate spanish compliment_cute_bd7a8fdb:
 
     # n 1fsqpuf "...{w=0.3}'cute.'"
-    n 1fsqpuf "...{w=0.3}'mona'."
+    n 1fsqpuf "{w=0.3}'mona'."
 
 # game/scriptcompliments.rpy:359
 translate spanish compliment_cute_1f553e5c:

@@ -496,7 +496,7 @@ translate spanish joke_tallest_building_f6c57e0b:
 translate spanish joke_tallest_building_6d0e5f7c:
 
     # n 1fchbg "...Because they have the most {i}stories{/i}!"
-    n 1fchbg "¡Porque tienen un montón de historias!"
+    n 1fchbg "¡Porque tienen un montón de plantas!"
 
 # game/scriptjokes.rpy:830
 translate spanish joke_baking_baseball_e974824f:

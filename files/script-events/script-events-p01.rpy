@@ -2626,7 +2626,7 @@ translate spanish event_warm_package_bb2cf764_2:
 translate spanish event_warm_package_202b95c9:
 
     # n "...Doesn't matter.{w=0.75} Too cold to question it.{w=1} Now where did they leave the kettle last time..."
-    n "Da igual.{w=0.75} Hace demasiado frío para preguntárselo.{w=1} A ver dónde dejaron el hervidor la última vez..."
+    n "Da igual.{w=0.75} Hace demasiado frío para ponerse a preguntar.{w=1} A ver dónde dejaron el hervidor la última vez..."
 
 # game/scriptevents.rpy:1961
 translate spanish event_warm_package_3efb1192:
@@ -3142,7 +3142,7 @@ translate spanish event_warm_package_4bafb1be:
 translate spanish event_warm_package_ef9b0e70:
 
     # n 2ullaj "Now{w=0.2} -{w=0.2} obviously,{w=0.2} you're gonna want to start with layers.{w=0.75}{nw}"
-    n 2ullaj "Ahora bien,{w=0.2} obviamente,{w=0.2} querrás empezar con capas.{w=0.75}{nw}"
+    n 2ullaj "Ahora bien,{w=0.2} empieza por las capas,{w=0.2} eso está claro.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2115
 translate spanish event_warm_package_7a14b54a:
@@ -3478,7 +3478,7 @@ translate spanish event_warm_package_5bf4ff0a:
 translate spanish event_warm_package_e02b07c3:
 
     # n 3usqbg "...How about {i}you{/i} warm up that conversational muscle of yours?{w=1}{nw}"
-    n 3usqbg "¿Qué tal si ejercitas tú un poco la conversación?{w=1}{nw}"
+    n 3usqbg "¿Y si te pones tú a dar conversación un rato?{w=1}{nw}"
 
 # game/scriptevents.rpy:2194
 translate spanish event_warm_package_f6a1a526:

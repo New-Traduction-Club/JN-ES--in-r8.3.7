@@ -626,7 +626,7 @@ translate spanish talk_sweet_tooth_12721a1a:
 translate spanish talk_sweet_tooth_db732db2:
 
     # n 1uwdaj "There's so much more variety!{w=0.2} Like...{w=0.3} there's always something for whatever I feel like!"
-    n 1uwdaj "¡Hay mucha más variedad!{w=0.2} En plan... {w=0.3} ¡siempre hay algo para lo que me apetezca!"
+    n 1uwdaj "¡Hay mucha más variedad!{w=0.2} En plan... {w=0.3} ¡siempre hay algo para cada antojo!"
 
 # game/scripttopics.rpy:2515
 translate spanish talk_sweet_tooth_26e1dc6e:
@@ -1784,7 +1784,7 @@ translate spanish talk_player_appearance_e06e0d51:
 translate spanish talk_player_appearance_b826478d:
 
     # n 2fllssl "Gazing down into your [eye_colour_descriptor] eyes..."
-    n 2fllssl "Mirar hacia abajo a tus ojos [eye_colour_descriptor]..."
+    n 2fllssl "Mirar tus ojos [eye_colour_descriptor] desde arriba..."
 
 # game/scripttopics.rpy:2892
 translate spanish talk_player_appearance_1183480a:
@@ -1796,7 +1796,7 @@ translate spanish talk_player_appearance_1183480a:
 translate spanish talk_player_appearance_078276d3:
 
     # n 2fllssl "Gazing upwards into your [eye_colour_descriptor] eyes..."
-    n 2fllssl "Mirar hacia arriba a tus ojos [eye_colour_descriptor]..."
+    n 2fllssl "Mirar tus ojos [eye_colour_descriptor] desde abajo..."
 
 # game/scripttopics.rpy:2897
 translate spanish talk_player_appearance_efe8178a:

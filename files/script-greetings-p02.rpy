@@ -1628,7 +1628,7 @@ translate spanish greeting_feeling_better_sick_6a9d60f2:
 translate spanish greeting_feeling_better_sick_08bc4834:
 
     # n 4cllajl "It's not that I don't enjoy your company,{w=0.5}{nw}"
-    n 4cllajl "No es que no disfrute de tu compañía,{w=0.5}{nw}"
+    n 4cllajl "No es que no me guste estar contigo,{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:2248
 translate spanish greeting_feeling_better_sick_f9a5e8db:
@@ -1886,7 +1886,7 @@ translate spanish greeting_feeling_better_tired_64cd040d:
 translate spanish greeting_feeling_better_tired_74fa78c2:
 
     # extend 2usqsm " Nothing like a good night's sleep,{w=0.2} am I right?"
-    extend 2usqsm " No hay nada como una buena noche de sueño,{w=0.2} ¿a que sí?"
+    extend 2usqsm " No hay nada como dormir a pierna suelta,{w=0.2} ¿a que sí?"
 
 # game/scriptgreetings.rpy:2332
 translate spanish greeting_feeling_better_tired_a7e6cfd9:

@@ -1220,7 +1220,7 @@ translate spanish greeting_tt_warning_db1dce38:
 translate spanish greeting_tt_warning_598d5844:
 
     # n 4ksqantsa "What..."
-    n 4ksqantsa "Qué..."
+    n 4ksqantsa "¿Qué...?"
 
 # game/scriptgreetings.rpy:438
 translate spanish greeting_tt_warning_376c5db1:

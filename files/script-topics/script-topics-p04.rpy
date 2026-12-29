@@ -1101,7 +1101,7 @@ translate spanish talk_i_love_you_2702bdb1:
 translate spanish talk_i_love_you_20c5bc98:
 
     # n 1fbkwrf "W-{w=0.1}well it took you long enough!{w=0.2} What did you think you were doing?!"
-    n 1fbkwrf "¡B-{w=0.1}Bueno, ya te ha costado! ¿Qué te creías que estabas haciendo?"
+    n 1fbkwrf "¡B-{w=0.1}Bueno, ya te ha costado! ¡¿Qué te creías que estabas haciendo?!"
 
 # game/scripttopics.rpy:4011
 translate spanish talk_i_love_you_8e29f100:
@@ -1269,7 +1269,7 @@ translate spanish talk_i_love_you_130a115e:
 translate spanish talk_i_love_you_b6c777ea:
 
     # n 3fllwrf "Now you've gone and made it super awkward,{w=0.1} [player]!{w=0.2} Why'd you have to go do that?!"
-    n 3fllwrf "¡Ahora has hecho que todo sea superincómodo, [player]! ¿Por qué tenías que hacer eso?"
+    n 3fllwrf "¡Ahora has hecho que todo sea superincómodo, [player]! ¡¿Por qué tenías que hacer eso?!"
 
 # game/scripttopics.rpy:4065
 translate spanish talk_i_love_you_1e24b9b8:

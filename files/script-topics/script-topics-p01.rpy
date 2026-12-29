@@ -52,7 +52,7 @@ translate spanish talk_out_of_topics_2e7b3255:
 translate spanish talk_out_of_topics_19f956ce:
 
     # extend 3fllpol " I don't just talk because I like the sound of my own voice,{w=0.1} you know!"
-    extend 3fllpol " ¡No hablo solo porque me encante oírme hablar,{w=0.1} ¡¿sabes?!"
+    extend 3fllpol " No hablo solo porque me encante oírme hablar,{w=0.1} ¡¿sabes?!"
 
 # game/scripttopics.rpy:51
 translate spanish talk_out_of_topics_f02cbed1:
@@ -3130,7 +3130,7 @@ translate spanish talk_service_animals_e42c8375:
 translate spanish talk_service_animals_c3f7297f:
 
     # n 3cllaj "Usually it was just someone trying to sell us on some kinda career after school,{w=0.75}{nw}"
-    n 3cllaj "Normalmente era solo alguien intentando vendernos alguna carrera para cuando acabáramos el instituto,{w=0.75}{nw}"
+    n 3cllaj "Normalmente era solo alguien intentando vendernos alguna salida laboral para cuando acabáramos el instituto,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:866
 translate spanish talk_service_animals_2c774f6e:

@@ -1101,7 +1101,7 @@ translate spanish talk_staying_active_69c0c65f:
 translate spanish talk_staying_active_0f861605:
 
     # n 7csqsm "As far as I'm concerned?"
-    n 7csqsm "¿Por lo que a mí respecta?"
+    n 7csqsm "¿Si me preguntas a mí?"
 
 # game/scripttopics.rpy:1330
 translate spanish talk_staying_active_52430eca:
@@ -1311,7 +1311,7 @@ translate spanish talk_staying_active_0bf693d3:
 translate spanish talk_staying_active_b7a4ca24:
 
     # n 4unmbo "It was actually {i}super{/i} easy to get a load of exercise just from being stuck at school all day every week."
-    n 4unmbo "La verdad es que era súper fácil hacer un montón de ejercicio solo por estar metida en el insti todo el día cada semana."
+    n 4unmbo "La verdad es que era súper fácil hacer un montón de ejercicio solo por estar metida en el insti todo el día entre semana."
 
 # game/scripttopics.rpy:1376
 translate spanish talk_staying_active_ebd1b398:

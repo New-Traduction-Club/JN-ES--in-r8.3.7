@@ -855,7 +855,7 @@ translate spanish talk_work_experience_c8353938:
 translate spanish talk_work_experience_26a4a5ff:
 
     # extend 2fsran " There was a word count and everything!"
-    extend 2fsran " ¡Con un número de palabras y todo!"
+    extend 2fsran " ¡Con límite de palabras y todo!"
 
 # game/scripttopics.rpy:12207
 translate spanish talk_work_experience_072a6b27:
@@ -1887,7 +1887,7 @@ translate spanish talk_work_experience_6c2e09ff:
 translate spanish talk_work_experience_a6c70061:
 
     # extend 3fsran " And then you'd just be shipped off to some dump nobody cared about instead if you weren't the teacher's favorite."
-    extend 3fsran " Y si no eras el favorito del profesor, te mandaban a cualquier antro que nadie quería."
+    extend 3fsran " Y si no eras el favorit[end_letter_gender] del profesor, te mandaban a cualquier antro que nadie quería."
 
 # game/scripttopics.rpy:12458
 translate spanish talk_work_experience_97af61d3:

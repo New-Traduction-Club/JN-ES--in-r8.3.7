@@ -1269,7 +1269,7 @@ translate spanish talk_fitting_clothing_566b7209:
 translate spanish talk_fitting_clothing_ef88e053:
 
     # extend 3nsrposbr " It's not like I was ever going to be tall {i}eventually{/i}."
-    extend 3nsrposbr " Tampoco es como si fuese a terminar siendo alta algún día."
+    extend 3nsrposbr " Tampoco es que fuese a terminar siendo alta algún día."
 
 # game/scripttopics.rpy:11301
 translate spanish talk_fitting_clothing_d56d386c:
@@ -2577,7 +2577,7 @@ translate spanish talk_favorite_subject_49420aa1:
 translate spanish talk_favorite_subject_de65ed8c:
 
     # n 4fslem "Not like there's always gonna be {i}someone{/i} you can rely on."
-    n 4fslem "No es como si siempre fuera a haber alguien en quien apoyarte."
+    n 4fslem "No siempre va a haber alguien en quien apoyarte."
 
 # game/scripttopics.rpy:11627
 translate spanish talk_favorite_subject_68e1a40a:
@@ -2919,7 +2919,7 @@ translate spanish talk_can_you_draw_c58bb767:
 translate spanish talk_can_you_draw_797a995a:
 
     # n 2csrflsbl "You'd think the one time they want to encourage creativity would be when they'd give the textbooks a rest."
-    n 2csrflsbl "Se supone que cuando quieren fomentar la creatividad es cuando deberían dejar los libros de texto en paz."
+    n 2csrflsbl "Anda que no sería el momento de dejar los libros de texto en paz justo cuando quieren fomentar la creatividad."
 
 # game/scripttopics.rpy:11717
 translate spanish talk_can_you_draw_390e7264:
