@@ -148,7 +148,7 @@ translate spanish blackjack_explanation_d8712930:
 translate spanish blackjack_explanation_5b09b6a3:
 
     # extend 7ullss " Blackjack is actually pretty simple,{w=0.5}{nw}"
-    extend 7ullss " el blackjack es bastante sencillo,{w=0.5}{nw}"
+    extend 7ullss " El blackjack es bastante sencillo,{w=0.5}{nw}"
 
 # game/scriptblackjack.rpy:412
 translate spanish blackjack_explanation_af31a454:

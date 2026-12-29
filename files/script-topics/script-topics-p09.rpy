@@ -2739,7 +2739,7 @@ translate spanish talk_daily_jokes_unlock_3412d6ae:
 translate spanish talk_daily_jokes_unlock_3db27c6d:
 
     # extend " i-{w=0.2}is that my homework?!{w=0.75} WHO-{w=0.5}{nw}"
-    extend " ¡¿e-{w=0.2}esos son mis deberes?!{w=0.75} QUIÉN-{w=0.5}{nw}"
+    extend " ¡¿E-{w=0.2}Esos son mis deberes?!{w=0.75} QUIÉN-{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10413
 translate spanish talk_daily_jokes_unlock_df3adcb0:

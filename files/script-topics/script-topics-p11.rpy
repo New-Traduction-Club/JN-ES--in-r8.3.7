@@ -1887,7 +1887,7 @@ translate spanish talk_work_experience_6c2e09ff:
 translate spanish talk_work_experience_a6c70061:
 
     # extend 3fsran " And then you'd just be shipped off to some dump nobody cared about instead if you weren't the teacher's favorite."
-    extend 3fsran " Y si no eras el favorit[end_letter_gender] del profesor, te mandaban a cualquier antro que nadie quería."
+    extend 3fsran " Y si no eras l[end_letter_gender] favorit[end_letter_gender] del profesor, te mandaban a cualquier antro que nadie quería."
 
 # game/scripttopics.rpy:12458
 translate spanish talk_work_experience_97af61d3:
@@ -2469,7 +2469,7 @@ translate spanish talk_remind_blackjack_rules_a9c9bef0:
 translate spanish talk_remind_blackjack_rules_2bcfdf92:
 
     # extend 3clrss " It's fine."
-    extend 3clrss " No pasa nada."
+    extend 3clrss " no pasa nada."
 
 # game/scripttopics.rpy:12644
 translate spanish talk_remind_blackjack_rules_2eb94c49:
@@ -3509,7 +3509,7 @@ translate spanish strings:
 
     # game/scripttopics.rpy:2480
     old "Do you have a sweet tooth?"
-    new "¿Eres golosa?"
+    new "¿Eres golos[end_letter_gender]?"
 
     # game/scripttopics.rpy:2550
     old "My appearance"

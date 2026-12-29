@@ -994,7 +994,7 @@ translate spanish compliment_cute_9007a74c:
 translate spanish compliment_cute_f02f62da:
 
     # extend 2fbkwrfsbl " You win,{w=0.2} okay?!"
-    extend 2fbkwrfsbl " ¡Tú ganas, ¡¿vale?!"
+    extend 2fbkwrfsbl " Tú ganas, ¡¿vale?!"
 
 # game/scriptcompliments.rpy:352
 translate spanish compliment_cute_8a0ade46:

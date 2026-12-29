@@ -2128,7 +2128,7 @@ translate spanish new_wearables_outfits_unlocked_46ba74db:
 translate spanish new_wearables_outfits_unlocked_9fa04236:
 
     # extend 4fnmpulsbl " I-{w=0.2}I mean."
-    extend 4fnmpulsbl " D-{w=0.2}Digo."
+    extend 4fnmpulsbl " d-{w=0.2}digo."
 
 # game/outfits.rpy:3379
 translate spanish new_wearables_outfits_unlocked_ae488212:

@@ -4,7 +4,7 @@ translate spanish strings:
 
     # game/activity.rpy:200
     old "You're seriously such a nerd, [player]."
-    new "En serio que eres un friki, [player]."
+    new "En serio que eres un[end_letter_gender] friki, [player]."
 
     # game/activity.rpy:200
     old "You forgot a semicolon! [tease_emote]"

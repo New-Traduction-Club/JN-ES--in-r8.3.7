@@ -2241,7 +2241,7 @@ translate spanish event_change_of_atmosphere_95dcb2a2:
 translate spanish event_change_of_atmosphere_ef628431:
 
     # n "O-{w=0.2}ow!{w=0.2} Who the-!{nw}"
-    n "¡A-{w=0.2}Ay!{w=0.2} ¡¿Quién demonios-!{nw}"
+    n "¡A-{w=0.2}Ay!{w=0.2} ¡¿Quién demonios-?!{nw}"
 
 # game/scriptevents.rpy:3155
 translate spanish event_change_of_atmosphere_bb2cf764_4:
@@ -2781,7 +2781,7 @@ translate spanish event_change_of_atmosphere_a2de8454:
 translate spanish event_change_of_atmosphere_4dbc4378:
 
     # n 4fbkwr "What do I have to do to get a little atmosphere around-!{nw}"
-    n 4fbkwr "¡¿Qué tengo que hacer para que haya un poco de ambiente por-!{nw}"
+    n 4fbkwr "¡¿Qué tengo que hacer para que haya un poco de ambiente por-?!{nw}"
 
 # game/scriptevents.rpy:3324
 translate spanish event_change_of_atmosphere_e1e24d3f:

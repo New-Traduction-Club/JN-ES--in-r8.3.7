@@ -322,7 +322,7 @@ translate spanish joke_tentacle_tickles_e0ade798:
 translate spanish joke_tentacle_tickles_e71c521e:
 
     # extend 1fwlbg " {i}ten{/i}{w=1}-tickles!"
-    extend 1fwlbg " ¡tanta{w=1}-culos!"
+    extend 1fwlbg " ¡tenta{w=1}-culos!"
 
 # game/scriptjokes.rpy:781
 translate spanish joke_basic_chemistry_17299487:

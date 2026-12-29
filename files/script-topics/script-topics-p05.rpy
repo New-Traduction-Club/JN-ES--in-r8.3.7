@@ -2241,7 +2241,7 @@ translate spanish talk_why_do_you_like_me_3be57e6d:
 translate spanish talk_why_do_you_like_me_8f4e8f2a:
 
     # n 1uskemf "W-{w=0.1}wait,{w=0.1} w-{w=0.1}what?"
-    n 1uskemf "E-{w=0.1}Espera,{w=0.1} ¿q-{w=0.1}qué?"
+    n 1uskemf "E-{w=0.1}Espera,{w=0.1} ¿Q-{w=0.1}Qué?"
 
 # game/scripttopics.rpy:5614
 translate spanish talk_why_do_you_like_me_18ddccec:
