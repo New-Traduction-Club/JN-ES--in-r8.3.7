@@ -2,9 +2,9 @@
 
 ## Progreso
 <!-- PROGRESO_TRADUCCION_START -->
-**14876 de 16584 líneas traducidas**
+**14911 de 16585 líneas traducidas**
 
-**Progreso:** 89.70%
+**Progreso:** 89.91%
 <!-- PROGRESO_TRADUCCION_END -->
 
 (Algo está mal con el contador, en realidad ya acabamos, solo faltan los poemas)
