@@ -22,7 +22,7 @@ translate spanish strings:
 
     # game/splash.rpy:15
     old "This game is an unofficial fan work, unaffiliated with Team Salvato."
-    new "Este juego está hecho por fans y no afiliado a Team Salvato."
+    new "Este juego está hecho por fans y no está afiliado a Team Salvato."
 
     # game/splash.rpy:158
     old "By playing [config.name] you agree that you have completed Doki Doki Literature Club and accept any spoilers contained within."

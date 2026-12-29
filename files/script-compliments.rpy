@@ -16,7 +16,7 @@ translate spanish compliment_amazing_f60c46f7:
 translate spanish compliment_amazing_b06d2717:
 
     # extend 4kwmemfsbr " Again?!{w=1}{nw}"
-    extend 4kwmemfsbr " ¿Otra vez?{w=1}{nw}"
+    extend 4kwmemfsbr " ¡¿Otra vez?!{w=1}{nw}"
 
 # game/scriptcompliments.rpy:76
 translate spanish compliment_amazing_afa93b3d:
@@ -46,7 +46,7 @@ translate spanish compliment_amazing_d60bcab3:
 translate spanish compliment_amazing_934b7446:
 
     # extend 4ksrcalsbr " means a lot to me."
-    extend 4ksrcalsbr " significa mucho para mí."
+    extend 4ksrcalsbr " me importa muchísimo."
 
 # game/scriptcompliments.rpy:81
 translate spanish compliment_amazing_ba25cda0:
@@ -100,7 +100,7 @@ translate spanish compliment_amazing_83255745:
 translate spanish compliment_amazing_cd95e094:
 
     # n 2fcsajl "D-{w=0.2}don't get me wrong though!{w=0.5}{nw}"
-    n 2fcsajl "¡A-{w=0.2}Aunque no me malinterpretes!{w=0.5}{nw}"
+    n 2fcsajl "¡P-{w=0.2}Pero no me malinterpretes!{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:94
 translate spanish compliment_amazing_8940921c:
@@ -112,7 +112,7 @@ translate spanish compliment_amazing_8940921c:
 translate spanish compliment_amazing_f8e01ec6:
 
     # extend 2fcssmlsbl " I-{w=0.2}it's good to know we {i}both{/i} agree!"
-    extend 2fcssmlsbl " ¡E-{w=0.2}Está bien saber que l[end_letter_gender]s dos estamos de acuerdo!"
+    extend 2fcssmlsbl " ¡M-{w=0.2}Me alegra que l[end_letter_gender]s dos estemos de acuerdo!"
 
 # game/scriptcompliments.rpy:96
 translate spanish compliment_amazing_2106e7bf:
@@ -124,13 +124,13 @@ translate spanish compliment_amazing_2106e7bf:
 translate spanish compliment_amazing_3415a37e:
 
     # n 1ksqbolsbr "Make sure you don't leave yourself out though,{w=0.2} 'kay?"
-    n 1ksqbolsbr "Asegúrate de no dejarte fuera,{w=0.2} ¿vale?"
+    n 1ksqbolsbr "Pero no te olvides de ti,{w=0.2} ¿vale?"
 
 # game/scriptcompliments.rpy:98
 translate spanish compliment_amazing_31eef1f6:
 
     # n 4kllsslsbr "You're {i}almost{/i} as amazing,{w=0.2} a-{w=0.2}after all."
-    n 4kllsslsbr "Eres casi tan increíble,{w=0.2} d-{w=0.2}después de todo."
+    n 4kllsslsbr "Eres casi tan increíble como yo,{w=0.2} a-{w=0.2}al fin y al cabo."
 
 # game/scriptcompliments.rpy:99
 translate spanish compliment_amazing_24d584f5:
@@ -172,7 +172,7 @@ translate spanish compliment_amazing_13fdebdb:
 translate spanish compliment_amazing_1155937a:
 
     # n 2fslpolsbl "It's always super embarrassing to say it,{w=0.2} you know."
-    n 2fslpolsbl "Siempre es súper vergonzoso decirlo,{w=0.2} sabes."
+    n 2fslpolsbl "Siempre me da mucha vergüenza decirlo,{w=0.2} ¿sabes?"
 
 # game/scriptcompliments.rpy:109
 translate spanish compliment_amazing_99e70164:
@@ -196,13 +196,13 @@ translate spanish compliment_amazing_d32b5e8c:
 translate spanish compliment_amazing_ec42cc3e:
 
     # n 4fcsajlsbr "It means...{w=0.75}{nw}"
-    n 4fcsajlsbr "Significa...{w=0.75}{nw}"
+    n 4fcsajlsbr "Me importa...{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:113
 translate spanish compliment_amazing_6a16a194:
 
     # extend 1ksrsllsbr " a lot to me,{w=0.5} [player]."
-    extend 1ksrsllsbr " mucho para mí,{w=0.5} [player]."
+    extend 1ksrsllsbr " muchísimo,{w=0.5} [player]."
 
 # game/scriptcompliments.rpy:114
 translate spanish compliment_amazing_60296456:
@@ -262,7 +262,7 @@ translate spanish compliment_amazing_3cff0d60:
 translate spanish compliment_amazing_5fe33f23:
 
     # n 2fcssmlsbl "I'm just glad to hear {i}both{/i} of us agree on that.{w=0.75}{nw}"
-    n 2fcssmlsbl "Me alegra oír que l[end_letter_gender]s dos estamos de acuerdo en eso.{w=0.75}{nw}"
+    n 2fcssmlsbl "Me alegra que l[end_letter_gender]s dos estemos de acuerdo.{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:129
 translate spanish compliment_amazing_b6887a78:
@@ -340,7 +340,7 @@ translate spanish compliment_beautiful_3b2f3530:
 translate spanish compliment_beautiful_2259dfd7:
 
     # n 2fcscalsbl "The compliment,{w=0.2} I mean.{w=0.75}{nw}"
-    n 2fcscalsbl "El cumplido,{w=0.2} quiero decir.{w=0.75}{nw}"
+    n 2fcscalsbl "El cumplido,{w=0.2} vamos.{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:169
 translate spanish compliment_beautiful_bc23ac1d:
@@ -376,7 +376,7 @@ translate spanish compliment_beautiful_27c61217:
 translate spanish compliment_beautiful_25b1a14a:
 
     # n 1kslfsfeaf "...Y-{w=0.2}you always make me feel prettier."
-    n 1kslfsfeaf "S-{w=0.2}Siempre haces que me sienta más guapa."
+    n 1kslfsfeaf "C-{w=0.2}Contigo siempre me siento más guapa."
 
 # game/scriptcompliments.rpy:180
 translate spanish compliment_beautiful_27c61217_1:
@@ -406,7 +406,7 @@ translate spanish compliment_beautiful_50212306:
 translate spanish compliment_beautiful_ed30771b:
 
     # extend 4fbkwrlsbl " What did {i}literally{/i} just I tell you?!"
-    extend 4fbkwrlsbl " ¡¿Qué te acabo de decir literalmente?!"
+    extend 4fbkwrlsbl " ¡¿Qué te acabo de decir?!"
 
 # game/scriptcompliments.rpy:188
 translate spanish compliment_beautiful_9dda5862:
@@ -430,7 +430,7 @@ translate spanish compliment_beautiful_14e8ad2f:
 translate spanish compliment_beautiful_0d93d3f1:
 
     # n 4fcsajl "I-{w=0.2}I mean,{w=0.75}{nw}"
-    n 4fcsajl "Q-{w=0.2}Quiero decir,{w=0.75}{nw}"
+    n 4fcsajl "E-{w=0.2}Es que,{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:192
 translate spanish compliment_beautiful_6f300a8b:
@@ -454,7 +454,7 @@ translate spanish compliment_beautiful_499a0e2b:
 translate spanish compliment_beautiful_c9a16e45:
 
     # n 2fslunlsbl "T-{w=0.2}to keep...!"
-    n 2fslunlsbl "¡S-{w=0.2}Sigas...!"
+    n 2fslunlsbl "¡s-{w=0.2}sigas...!"
 
 # game/scriptcompliments.rpy:196
 translate spanish compliment_beautiful_cb535974:
@@ -538,7 +538,7 @@ translate spanish compliment_beautiful_20142387:
 translate spanish compliment_beautiful_c2172ba8:
 
     # n 4kwmslfsbl "Unless you really mean them?"
-    n 4kwmslfsbl "¿A menos que las digas en serio?"
+    n 4kwmslfsbl "¿Salvo que las digas en serio?"
 
 # game/scriptcompliments.rpy:218
 translate spanish compliment_beautiful_6dc395a5:
@@ -592,7 +592,7 @@ translate spanish compliment_beautiful_84738ec9:
 translate spanish compliment_beautiful_995345dd:
 
     # n 3fcssmless "...Just don't forget {i}who{/i} helps me feel that way.{w=0.75}{nw}"
-    n 3fcssmless "Solo no olvides quién me ayuda a sentirme así.{w=0.75}{nw}"
+    n 3fcssmless "No olvides quién hace que me sienta así.{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:227
 translate spanish compliment_beautiful_066feab3:
@@ -616,7 +616,7 @@ translate spanish compliment_beautiful_06369f94:
 translate spanish compliment_beautiful_e31fa96f:
 
     # n 2fcstrlesssbr "I-{w=0.2}I mean...!"
-    n 2fcstrlesssbr "¡Q-{w=0.2}Quiero decir...!"
+    n 2fcstrlesssbr "¡E-{w=0.2}Es que...!"
 
 # game/scriptcompliments.rpy:233
 translate spanish compliment_beautiful_542fcbb5:
@@ -628,7 +628,7 @@ translate spanish compliment_beautiful_542fcbb5:
 translate spanish compliment_beautiful_0084e931:
 
     # extend 2ksrbolsbr "Really."
-    extend 2ksrbolsbr " De verdad."
+    extend 2ksrbolsbr "De verdad."
 
 # game/scriptcompliments.rpy:235
 translate spanish compliment_beautiful_565b0fac:
@@ -640,7 +640,7 @@ translate spanish compliment_beautiful_565b0fac:
 translate spanish compliment_beautiful_ff0ac942:
 
     # n 1uskemlesh "W{w=0.2}-w{w=0.2}-what?"
-    n 1uskemlesh "¿Q{w=0.2}-q{w=0.2}-qué?"
+    n 1uskemlesh "¿Q{w=0.2}-Q{w=0.2}-Qué?"
 
 # game/scriptcompliments.rpy:239
 translate spanish compliment_beautiful_8f334b73:
@@ -682,7 +682,7 @@ translate spanish compliment_beautiful_ab8e54fb:
 translate spanish compliment_beautiful_b2293298:
 
     # n 1fcsemlsbr "I-{w=0.2}I mean,{w=0.75}{nw}"
-    n 1fcsemlsbr "Q-{w=0.2}Quiero decir,{w=0.75}{nw}"
+    n 1fcsemlsbr "E-{w=0.2}Es que,{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:246
 translate spanish compliment_beautiful_694fc503:
@@ -724,7 +724,7 @@ translate spanish compliment_beautiful_f7d11bc2:
 translate spanish compliment_beautiful_b98814cc:
 
     # extend 2fsrsllsbr " I-{w=0.2}it just makes everything all awkward."
-    extend 2fsrsllsbr " H-{w=0.2}Hace que todo sea muy incómodo."
+    extend 2fsrsllsbr " T-{w=0.2}Todo se vuelve muy incómodo."
 
 # game/scriptcompliments.rpy:253
 translate spanish compliment_beautiful_524a6522:
@@ -742,7 +742,7 @@ translate spanish compliment_beautiful_3a8b92e2:
 translate spanish compliment_beautiful_28abab31:
 
     # n 3fcsbglsbl " I {i}always{/i} look stunning anyway!{w=0.75}{nw}"
-    n 3fcsbglsbl " ¡estoy deslumbrante siempre!{w=0.75}{nw}"
+    n 3fcsbglsbl " ¡siempre estoy deslumbrante!{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:256
 translate spanish compliment_beautiful_8b002643:
@@ -772,7 +772,7 @@ translate spanish compliment_confident_988c7b25:
 translate spanish compliment_confident_8679cf61:
 
     # extend 2fcsbg " Well,{w=0.2} I'm glad you still agree,{w=0.2} [player]!"
-    extend 2fcsbg " ¡Bueno,{w=0.2} me alegra que sigas estando de acuerdo,{w=0.2} [player]!"
+    extend 2fcsbg " ¡Bueno,{w=0.2} me alegra que sigas de acuerdo,{w=0.2} [player]!"
 
 # game/scriptcompliments.rpy:281
 translate spanish compliment_confident_edd65a2f:
@@ -784,13 +784,13 @@ translate spanish compliment_confident_edd65a2f:
 translate spanish compliment_confident_76ae3e9c:
 
     # extend 2fcssm " it's only natural."
-    extend 2fcssm " es lo natural."
+    extend 2fcssm " es normal."
 
 # game/scriptcompliments.rpy:285
 translate spanish compliment_confident_cde3c5a7:
 
     # n 4nslssl "E-{w=0.2}especially with you around,"
-    n 4nslssl "E-{w=0.2}Especialmente contigo cerca,"
+    n 4nslssl "S-{w=0.2}Sobre todo contigo cerca,"
 
 # game/scriptcompliments.rpy:287
 translate spanish compliment_confident_f8b41db9:
@@ -802,7 +802,7 @@ translate spanish compliment_confident_f8b41db9:
 translate spanish compliment_confident_b38ef1f0:
 
     # n 2fcsbgedz "Brimming with confidence,{w=0.5}{nw}"
-    n 2fcsbgedz "Rebosante de confianza,{w=0.5}{nw}"
+    n 2fcsbgedz "Reboso confianza,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:291
 translate spanish compliment_confident_1575ad4d:
@@ -814,7 +814,7 @@ translate spanish compliment_confident_1575ad4d:
 translate spanish compliment_confident_4f09daf1:
 
     # n 3uchgnl "...That's just what it means to be a pro,{w=0.2} right?"
-    n 3uchgnl "Eso es lo que significa ser una profesional,{w=0.2} ¿no?"
+    n 3uchgnl "Eso es ser una profesional,{w=0.2} ¿no?"
 
 # game/scriptcompliments.rpy:295
 translate spanish compliment_confident_040f8553:
@@ -838,13 +838,13 @@ translate spanish compliment_confident_18a39698:
 translate spanish compliment_confident_5511a1ca:
 
     # n 4fcsbg "After all,{w=0.5}{nw}"
-    n 4fcsbg "Después de todo,{w=0.5}{nw}"
+    n 4fcsbg "Al fin y al cabo,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:299
 translate spanish compliment_confident_341bd164:
 
     # extend 2fcssmeme " don't I just {i}radiate{/i} confidence?"
-    extend 2fcssmeme " ¿acaso no irradio confianza?"
+    extend 2fcssmeme " ¿acaso no reboso confianza?"
 
 # game/scriptcompliments.rpy:300
 translate spanish compliment_confident_168aa99b:
@@ -904,7 +904,7 @@ translate spanish compliment_confident_bbb68e71:
 translate spanish compliment_confident_302aa242:
 
     # n 4fcssmlsbl "I-{w=0.2}I hope I inspire you just as much as you inspire me.{w=0.75}{nw}"
-    n 4fcssmlsbl "E-{w=0.2}Espero inspirarte tanto como tú me inspiras a mí.{w=0.75}{nw}"
+    n 4fcssmlsbl "E-{w=0.2}Espero servirte de inspiración tanto como tú a mí.{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:312
 translate spanish compliment_confident_29033ac4:
@@ -922,7 +922,7 @@ translate spanish compliment_confident_d559af61:
 translate spanish compliment_confident_0e2f0635:
 
     # n 2fcsbg "I hope I inspire some confidence in you too!"
-    n 2fcsbg "¡Espero inspirarte algo de confianza a ti también!"
+    n 2fcsbg "¡Espero darte algo de confianza a ti también!"
 
 # game/scriptcompliments.rpy:317
 translate spanish compliment_confident_92db181f:
@@ -940,7 +940,7 @@ translate spanish compliment_confident_33f15c45:
 translate spanish compliment_confident_e2cf2063:
 
     # n 2fchgnl "I better inspire some confidence in you too!"
-    n 2fchgnl "¡Más me vale inspirarte algo de confianza a ti también!"
+    n 2fchgnl "¡Más vale que te dé algo de confianza a ti también!"
 
 # game/scriptcompliments.rpy:322
 translate spanish compliment_confident_13de8725:
@@ -994,7 +994,7 @@ translate spanish compliment_cute_9007a74c:
 translate spanish compliment_cute_f02f62da:
 
     # extend 2fbkwrfsbl " You win,{w=0.2} okay?!"
-    extend 2fbkwrfsbl " ¡Tú ganas! ¿Estás content[end_letter_gender]?"
+    extend 2fbkwrfsbl " ¡Tú ganas, ¿vale?!"
 
 # game/scriptcompliments.rpy:352
 translate spanish compliment_cute_8a0ade46:
@@ -1006,7 +1006,7 @@ translate spanish compliment_cute_8a0ade46:
 translate spanish compliment_cute_4651896d:
 
     # n 2fcsemf "I'm kinda...{w=0.5} maybe...{w=0.75}{nw}"
-    n 2fcsemf "Soy un poco...{w=0.5} tal vez...{w=0.75}{nw}"
+    n 2fcsemf "Es que soy un poco...{w=0.5} quizá...{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:354
 translate spanish compliment_cute_cf1d1118:
@@ -1066,7 +1066,7 @@ translate spanish compliment_cute_ebc04be8:
 translate spanish compliment_cute_5b689430:
 
     # extend 2fllpof " {i}Hooray{/i} for you."
-    extend 2fllpof " Bien por ti."
+    extend 2fllpof " Pues enhorabuena."
 
 # game/scriptcompliments.rpy:364
 translate spanish compliment_cute_3ebb1a6a:
@@ -1084,7 +1084,7 @@ translate spanish compliment_cute_d3a7d882:
 translate spanish compliment_cute_ab03b0ad:
 
     # extend 2fcsgsf " Are you {i}pleased{/i} with yourself now?"
-    extend 2fcsgsf " ¿Estás satisfech[end_letter_gender] contigo mism[end_letter_gender] ahora?"
+    extend 2fcsgsf " ¿Ya estás satisfech[end_letter_gender] contigo mism[end_letter_gender]?"
 
 # game/scriptcompliments.rpy:367
 translate spanish compliment_cute_41e85ea2:
@@ -1108,13 +1108,13 @@ translate spanish compliment_cute_f2416580:
 translate spanish compliment_cute_d9c0da0e:
 
     # n 3fcsajl "All this talk about {i}cuteness{/i}?{w=0.75}{nw}"
-    n 3fcsajl "¿Toda esta charla sobre ser una monada?{w=0.75}{nw}"
+    n 3fcsajl "¿Todo este rollo de que soy una monada?{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:373
 translate spanish compliment_cute_54197f47:
 
     # extend 3flrcal " Being {i}adorable{/i}?"
-    extend 3flrcal " ¿Sobre ser adorable?"
+    extend 3flrcal " ¿De ser adorable?"
 
 # game/scriptcompliments.rpy:374
 translate spanish compliment_cute_08e552c3:
@@ -1126,7 +1126,7 @@ translate spanish compliment_cute_08e552c3:
 translate spanish compliment_cute_f36ba933:
 
     # n 2fcssslsbl "S-{w=0.2}sounds like some pretty bad projection,{w=0.5}{nw}"
-    n 2fcssslsbl "S-{w=0.2}Suena a que te estás proyectando un montón,{w=0.5}{nw}"
+    n 2fcssslsbl "S-{w=0.2}Suena a que estás hablando de ti,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:376
 translate spanish compliment_cute_fd091919:
@@ -1144,7 +1144,7 @@ translate spanish compliment_cute_a8f846ab:
 translate spanish compliment_cute_9aa8affd:
 
     # n 3fsqbgl "...Am I right,{w=0.5} {i}[player]{/i}?"
-    n 3fsqbgl "¿Tengo razón,{w=0.5} [player]?"
+    n 3fsqbgl "¿A que sí,{w=0.5} [player]?"
 
 # game/scriptcompliments.rpy:379
 translate spanish compliment_cute_f9b75e23:
@@ -1174,7 +1174,7 @@ translate spanish compliment_cute_a1108cdc:
 translate spanish compliment_cute_cef14204:
 
     # n 2fsqajlsbl "...Or you're gonna find out exactly how {w=0.4}{i}not{/i}{w=0.4} cute{w=0.4} I can be too."
-    n 2fsqajlsbl "O vas a descubrir exactamente lo {w=0.4}poco{w=0.4} mona{w=0.4} que puedo llegar a ser también."
+    n 2fsqajlsbl "O descubrirás lo {w=0.4}poco{w=0.4} mona{w=0.4} que puedo ser."
 
 # game/scriptcompliments.rpy:387
 translate spanish compliment_cute_3a013017:
@@ -1198,7 +1198,7 @@ translate spanish compliment_cute_007e66c7:
 translate spanish compliment_cute_5641a67b:
 
     # extend 4fllemf " Do I really have to spell it out for you too,{w=0.2} [player]?!"
-    extend 4fllemf " ¡¿De verdad tengo que deletreártelo también,{w=0.2} [player]?!"
+    extend 4fllemf " ¡¿De verdad tengo que explicártelo con dibujitos también,{w=0.2} [player]?!"
 
 # game/scriptcompliments.rpy:393
 translate spanish compliment_cute_05ba81c4:
@@ -1210,7 +1210,7 @@ translate spanish compliment_cute_05ba81c4:
 translate spanish compliment_cute_767e2a9c:
 
     # n 1fbkwrfsbl "{i}I'M{w=0.3} NOT{w=0.3} CUTE!!{/i}"
-    n 1fbkwrfsbl "¡NO{w=0.3} SOY{w=0.3} MONA!"
+    n 1fbkwrfsbl "¡¡NO{w=0.3} SOY{w=0.3} MONA!!"
 
 # game/scriptcompliments.rpy:395
 translate spanish compliment_cute_b2a92836:
@@ -1258,7 +1258,7 @@ translate spanish compliment_cute_8546e857:
 translate spanish compliment_cute_cfedad52:
 
     # n 2fcspol "Just count yourself lucky you're in my good books."
-    n 2fcspol "Da gracias de que me caigas bien."
+    n 2fcspol "Suerte tienes de caerme bien."
 
 # game/scriptcompliments.rpy:405
 translate spanish compliment_cute_b2b8bbb1:
@@ -1294,7 +1294,7 @@ translate spanish compliment_cute_5a35200c:
 translate spanish compliment_cute_a7621a45:
 
     # n 2fcscal "Just be grateful that I'll hold back on the whole lecture for you."
-    n 2fcscal "Solo agradece que me voy a ahorrar el sermón por ti."
+    n 2fcscal "Agradece que me voy a ahorrar el sermón por ti."
 
 # game/scriptcompliments.rpy:413
 translate spanish compliment_cute_802f57e6:
@@ -1312,7 +1312,7 @@ translate spanish compliment_cute_49183e00:
 translate spanish compliment_cute_7bd04925:
 
     # extend 2fchbglsbr " Nope!"
-    extend 2fchbglsbr " ¡Nop!"
+    extend 2fchbglsbr " ¡No!"
 
 # game/scriptcompliments.rpy:419
 translate spanish compliment_cute_0c91d209:
@@ -1330,7 +1330,7 @@ translate spanish compliment_cute_49281b4f:
 translate spanish compliment_cute_5fbdb7a0:
 
     # n 3fcsbgl "But you're not gonna get me to say it {i}that{/i} easily!{w=0.5}{nw}"
-    n 3fcsbgl "¡Pero no vas a conseguir que lo diga tan fácilmente!{w=0.5}{nw}"
+    n 3fcsbgl "¡Pero no vas a conseguir que lo diga tan fácil!{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:422
 translate spanish compliment_cute_18dc44e3:
@@ -1366,13 +1366,13 @@ translate spanish compliment_cute_e7f15e9b:
 translate spanish compliment_cute_f0fde49f:
 
     # n 2fsrssfsbr "I...{w=0.75}{nw}"
-    n 2fsrssfsbr "D-{w=0.2}Debo...{w=0.75}{nw}"
+    n 2fsrssfsbr "S-{w=0.2}Seguro...{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:430
 translate spanish compliment_cute_d76d773a:
 
     # extend 2fsqunfsbr " must have misheard you."
-    extend 2fsqunfsbr " haberte oído mal."
+    extend 2fsqunfsbr " que te he oído mal."
 
 # game/scriptcompliments.rpy:431
 translate spanish compliment_cute_5116455b:
@@ -1390,7 +1390,7 @@ translate spanish compliment_cute_74dcd2e4:
 translate spanish compliment_cute_5e063901:
 
     # extend 3fcssslsbl " I {i}totally{/i} misheard you!{w=0.5} O-{w=0.2}one hundred percent."
-    extend 3fcssslsbl " ¡Te he oído mal totalmente!{w=0.5} C-{w=0.2}Cien por cien."
+    extend 3fcssslsbl " ¡Seguro que te he oído mal!{w=0.5} C-{w=0.2}Cien por cien."
 
 # game/scriptcompliments.rpy:434
 translate spanish compliment_cute_76c1497c:
@@ -1432,7 +1432,7 @@ translate spanish compliment_hilarious_fecc70c1:
 translate spanish compliment_hilarious_c7b13959:
 
     # n 2fchbgleme "You aren't escaping {i}our{/i} routine any time soon!{w=0.5}{nw}"
-    n 2fchbgleme "¡No vas a escapar de nuestra rutina pronto!{w=0.5}{nw}"
+    n 2fchbgleme "¡No te vas a librar de nuestra rutina tan pronto!{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:463
 translate spanish compliment_hilarious_436106bb:
@@ -1450,7 +1450,7 @@ translate spanish compliment_hilarious_79677818:
 translate spanish compliment_hilarious_f7087236:
 
     # n 2fchsmeme "You aren't escaping {i}my{/i} routine any time soon!{w=0.5}{nw}"
-    n 2fchsmeme "¡No vas a escapar de mi rutina pronto!{w=0.5}{nw}"
+    n 2fchsmeme "¡No te vas a librar de mi rutina tan pronto!{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:471
 translate spanish compliment_hilarious_deef40f3:
@@ -1528,19 +1528,19 @@ translate spanish compliment_hilarious_b67f59a9:
 translate spanish compliment_hilarious_51abbdf4:
 
     # extend 4nslbolsbr " But I always kinda worry about how much fun you're having here."
-    extend 4nslbolsbr " Pero siempre me preocupa un poco cuánto te diviertes aquí."
+    extend 4nslbolsbr " Pero siempre me preocupa un poco si te lo estás pasando bien aquí."
 
 # game/scriptcompliments.rpy:487
 translate spanish compliment_hilarious_af15ae4a:
 
     # n 4nlrcalsbr "With me,{w=0.2} I mean."
-    n 4nlrcalsbr "Conmigo,{w=0.2} quiero decir."
+    n 4nlrcalsbr "Conmigo,{w=0.2} vamos."
 
 # game/scriptcompliments.rpy:488
 translate spanish compliment_hilarious_aa7ab629:
 
     # n 4ksqbolsbl "I...{w=0.3} don't want you to get all bored..."
-    n 4ksqbolsbl "No...{w=0.3} quiero que te aburras..."
+    n 4ksqbolsbl "No quiero...{w=0.3} que te aburras..."
 
 # game/scriptcompliments.rpy:489
 translate spanish compliment_hilarious_153d1600:
@@ -1570,13 +1570,13 @@ translate spanish compliment_hilarious_64c1c4f1:
 translate spanish compliment_hilarious_c32d0428:
 
     # n 2nsrsslsbl "It means a lot."
-    n 2nsrsslsbl "Significa mucho."
+    n 2nsrsslsbl "No sabes cuánto."
 
 # game/scriptcompliments.rpy:496
 translate spanish compliment_hilarious_3bfc8e11:
 
     # n 4fchsmleaf "Y-{w=0.2}you always know just what to say."
-    n 4fchsmleaf "S-{w=0.2}Siempre sabes justo qué decir."
+    n 4fchsmleaf "S-{w=0.2}Siempre sabes qué decir."
 
 # game/scriptcompliments.rpy:499
 translate spanish compliment_hilarious_6a33fa86:
@@ -1588,7 +1588,7 @@ translate spanish compliment_hilarious_6a33fa86:
 translate spanish compliment_hilarious_9b2f7422:
 
     # extend 2fchgneme " Oh,{w=0.2} you {i}bet{/i} I got an amazing sense of humor!"
-    extend 2fchgneme " Ah,{w=0.2} ¡ya diré yo si tengo un sentido del humor increíble!"
+    extend 2fchgneme " Ah,{w=0.2} ¡pues claro que tengo un sentido del humor increíble!"
 
 # game/scriptcompliments.rpy:501
 translate spanish compliment_hilarious_1043f62e:
@@ -1630,7 +1630,7 @@ translate spanish compliment_inspirational_08efee05:
 translate spanish compliment_inspirational_104bf6b0:
 
     # extend 2fchsmedz " I guess it must be natural~."
-    extend 2fchsmedz " Supongo que debe ser natural."
+    extend 2fchsmedz " Supongo que me sale natural."
 
 # game/scriptcompliments.rpy:533
 translate spanish compliment_inspirational_f72dbf27:
@@ -1654,7 +1654,7 @@ translate spanish compliment_inspirational_287f5caf:
 translate spanish compliment_inspirational_5cfadece:
 
     # n 3fsrssl "J-{w=0.2}just like I know I can count on you.{w=0.75}{nw}"
-    n 3fsrssl "A-{w=0.2}Al igual que sé que puedo contar contigo.{w=0.75}{nw}"
+    n 3fsrssl "I-{w=0.2}Igual que sé que puedo contar contigo.{w=0.75}{nw}"
 
 # game/scriptcompliments.rpy:539
 translate spanish compliment_inspirational_d4d33c36:
@@ -1678,7 +1678,7 @@ translate spanish compliment_inspirational_b5147344:
 translate spanish compliment_inspirational_ee3029f5:
 
     # extend 2fcsbglsbr " Duh!"
-    extend 2fcsbglsbr " ¡Obvio!"
+    extend 2fcsbglsbr " ¡Pues claro!"
 
 # game/scriptcompliments.rpy:545
 translate spanish compliment_inspirational_63329818:
@@ -1690,13 +1690,13 @@ translate spanish compliment_inspirational_63329818:
 translate spanish compliment_inspirational_b09ff989:
 
     # extend 4fllct " In fact..."
-    extend 4fllct " De hecho..."
+    extend 4fllct " Es más..."
 
 # game/scriptcompliments.rpy:547
 translate spanish compliment_inspirational_835210b4:
 
     # n 1fcsct "I daresay you'd be hard pressed to find a {i}better{/i} role model than me."
-    n 1fcsct "Me atrevería a decir que te costaría encontrar un modelo a seguir mejor que yo."
+    n 1fcsct "A ver si encuentras a alguien mejor que yo como ejemplo a seguir."
 
 # game/scriptcompliments.rpy:548
 translate spanish compliment_inspirational_a8a6b865:
@@ -1726,25 +1726,25 @@ translate spanish compliment_inspirational_fbebdc8f:
 translate spanish compliment_inspirational_509c60e8:
 
     # n 2nsrsmlsbl "...You do the same for me,{w=0.2} a-{w=0.2}after all."
-    n 2nsrsmlsbl "Tú haces lo mismo por mí,{w=0.2} d-{w=0.2}después de todo."
+    n 2nsrsmlsbl "Tú haces lo mismo por mí,{w=0.2} a-{w=0.2}al fin y al cabo."
 
 # game/scriptcompliments.rpy:559
 translate spanish compliment_inspirational_c3b0bdb5:
 
     # n 3fcsbgedz "Well,{w=0.2} feel free to be inspired by me anytime,{w=0.2} [player].{w=1}{nw}"
-    n 3fcsbgedz "Bueno,{w=0.2} siéntete libre de inspirarte en mí cuando quieras,{w=0.2} [player].{w=1}{nw}"
+    n 3fcsbgedz "Bueno,{w=0.2} inspírate en mí cuando quieras,{w=0.2} [player].{w=1}{nw}"
 
 # game/scriptcompliments.rpy:560
 translate spanish compliment_inspirational_84bf62f6:
 
     # extend 4fsqss " After all..."
-    extend 4fsqss " Después de todo..."
+    extend 4fsqss " Al fin y al cabo..."
 
 # game/scriptcompliments.rpy:561
 translate spanish compliment_inspirational_3a5ad359:
 
     # n 2fwlbg "That's just what the pros are for,{w=0.2} right?"
-    n 2fwlbg "Para eso estamos las profesionales,{w=0.2} ¿no?"
+    n 2fwlbg "Para eso estamos l[end_letter_gender]s profesionales,{w=0.2} ¿no?"
 
 # game/scriptcompliments.rpy:586
 translate spanish compliment_style_593696d9:
@@ -1756,7 +1756,7 @@ translate spanish compliment_style_593696d9:
 translate spanish compliment_style_d6ae618e:
 
     # extend 3fcsbgeme " Still awestruck by my sense of fashion,{w=0.2} [player]?"
-    extend 3fcsbgeme " ¿Sigues asombrad[end_letter_gender] con mi sentido de la moda,{w=0.2} [player]?"
+    extend 3fcsbgeme " ¿Sigues flipando con mi sentido de la moda,{w=0.2} [player]?"
 
 # game/scriptcompliments.rpy:588
 translate spanish compliment_style_bb06811a:
@@ -1786,7 +1786,7 @@ translate spanish compliment_style_ef097e98:
 translate spanish compliment_style_6a8311ee:
 
     # extend 2uchgnledz " I'll keep looking fabulous juuuust for you~!"
-    extend 2uchgnledz " ¡Seguiré estando fabulosa sooolo para ti!"
+    extend 2uchgnledz " ¡Seguiré así de fabulosa sooolo para ti!"
 
 # game/scriptcompliments.rpy:597
 translate spanish compliment_style_519bfc7f:
@@ -1828,13 +1828,13 @@ translate spanish compliment_style_1e687ae4:
 translate spanish compliment_style_e0e1b37e:
 
     # extend 1uchsm " I'm kidding,{w=0.2} [player].{w=0.3} Don't worry."
-    extend 1uchsm " Estoy de broma,{w=0.2} [player].{w=0.3} No te preocupes."
+    extend 1uchsm " Es broma,{w=0.2} [player].{w=0.3} No te preocupes."
 
 # game/scriptcompliments.rpy:606
 translate spanish compliment_style_01e308b1:
 
     # n 4fsqsm "...Mostly."
-    n 4fsqsm "Más o menos."
+    n 4fsqsm "Bueno, en parte."
 
 # game/scriptcompliments.rpy:607
 translate spanish compliment_style_1b0961e4:
@@ -1876,7 +1876,7 @@ translate spanish compliment_style_305f6868:
 translate spanish compliment_style_f9c57167:
 
     # n 4fchdvlesisbr "Pfffft-!"
-    n 4fchdvlesisbr "¡Ehhh!"
+    n 4fchdvlesisbr "¡Pfff!"
 
 # game/scriptcompliments.rpy:618
 translate spanish compliment_style_52f3de6f:
@@ -1924,7 +1924,7 @@ translate spanish compliment_style_8abeb335:
 translate spanish compliment_style_ff55d02b:
 
     # n 2fsqsmlsbl "Still head-over-heels for the educated look,{w=0.5}{nw}"
-    n 2fsqsmlsbl "Todavía loquit[end_letter_gender] por el look de intelectual,{w=0.5}{nw}"
+    n 2fsqsmlsbl "Todavía loquit[end_letter_gender] por el rollo intelectual,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:628
 translate spanish compliment_style_f10c1cdf:
@@ -1942,13 +1942,13 @@ translate spanish compliment_style_366433a7:
 translate spanish compliment_style_05d9e435:
 
     # extend 2fllbglesssbr " I guess that just means I can make {i}anything{/i} look good!"
-    extend 2fllbglesssbr " ¡supongo que eso significa que hago que cualquier cosa quede bien!"
+    extend 2fllbglesssbr " ¡Supongo que todo me queda bien!"
 
 # game/scriptcompliments.rpy:631
 translate spanish compliment_style_a9247bba:
 
     # n 1fslsslesssbr "Ahaha..."
-    n 1fslsslesssbr "Jajaja..."
+    n 1fslsslesssbr "Ja, ja, ja..."
 
 # game/scriptcompliments.rpy:639
 translate spanish compliment_style_97136172:
@@ -1960,7 +1960,7 @@ translate spanish compliment_style_97136172:
 translate spanish compliment_style_66e8f99c:
 
     # extend 1nchsml " I'm just happy you like this outfit,{w=0.2} [player]!"
-    extend 1nchsml " ¡Simplemente me alegra que te guste este conjunto,{w=0.2} [player]!"
+    extend 1nchsml " ¡Me alegra que te guste este conjunto,{w=0.2} [player]!"
 
 # game/scriptcompliments.rpy:641
 translate spanish compliment_style_8ab588fb:
@@ -1990,7 +1990,7 @@ translate spanish compliment_style_9c460f55:
 translate spanish compliment_style_445dde56:
 
     # extend 3uchgnl " after all!"
-    extend 3uchgnl " ¡después de todo!"
+    extend 3uchgnl " ¡al fin y al cabo!"
 
 # game/scriptcompliments.rpy:648
 translate spanish compliment_style_bdc2d821:
@@ -2014,13 +2014,13 @@ translate spanish compliment_style_31e8ef58:
 translate spanish compliment_style_2b65fe25:
 
     # n 4fcssml "It's only natural though,{w=0.2} right?{w=0.5}{nw}"
-    n 4fcssml "Es lo natural,{w=0.2} ¿no?{w=0.5}{nw}"
+    n 4fcssml "Es normal,{w=0.2} ¿no?{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:654
 translate spanish compliment_style_12f02c0d:
 
     # extend 2fcsbgledz " I like to pride myself on my {i}superb{/i} sense of style!"
-    extend 2fcsbgledz " ¡Me gusta presumir de mi soberbio sentido del estilo!"
+    extend 2fcsbgledz " ¡Me gusta presumir de mi pedazo de sentido del estilo!"
 
 # game/scriptcompliments.rpy:655
 translate spanish compliment_style_44f33161:
@@ -2116,7 +2116,7 @@ translate spanish compliment_style_dfe78c2a:
 translate spanish compliment_style_22f16d8d:
 
     # n 4fchdvesi "Pfffft-!"
-    n 4fchdvesi "¡Ehhh!"
+    n 4fchdvesi "¡Pfff!"
 
 # game/scriptcompliments.rpy:678
 translate spanish compliment_style_6c8a503a:
@@ -2128,7 +2128,7 @@ translate spanish compliment_style_6c8a503a:
 translate spanish compliment_style_5546cb22:
 
     # n 2tlrsslsbl "You really {w=0.2}{i}aren't{/i}{w=0.2} good at this sort of thing are you,{w=0.5}{nw}"
-    n 2tlrsslsbl "Realmente {w=0.2}no{w=0.2} se te dan bien estas cosas,{w=0.2} ¿eh?{w=0.5}{nw}"
+    n 2tlrsslsbl "La verdad es que {w=0.2}no{w=0.2} se te dan bien estas cosas,{w=0.2} ¿verdad,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:680
 translate spanish compliment_style_a0f82717:
@@ -2158,7 +2158,7 @@ translate spanish compliment_style_54de8298:
 translate spanish compliment_style_ca15b967:
 
     # extend 4fcssmeme " And isn't that always what matters?"
-    extend 4fcssmeme " ¿Y no es eso lo que cuenta siempre?"
+    extend 4fcssmeme " ¿Y no es eso lo importante?"
 
 # game/scriptcompliments.rpy:685
 translate spanish compliment_style_7f2b9b63:
@@ -2188,7 +2188,7 @@ translate spanish compliment_thoughtful_5a84f0b3:
 translate spanish compliment_thoughtful_3def0cdd:
 
     # n 1ncsajl "But seriously,{w=0.2} [player] -{w=0.5}{nw}"
-    n 1ncsajl "Pero en serio,{w=0.2} [player]...{w=0.5}{nw}"
+    n 1ncsajl "Pero en serio,{w=0.2} [player] -{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:711
 translate spanish compliment_thoughtful_d6445026:
@@ -2200,7 +2200,7 @@ translate spanish compliment_thoughtful_d6445026:
 translate spanish compliment_thoughtful_2a12add5:
 
     # extend 3fcssmlesisbl " It's totally fine."
-    extend 3fcssmlesisbl " Está todo bien."
+    extend 3fcssmlesisbl " No pasa nada."
 
 # game/scriptcompliments.rpy:713
 translate spanish compliment_thoughtful_2cb4bde1:
@@ -2212,13 +2212,13 @@ translate spanish compliment_thoughtful_2cb4bde1:
 translate spanish compliment_thoughtful_19370786:
 
     # extend 2fcseml " what kind of [friend_type] would I be if I {i}wasn't{/i} at least trying to be thoughtful?"
-    extend 2fcseml " ¿qué clase de [friend_type] sería si ni siquiera intentara ser considerada?"
+    extend 2fcseml " ¿qué clase de [friend_type] sería si no intentara ser un poco considerada?"
 
 # game/scriptcompliments.rpy:716
 translate spanish compliment_thoughtful_dd90b072:
 
     # n 2fsrbglsbr "P-{w=0.2}plus it looks like you're trying just as much anyway!"
-    n 2fsrbglsbr "¡A-{w=0.2}Además parece que tú te esfuerzas lo mismo de todas formas!"
+    n 2fsrbglsbr "¡A-{w=0.2}Además, parece que tú también te esfuerzas lo mismo!"
 
 # game/scriptcompliments.rpy:717
 translate spanish compliment_thoughtful_4818c831:
@@ -2278,19 +2278,19 @@ translate spanish compliment_thoughtful_0f9cdc8b:
 translate spanish compliment_thoughtful_820706a9:
 
     # extend 2ulraj " just like I was saying before -{w=0.5}{nw}"
-    extend 2ulraj " como decía antes...{w=0.5}{nw}"
+    extend 2ulraj " como decía antes -{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:730
 translate spanish compliment_thoughtful_e24d3a3a:
 
     # extend 2fcsaj " it's really {i}not{/i} much to ask at all."
-    extend 2fcsaj " realmente no es mucho pedir."
+    extend 2fcsaj " no es mucho pedir, en serio."
 
 # game/scriptcompliments.rpy:731
 translate spanish compliment_thoughtful_e5976e84:
 
     # n 3fchgn "...So don't worry about it,{w=0.2} you goof!"
-    n 3fchgn "Así que no te preocupes,{w=0.2} bob[end_letter_gender]."
+    n 3fchgn "¡Así que no te preocupes,{w=0.2} bob[end_letter_gender]!"
 
 # game/scriptcompliments.rpy:732
 translate spanish compliment_thoughtful_7d2a139f:
@@ -2332,19 +2332,19 @@ translate spanish compliment_thoughtful_99f3a1cf:
 translate spanish compliment_thoughtful_5056bc3c:
 
     # n 1unmbo "Being a little thoughtful is what {i}most{/i} people deserve,{w=0.2} at least.{w=1}{nw}"
-    n 1unmbo "Ser un poco considerada es lo que la mayoría se merece,{w=0.2} al menos.{w=1}{nw}"
+    n 1unmbo "Ser un poco considerada con la gente es lo que merece la mayoría,{w=0.2} como mínimo.{w=1}{nw}"
 
 # game/scriptcompliments.rpy:742
 translate spanish compliment_thoughtful_c3fb5c6b:
 
     # extend 2flrca " I kinda just consider that being a decent person."
-    extend 2flrca " Más bien considero que eso es ser una persona decente."
+    extend 2flrca " Yo a eso lo llamo ser una persona decente."
 
 # game/scriptcompliments.rpy:743
 translate spanish compliment_thoughtful_597d975d:
 
     # n 2ulraj "That being said though,{w=0.2} [player]."
-    n 2ulraj "Aunque dicho esto,{w=0.2} [player]."
+    n 2ulraj "Eso sí,{w=0.2} [player]."
 
 # game/scriptcompliments.rpy:744
 translate spanish compliment_thoughtful_51175a32:
@@ -2404,7 +2404,7 @@ translate spanish compliment_thoughtful_1cda0d5c:
 translate spanish compliment_thoughtful_27fd0e26:
 
     # extend 4fsrdvlsbl " At least I {i}like{/i} to think so, anyway."
-    extend 4fsrdvlsbl " Al menos me gusta pensar eso,{w=0.2} de todas formas."
+    extend 4fsrdvlsbl " Al menos eso me gusta pensar,{w=0.2} vamos."
 
 # game/scriptcompliments.rpy:760
 translate spanish compliment_thoughtful_3db88e12:
@@ -2416,7 +2416,7 @@ translate spanish compliment_thoughtful_3db88e12:
 translate spanish compliment_thoughtful_1124f416:
 
     # extend 3nllsssbr " Being thoughtful,{w=0.2} I mean."
-    extend 3nllsssbr " Ser considerada,{w=0.2} quiero decir."
+    extend 3nllsssbr " Ser considerada,{w=0.2} vamos."
 
 # game/scriptcompliments.rpy:762
 translate spanish compliment_thoughtful_1c00287c:
@@ -2446,11 +2446,11 @@ translate spanish strings:
 
     # game/scriptcompliments.rpy:56
     old "I think you're amazing!"
-    new "¡Creo que eres increíble!"
+    new "¡Eres increíble!"
 
     # game/scriptcompliments.rpy:143
     old "I think you're beautiful!"
-    new "¡Creo que eres preciosa!"
+    new "¡Eres preciosa!"
 
     # game/scriptcompliments.rpy:264
     old "I love how confident you are!"
@@ -2458,7 +2458,7 @@ translate spanish strings:
 
     # game/scriptcompliments.rpy:328
     old "I think you're cute!"
-    new "¡Creo que eres muy mona!"
+    new "¡Eres monísima!"
 
     # game/scriptcompliments.rpy:440
     old "I love your sense of humor!"
@@ -2466,7 +2466,7 @@ translate spanish strings:
 
     # game/scriptcompliments.rpy:515
     old "You're an inspiration to me!"
-    new "¡Eres una inspiración para mí!"
+    new "¡Me inspiras un montón!"
 
     # game/scriptcompliments.rpy:567
     old "I love your sense of style!"

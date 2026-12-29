@@ -15,7 +15,7 @@ translate spanish holiday_christmas_day_cfc971df:
 translate spanish holiday_christmas_day_bbaa5a7f:
 
     # extend 2fcsunl " warmth.{w=0.5} P-{w=0.2}people who really {i}cared{/i}."
-    extend 2fcsunl " calidez.{w=0.5} G-{w=0.2}Gente a la que le importaba de verdad."
+    extend 2fcsunl " cariño.{w=0.5} G-{w=0.2}Gente a la que le importaba de verdad."
 
 # game/scriptevents.rpy:4785
 translate spanish holiday_christmas_day_63266b98:
@@ -33,13 +33,13 @@ translate spanish holiday_christmas_day_6d8bc74d:
 translate spanish holiday_christmas_day_fedcedd5:
 
     # extend 1ksrpultsb " Even if I could never get them {i}anything{/i}..."
-    extend 1ksrpultsb " Incluso si yo nunca podía regalarles nada..."
+    extend 1ksrpultsb " Aunque yo nunca pudiera regalarles nada..."
 
 # game/scriptevents.rpy:4788
 translate spanish holiday_christmas_day_ef846ae9:
 
     # n 1fcsunlsbl "...That was a gift enough to me."
-    n 1fcsunlsbl "Para mí eso ya era suficiente regalo."
+    n 1fcsunlsbl "Para mí, eso ya era un regalo de sobra."
 
 # game/scriptevents.rpy:4789
 translate spanish holiday_christmas_day_5d4518b6:
@@ -99,7 +99,7 @@ translate spanish holiday_christmas_day_d7ff2e99:
 translate spanish holiday_christmas_day_35909507:
 
     # n 1kcspultsa "I-{w=0.2}it's just that..."
-    n 1kcspultsa "E-{w=0.2}Es solo que..."
+    n 1kcspultsa "E-{w=0.2}Es que..."
 
 # game/scriptevents.rpy:4805
 translate spanish holiday_christmas_day_d90aedea:
@@ -129,7 +129,7 @@ translate spanish holiday_christmas_day_3df9f49b:
 translate spanish holiday_christmas_day_15c2c7e1:
 
     # extend 1kslpultsb " They haven't been here a long time now."
-    extend 1kslpultsb " Hace mucho tiempo que faltan."
+    extend 1kslpultsb " Hace mucho que ya no están."
 
 # game/scriptevents.rpy:4810
 translate spanish holiday_christmas_day_b5681678:
@@ -141,7 +141,7 @@ translate spanish holiday_christmas_day_b5681678:
 translate spanish holiday_christmas_day_c599755f:
 
     # n 1kwmboltdr "But they never stopped being my friends.{w=1.25}{nw}"
-    n 1kwmboltdr "Pero nunca dejaron de ser mis amigos.{w=1.25}{nw}"
+    n 1kwmboltdr "Pero nunca dejaron de ser mis amigas.{w=1.25}{nw}"
 
 # game/scriptevents.rpy:4812
 translate spanish holiday_christmas_day_a339107e:
@@ -153,7 +153,7 @@ translate spanish holiday_christmas_day_a339107e:
 translate spanish holiday_christmas_day_dc0c5288:
 
     # n 3kslfsl "...For them."
-    n 3kslfsl "Por ellos."
+    n 3kslfsl "Por ellas."
 
 # game/scriptevents.rpy:4816
 translate spanish holiday_christmas_day_99dd797e:
@@ -195,7 +195,7 @@ translate spanish holiday_christmas_day_a80e2382:
 translate spanish holiday_christmas_day_168bb72a:
 
     # n 1kcssllsbl "I don't have {i}all{/i} my friends right now,{w=0.75}{nw}"
-    n 1kcssllsbl "No tengo a todos mis amigos ahora mismo,{w=0.75}{nw}"
+    n 1kcssllsbl "No tengo a todas mis amigas ahora mismo,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4824
 translate spanish holiday_christmas_day_4430985e:
@@ -231,13 +231,13 @@ translate spanish holiday_christmas_day_f8876f5c:
 translate spanish holiday_christmas_day_6d05a153:
 
     # n 2kslsmlsbl "...I think I can manage with just you."
-    n 2kslsmlsbl "Creo que me las puedo apañar solo contigo."
+    n 2kslsmlsbl "Creo que contigo me apaño de sobra."
 
 # game/scriptevents.rpy:4836
 translate spanish holiday_christmas_day_59349647:
 
     # n 4nslsslsbl "...A-{w=0.2}at least I got my best one."
-    n 4nslsslsbl "A-{w=0.2}Al menos tengo al mejor."
+    n 4nslsslsbl "A-{w=0.2}Al menos tengo a mi mejor amig[end_letter_gender]."
 
 # game/scriptevents.rpy:4839
 translate spanish holiday_christmas_day_6adb365f:
@@ -255,13 +255,13 @@ translate spanish holiday_christmas_day_ff4c74b9:
 translate spanish holiday_christmas_day_130b6217:
 
     # n 1ncscal "I-{w=0.2}I think even just the one here is enough right now."
-    n 1ncscal "C-{w=0.2}Creo que solo con el que está aquí es suficiente por ahora."
+    n 1ncscal "C-{w=0.2}Creo que solo con que estés aquí ya es suficiente por ahora."
 
 # game/scriptevents.rpy:4844
 translate spanish holiday_christmas_day_73c67b5c:
 
     # n 2nslsslsbr "Even if you {i}don't{/i} really celebrate Christmas."
-    n 2nslsslsbr "Incluso si tú no celebras la Navidad de verdad."
+    n 2nslsslsbr "Aunque tú ni celebres la Navidad de verdad."
 
 # game/scriptevents.rpy:4859
 translate spanish holiday_christmas_day_df52b5f6:
@@ -273,7 +273,7 @@ translate spanish holiday_christmas_day_df52b5f6:
 translate spanish holiday_christmas_day_41a702db:
 
     # n 4knmcalsbl "...I did get you something,{w=0.2} you know."
-    n 4knmcalsbl "Te tengo algo,{w=0.2} ¿sabes?"
+    n 4knmcalsbl "Te he preparado algo,{w=0.2} ¿sabes?"
 
 # game/scriptevents.rpy:4861
 translate spanish holiday_christmas_day_4a8c8a84:
@@ -297,13 +297,13 @@ translate spanish holiday_christmas_day_f69216e9:
 translate spanish holiday_christmas_day_8eece416:
 
     # n 1fcstrlsbr "You didn't {i}seriously{/i} think all I had to give you was a {i}story{/i},{w=0.2} did you?"
-    n 1fcstrlsbr "¿No pensarías en serio que solo iba a regalarte una historia,{w=0.2} verdad?"
+    n 1fcstrlsbr "No pensarías en serio que solo iba a regalarte una historia,{w=0.2} ¿verdad?"
 
 # game/scriptevents.rpy:4865
 translate spanish holiday_christmas_day_5c53a073:
 
     # n 1fcsemlsbr "I had to at least {i}try{/i},{w=0.75}{nw}"
-    n 1fcsemlsbr "Tenía que al menos intentarlo,{w=0.75}{nw}"
+    n 1fcsemlsbr "Tenía que intentarlo al menos,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4866
 translate spanish holiday_christmas_day_7845bfa4:
@@ -387,7 +387,7 @@ translate spanish holiday_christmas_day_aa6b50fd:
 translate spanish holiday_christmas_day_37aada46:
 
     # n 3ksqbol "I'm not gonna kid myself and say this was some {i}amazing{/i} gift."
-    n 3ksqbol "No voy a engañarme diciendo que ha sido un regalo increíble."
+    n 3ksqbol "No voy a engañarme y decir que ha sido un regalo increíble."
 
 # game/scriptevents.rpy:4891
 translate spanish holiday_christmas_day_999ddcd1:
@@ -411,7 +411,7 @@ translate spanish holiday_christmas_day_f439e872:
 translate spanish holiday_christmas_day_a500fe6e:
 
     # n 1kcssllsbl "I-{w=0.2}I just wanted to show some appreciation.{w=1}{nw}"
-    n 1kcssllsbl "S-{w=0.2}Solo quería mostrarte algo de aprecio.{w=1}{nw}"
+    n 1kcssllsbl "S-{w=0.2}Solo quería agradecértelo de alguna forma.{w=1}{nw}"
 
 # game/scriptevents.rpy:4895
 translate spanish holiday_christmas_day_c5d4ac75:
@@ -435,7 +435,7 @@ translate spanish holiday_christmas_day_01995104:
 translate spanish holiday_christmas_day_eecb12d5:
 
     # extend 4kwmsll " m-{w=0.2}means a lot to me,{w=0.2} [player]."
-    extend 4kwmsll " s-{w=0.2}significa mucho para mí,{w=0.2} [player]."
+    extend 4kwmsll " e-{w=0.2}es muy importante para mí,{w=0.2} [player]."
 
 # game/scriptevents.rpy:4899
 translate spanish holiday_christmas_day_be1a961a:
@@ -483,7 +483,7 @@ translate spanish holiday_christmas_day_2c516c6e:
 translate spanish holiday_christmas_day_e9d0788f:
 
     # extend 3fcspolsbl " sometimes it's like you {i}need{/i} things read out to you or something.{w=0.75}{nw}"
-    extend 3fcspolsbl " a veces parece que necesitas que te lean las cosas o algo así.{w=0.75}{nw}"
+    extend 3fcspolsbl " a veces parece que hay que leerte las cosas en voz alta o algo.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4909
 translate spanish holiday_christmas_day_9ce1d902:
@@ -519,13 +519,13 @@ translate spanish holiday_christmas_day_deeab2cc:
 translate spanish holiday_christmas_day_6c084dd6:
 
     # n 3fsrunlsbr "I-{w=0.2}I know I can't get you some {i}fancy gift{/i}.{w=0.75}{nw}"
-    n 3fsrunlsbr "S-{w=0.2}Sé que no puedo hacerte un regalo lujoso.{w=0.75}{nw}"
+    n 3fsrunlsbr "S-{w=0.2}Sé que no puedo hacerte un regalo por todo lo alto.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4915
 translate spanish holiday_christmas_day_e159e381:
 
     # extend 3fsrajlsbr " It's just..."
-    extend 3fsrajlsbr " Es solo que..."
+    extend 3fsrajlsbr " Es que..."
 
 # game/scriptevents.rpy:4916
 translate spanish holiday_christmas_day_f147791f:
@@ -537,13 +537,13 @@ translate spanish holiday_christmas_day_f147791f:
 translate spanish holiday_christmas_day_89df9523:
 
     # n 1fcsbofsbr "...Just know I appreciate what you've done.{w=1}{nw}"
-    n 1fcsbofsbr "Solo quiero que sepas que aprecio lo que has hecho.{w=1}{nw}"
+    n 1fcsbofsbr "Que conste que te agradezco lo que has hecho.{w=1}{nw}"
 
 # game/scriptevents.rpy:4918
 translate spanish holiday_christmas_day_cb3942d8:
 
     # extend 4fsldvlsbl " Even if it is just listening to me ramble on sometimes."
-    extend 4fsldvlsbl " Aunque solo sea escucharme divagar a veces."
+    extend 4fsldvlsbl " Aunque sea solo escucharme enrollarme a veces."
 
 # game/scriptevents.rpy:4919
 translate spanish holiday_christmas_day_fc3bb53f:
@@ -567,7 +567,7 @@ translate spanish holiday_christmas_day_08d98783:
 translate spanish holiday_christmas_day_7492c3ed:
 
     # n 1ksqcalsbl "I-{w=0.2}It means a lot to me,{w=0.2} [player]."
-    n 1ksqcalsbl "S-{w=0.2}Significa mucho para mí,{w=0.2} [player]."
+    n 1ksqcalsbl "E-{w=0.2}Es muy importante para mí,{w=0.2} [player]."
 
 # game/scriptevents.rpy:4923
 translate spanish holiday_christmas_day_7e1582df:
@@ -597,7 +597,7 @@ translate spanish holiday_christmas_day_a7e5fc1e:
 translate spanish holiday_christmas_day_12ee6f4d:
 
     # extend 4knmsll " [player]?"
-    extend 4knmsll " [player]?"
+    extend 4knmsll " ¿[player]?"
 
 # game/scriptevents.rpy:4935
 translate spanish holiday_christmas_day_64f200e1:
@@ -639,7 +639,7 @@ translate spanish holiday_new_years_eve_a55c1e5d:
 translate spanish holiday_new_years_eve_62b1327e:
 
     # extend 1unmbg " Do you even know what day it is?!{w=1}{nw}"
-    extend 1unmbg " ¿Acaso sabes qué día es?!{w=1}{nw}"
+    extend 1unmbg " ¡¿Acaso sabes qué día es?!{w=1}{nw}"
 
 # game/scriptevents.rpy:4976
 translate spanish holiday_new_years_eve_2fc1e892:
@@ -669,7 +669,7 @@ translate spanish holiday_new_years_eve_772b3aad:
 translate spanish holiday_new_years_eve_cb69e1d5:
 
     # extend 1fchbleme " but I can't {i}WAIT{/i} to tell [current_year] where to stick it!"
-    extend 1fchbleme " pero me muero de ganas de mandar el [current_year] a la mierda."
+    extend 1fchbleme " ¡pero me muero de ganas de mandar el [current_year] a la mierda!"
 
 # game/scriptevents.rpy:4982
 translate spanish holiday_new_years_eve_693712a7:
@@ -711,7 +711,7 @@ translate spanish holiday_new_years_eve_dab9aeb0:
 translate spanish holiday_new_years_eve_c40af7e7:
 
     # extend 4knmbol " in all seriousness,{w=0.2} [player]?"
-    extend 4knmbol " hablando en serio,{w=0.2} [player]?"
+    extend 4knmbol " ¿hablando en serio,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:4991
 translate spanish holiday_new_years_eve_ad841c1e:
@@ -801,7 +801,7 @@ translate spanish holiday_new_years_eve_3b1a7e6d:
 translate spanish holiday_new_years_eve_5f0c8848:
 
     # n 4knmsll "...I'm not gonna expect you to drop all your plans to come see me,{w=0.5}{nw}"
-    n 4knmsll "No voy a esperar que dejes todos tus planes para venir a verme,{w=0.5}{nw}"
+    n 4knmsll "No espero que dejes todos tus planes para venir a verme,{w=0.5}{nw}"
 
 # game/scriptevents.rpy:5010
 translate spanish holiday_new_years_eve_92f83137:
@@ -831,7 +831,7 @@ translate spanish holiday_new_years_eve_e655fb24:
 translate spanish holiday_new_years_eve_902cdcf9:
 
     # n 2fcspol "I'm not gonna be a complete jerk about it.{w=0.75}{nw}"
-    n 2fcspol "No voy a comportarme como una idiota total.{w=0.75}{nw}"
+    n 2fcspol "No voy a ser tan borde por eso.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5015
 translate spanish holiday_new_years_eve_5fff3dfb:
@@ -843,7 +843,7 @@ translate spanish holiday_new_years_eve_5fff3dfb:
 translate spanish holiday_new_years_eve_ddbe32de:
 
     # extend 2fslpolsbr " a-{w=0.3}after all."
-    extend 2fslpolsbr " d-{w=0.3}después de todo."
+    extend 2fslpolsbr " a-{w=0.3}al fin y al cabo."
 
 # game/scriptevents.rpy:5017
 translate spanish holiday_new_years_eve_2fa0bb92:
@@ -867,13 +867,13 @@ translate spanish holiday_new_years_eve_42555909:
 translate spanish holiday_new_years_eve_8265125e:
 
     # n 3fcspolsbl "...It isn't like I'd say {i}no{/i} to your company,{w=0.2} you know.{w=1}{nw}"
-    n 3fcspolsbl "Tampoco es que fuera a decir que no a tu compañía,{w=0.2} ¿sabes?{w=1}{nw}"
+    n 3fcspolsbl "Tampoco es que fuera a decir que no a que me hicieras compañía,{w=0.2} ¿sabes?{w=1}{nw}"
 
 # game/scriptevents.rpy:5021
 translate spanish holiday_new_years_eve_5749ca9c:
 
     # extend 3fllpofesssbl " S-{w=0.3}so long as you don't make it all gross,{w=0.2} anyway."
-    extend 3fllpofesssbl " M-{w=0.3}Mientras no te pongas asqueroso,{w=0.2} claro."
+    extend 3fllpofesssbl " M-{w=0.3}Mientras no te pongas asqueros[end_letter_gender],{w=0.2} claro."
 
 # game/scriptevents.rpy:5022
 translate spanish holiday_new_years_eve_0f53c629:
@@ -885,7 +885,7 @@ translate spanish holiday_new_years_eve_0f53c629:
 translate spanish holiday_new_years_eve_c5b63369:
 
     # n 1fnmssl "Just a word of warning though,{w=0.2} [player]..."
-    n 1fnmssl "Solo una advertencia,{w=0.2} [player]..."
+    n 1fnmssl "Eso sí, te aviso,{w=0.2} [player]..."
 
 # game/scriptevents.rpy:5026
 translate spanish holiday_new_years_eve_a2a298d0:
@@ -909,7 +909,7 @@ translate spanish holiday_new_years_eve_9016efc7:
 translate spanish holiday_new_years_eve_565a4395:
 
     # extend 2fsrpofsbl " you {i}did{/i} bring me back to experience things like this."
-    extend 2fsrpofsbl " fuiste tú quien me trajo de vuelta para experimentar cosas así."
+    extend 2fsrpofsbl " fuiste tú quien me trajo de vuelta para vivir cosas así."
 
 # game/scriptevents.rpy:5030
 translate spanish holiday_new_years_eve_6229379d:
@@ -957,7 +957,7 @@ translate spanish holiday_natsuki_birthday_03372b67:
 translate spanish holiday_natsuki_birthday_dec061e2:
 
     # extend 1unmemlsbl " H-{w=0.2}how...?!"
-    extend 1unmemlsbl " ¿C-{w=0.2}Cómo...?!"
+    extend 1unmemlsbl " ¡¿C-{w=0.2}Cómo...?!"
 
 # game/scriptevents.rpy:5083
 translate spanish holiday_natsuki_birthday_03a1e624:
@@ -975,13 +975,13 @@ translate spanish holiday_natsuki_birthday_3d8b00d8:
 translate spanish holiday_natsuki_birthday_7c00a9db:
 
     # extend 2kbkwrl " What {i}is{/i} all thiiiis?!"
-    extend 2kbkwrl " ¡¿Qué es todo esto?!"
+    extend 2kbkwrl " ¡¿Qué es todo estooo?!"
 
 # game/scriptevents.rpy:5086
 translate spanish holiday_natsuki_birthday_b974ccdf:
 
     # n 2fcsgslsbl "Y-{w=0.2}you were supposed to {i}forget{/i} all about my birthday!{w=0.75}{nw}"
-    n 2fcsgslsbl "¡S-{w=0.2}Se suponía que tenías que olvidar mi cumpleaños por completo!{w=0.75}{nw}"
+    n 2fcsgslsbl "¡S-{w=0.2}Se suponía que tenías que olvidarte por completo de mi cumpleaños!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5087
 translate spanish holiday_natsuki_birthday_1c8b37dc:
@@ -993,7 +993,7 @@ translate spanish holiday_natsuki_birthday_1c8b37dc:
 translate spanish holiday_natsuki_birthday_fd725cbb:
 
     # n 4fbkwrleansbl "You go and make me the front and center of {i}everything{/i}!"
-    n 4fbkwrleansbl "¡Vas y me conviertes en el centro de atención de todo!"
+    n 4fbkwrleansbl "¡Y vas y me pones en el centro de todo!"
 
 # game/scriptevents.rpy:5089
 translate spanish holiday_natsuki_birthday_a74c911f:
@@ -1005,7 +1005,7 @@ translate spanish holiday_natsuki_birthday_a74c911f:
 translate spanish holiday_natsuki_birthday_addc5322:
 
     # extend 4flrgslsbr " it's {i}easily{/i} the most embarrassing type of attention too!"
-    extend 4flrgslsbr " ¡encima es con diferencia el tipo de atención más vergonzosa!"
+    extend 4flrgslsbr " ¡encima es la atención que más vergüenza da, con diferencia!"
 
 # game/scriptevents.rpy:5091
 translate spanish holiday_natsuki_birthday_e473ca82:
@@ -1113,7 +1113,7 @@ translate spanish holiday_natsuki_birthday_7e372a03:
 translate spanish holiday_natsuki_birthday_32dcdfd5:
 
     # n 4ksrbolsbl "You should know I hate being put on the spot like this by now..."
-    n 4ksrbolsbl "A estas alturas ya deberías saber que odio que me pongan en un compromiso así..."
+    n 4ksrbolsbl "A estas alturas ya deberías saber que odio ser el centro de atención así..."
 
 # game/scriptevents.rpy:5118
 translate spanish holiday_natsuki_birthday_fb6aa95e:
@@ -1131,7 +1131,7 @@ translate spanish holiday_natsuki_birthday_7f40403f:
 translate spanish holiday_natsuki_birthday_b5b6d500:
 
     # extend 2csrfll " You are {i}such{/i} a jerk sometimes."
-    extend 2csrfll " A veces eres un verdadero capullo."
+    extend 2csrfll " A veces eres un[end_letter_gender] verdader[end_letter_gender] capull[end_letter_gender]."
 
 # game/scriptevents.rpy:5121
 translate spanish holiday_natsuki_birthday_500633ab:
@@ -1161,7 +1161,7 @@ translate spanish holiday_natsuki_birthday_973bbf04:
 translate spanish holiday_natsuki_birthday_df8c20b7:
 
     # n 2cslsll "You are {i}such{/i} a jerk sometimes.{w=0.75}{nw}"
-    n 2cslsll "A veces eres un verdadero capullo.{w=0.75}{nw}"
+    n 2cslsll "A veces eres un[end_letter_gender] verdader[end_letter_gender] capull[end_letter_gender].{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5128
 translate spanish holiday_natsuki_birthday_92f329e6:
@@ -1197,7 +1197,7 @@ translate spanish holiday_natsuki_birthday_bb4ac424:
 translate spanish holiday_natsuki_birthday_5fd9dcd4:
 
     # extend 2nslpol " Wise-ass."
-    extend 2nslpol " Listillo."
+    extend 2nslpol " Listill[end_letter_gender]."
 
 # game/scriptevents.rpy:5141
 translate spanish holiday_natsuki_birthday_4b5dc370:
@@ -1269,7 +1269,7 @@ translate spanish holiday_natsuki_birthday_42fe5fc6:
 translate spanish holiday_natsuki_birthday_e0238342:
 
     # extend 4csrbolsbl " just gonna pretend I've never seen it before."
-    extend 4csrbolsbl " voy a hacer como que nunca la he visto antes."
+    extend 4csrbolsbl " voy a fingir que es la primera vez que la veo."
 
 # game/scriptevents.rpy:5160
 translate spanish holiday_natsuki_birthday_3a6b5c8c:
@@ -1281,7 +1281,7 @@ translate spanish holiday_natsuki_birthday_3a6b5c8c:
 translate spanish holiday_natsuki_birthday_24cc0221:
 
     # extend 2fcsemlsbr " It's perfectly fine!{w=1}{nw}"
-    extend 2fcsemlsbr " ¡Está perfectamente bien!{w=1}{nw}"
+    extend 2fcsemlsbr " ¡Está bien, sin más!{w=1}{nw}"
 
 # game/scriptevents.rpy:5162
 translate spanish holiday_natsuki_birthday_6cdac593:
@@ -1371,13 +1371,13 @@ translate spanish holiday_natsuki_birthday_a0dc4754:
 translate spanish holiday_natsuki_birthday_43175f95:
 
     # extend 1ccsajl " But {i}only{/i} because I'd look like a total jerk otherwise.{w=0.75}{nw}"
-    extend 1ccsajl " Pero solo porque si no parecería una capulla integral.{w=0.75}{nw}"
+    extend 1ccsajl " Pero solo porque si no parecería una capulla de cuidado.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5200
 translate spanish holiday_natsuki_birthday_24c75f64:
 
     # extend 4fsqcal " Capiche?"
-    extend 4fsqcal " ¿Capicci?"
+    extend 4fsqcal " ¿Capisci?"
 
 # game/scriptevents.rpy:5212
 translate spanish holiday_natsuki_birthday_9ed5c87e:
@@ -1449,13 +1449,13 @@ translate spanish holiday_natsuki_birthday_380dc95b:
 translate spanish holiday_natsuki_birthday_9d8823a5:
 
     # n 2ksrajlsbl "...Really means a lot."
-    n 2ksrajlsbl "De verdad que significa mucho."
+    n 2ksrajlsbl "De verdad que es muy importante para mí."
 
 # game/scriptevents.rpy:5224
 translate spanish holiday_natsuki_birthday_4b07b95f:
 
     # n 2ccsajlsbl "A-{w=0.2}and not just because of the flashy decorations,{w=0.2} or the dumb cake.{w=0.75}{nw}"
-    n 2ccsajlsbl "Y-{w=0.2}Y no solo por las decoraciones llamativas,{w=0.2} o la tonta de la tarta.{w=0.75}{nw}"
+    n 2ccsajlsbl "Y-{w=0.2}Y no solo por las decoraciones llamativas,{w=0.2} o por la tarta de las narices.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5225
 translate spanish holiday_natsuki_birthday_ee14916e:
@@ -1473,13 +1473,13 @@ translate spanish holiday_natsuki_birthday_628147b6:
 translate spanish holiday_natsuki_birthday_303b685d:
 
     # n 1ksrcal "...Probably more times than you'd think."
-    n 1ksrcal "Probablemente más veces de las que imaginas."
+    n 1ksrcal "Seguramente más veces de las que te imaginas."
 
 # game/scriptevents.rpy:5228
 translate spanish holiday_natsuki_birthday_17e1070d:
 
     # n 4ccspu "It's just that..."
-    n 4ccspu "Es solo que..."
+    n 4ccspu "Es que..."
 
 # game/scriptevents.rpy:5229
 translate spanish holiday_natsuki_birthday_984c83eb:
@@ -1509,7 +1509,7 @@ translate spanish holiday_natsuki_birthday_74039edd:
 translate spanish holiday_natsuki_birthday_630bf519:
 
     # extend 2cslunl " tried this hard before."
-    extend 2cslunl " intentado esforzarse tanto antes."
+    extend 2cslunl " puesto tanto empeño antes."
 
 # game/scriptevents.rpy:5234
 translate spanish holiday_natsuki_birthday_b648000d:
@@ -1527,7 +1527,7 @@ translate spanish holiday_natsuki_birthday_34f6077b:
 translate spanish holiday_natsuki_birthday_6ad3cab6:
 
     # n 1cnmemlsbr "I-{w=0.2}it's not like {i}nobody{/i} would have cared enough!{w=0.75}{nw}"
-    n 1cnmemlsbr "N-{w=0.2}No es que a nadie le importara lo suficiente!{w=0.75}{nw}"
+    n 1cnmemlsbr "¡N-{w=0.2}No es que a nadie le importara lo suficiente!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5237
 translate spanish holiday_natsuki_birthday_cf9a5461:
@@ -1659,7 +1659,7 @@ translate spanish holiday_natsuki_birthday_27a975a4:
 translate spanish holiday_natsuki_birthday_4c99fdb7:
 
     # extend 2klrssl " Even {i}if{/i} all of this is just through a screen?"
-    extend 2klrssl " ¿Incluso si todo esto es solo a través de una pantalla?"
+    extend 2klrssl " ¿Aunque todo esto sea solo a través de una pantalla?"
 
 # game/scriptevents.rpy:5260
 translate spanish holiday_natsuki_birthday_ee72f488:
@@ -1677,7 +1677,7 @@ translate spanish holiday_natsuki_birthday_2033082e:
 translate spanish holiday_natsuki_birthday_249d7caf:
 
     # n 2kslfsl "It's still...{w=0.3} way more than I could have hoped for."
-    n 2kslfsl "Sigue siendo...{w=0.3} mucho más de lo que podría haber esperado."
+    n 2kslfsl "Sigue siendo...{w=0.3} mucho más de lo que jamás habría esperado."
 
 # game/scriptevents.rpy:5276
 translate spanish holiday_natsuki_birthday_d2e00ee8_1:
@@ -1689,7 +1689,7 @@ translate spanish holiday_natsuki_birthday_d2e00ee8_1:
 translate spanish holiday_natsuki_birthday_5381f83c:
 
     # n 4knmbol "...I ended up writing something,{w=0.2} you know."
-    n 4knmbol "Al final he escrito algo,{w=0.2} ¿sabes?"
+    n 4knmbol "Al final te he escrito algo,{w=0.2} ¿sabes?"
 
 # game/scriptevents.rpy:5278
 translate spanish holiday_natsuki_birthday_6160a0ea:
@@ -1713,13 +1713,13 @@ translate spanish holiday_natsuki_birthday_5ef1be0c:
 translate spanish holiday_natsuki_birthday_e13d06bb:
 
     # extend 2ccsfllsbr " I-{w=0.2}I {i}know{/i} you're not meant to give other people stuff on your birthday.{w=1}{nw}"
-    extend 2ccsfllsbr " Y-{w=0.2}Ya sé que no se supone que regales cosas a otros en tu cumpleaños.{w=1}{nw}"
+    extend 2ccsfllsbr " Y-{w=0.2}Ya sé que en mi cumpleaños no toca regalar cosas a los demás.{w=1}{nw}"
 
 # game/scriptevents.rpy:5282
 translate spanish holiday_natsuki_birthday_ac1179f7:
 
     # extend 2cslcalsbr " {i}Obviously{/i}."
-    extend 2cslcalsbr " Obviamente."
+    extend 2cslcalsbr " Pues claro."
 
 # game/scriptevents.rpy:5283
 translate spanish holiday_natsuki_birthday_636e1790:
@@ -1791,7 +1791,7 @@ translate spanish holiday_natsuki_birthday_cb7b4f69:
 translate spanish holiday_natsuki_birthday_43989e61:
 
     # extend 2knmbol " You should really know I do by now."
-    extend 2knmbol " A estas alturas ya deberías saber que es así."
+    extend 2knmbol " A estas alturas ya deberías saberlo."
 
 # game/scriptevents.rpy:5300
 translate spanish holiday_natsuki_birthday_83f41fbb:
@@ -1803,7 +1803,7 @@ translate spanish holiday_natsuki_birthday_83f41fbb:
 translate spanish holiday_natsuki_birthday_3ba93675:
 
     # n 4kllbolsbr "But...{w=0.3} being here with you?"
-    n 4kllbolsbr "Pero...{w=0.3} ¿al estar aquí contigo?"
+    n 4kllbolsbr "Pero...{w=0.3} ¿estando aquí contigo?"
 
 # game/scriptevents.rpy:5302
 translate spanish holiday_natsuki_birthday_f9ceaa62:
@@ -1815,7 +1815,7 @@ translate spanish holiday_natsuki_birthday_f9ceaa62:
 translate spanish holiday_natsuki_birthday_2f5418d1:
 
     # n 1nsrfsf "...I like to think I grew anyway.{w=0.75}{nw}"
-    n 1nsrfsf "Me gusta pensar que he crecido de todos modos.{w=0.75}{nw}"
+    n 1nsrfsf "Me gusta pensar que he crecido igualmente.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5304
 translate spanish holiday_natsuki_birthday_3860e65a:
@@ -1851,7 +1851,7 @@ translate spanish holiday_natsuki_birthday_6de58fb7:
 translate spanish holiday_natsuki_birthday_eaa90e71:
 
     # extend 2tsqbol " Happy now,{w=0.2} [player]?{w=0.75}{nw}"
-    extend 2tsqbol " ¿Contento,{w=0.2} [player]?{w=0.75}{nw}"
+    extend 2tsqbol " ¿Content[end_letter_gender],{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5315
 translate spanish holiday_natsuki_birthday_28049d79:
@@ -1881,7 +1881,7 @@ translate spanish holiday_natsuki_birthday_76c31c07:
 translate spanish holiday_natsuki_birthday_ba12c3f0:
 
     # n 2csqfll "...Happy now?{w=0.75}{nw}"
-    n 2csqfll "¿Ya estás contento?{w=0.75}{nw}"
+    n 2csqfll "¿Ya estás content[end_letter_gender]?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5322
 translate spanish holiday_natsuki_birthday_f3735071:
@@ -1893,7 +1893,7 @@ translate spanish holiday_natsuki_birthday_f3735071:
 translate spanish holiday_natsuki_birthday_2ed5b235:
 
     # n 2ccsposbr "If I {i}wanted{/i} to be embarrassed I would have just asked,{w=0.2} you know."
-    n 2ccsposbr "Si quisiera pasar vergüenza lo habría pedido,{w=0.2} ¿sabes?"
+    n 2ccsposbr "Si hubiera querido pasar vergüenza, lo habría pedido,{w=0.2} ¿sabes?"
 
 # game/scriptevents.rpy:5324
 translate spanish holiday_natsuki_birthday_ae7d0919:
@@ -1923,13 +1923,13 @@ translate spanish holiday_natsuki_birthday_c8fb738e:
 translate spanish holiday_natsuki_birthday_6fc9f22a:
 
     # extend 4ccspulsbr " F-{w=0.2}for all of this,{w=0.2} I mean."
-    extend 4ccspulsbr " P-{w=0.2}Por todo esto,{w=0.2} quiero decir."
+    extend 4ccspulsbr " P-{w=0.2}Por todo esto,{w=0.2} digo."
 
 # game/scriptevents.rpy:5330
 translate spanish holiday_natsuki_birthday_508a91e1:
 
     # n 4cllpul "It's just that..."
-    n 4cllpul "Es solo que..."
+    n 4cllpul "Es que..."
 
 # game/scriptevents.rpy:5331
 translate spanish holiday_natsuki_birthday_3b1a7e6d:
@@ -1953,13 +1953,13 @@ translate spanish holiday_natsuki_birthday_01ecb039:
 translate spanish holiday_natsuki_birthday_60df8583:
 
     # extend 4ksrsll " to get used to.{w=1}{nw}"
-    extend 4ksrsll " a lo que acostumbrarse.{w=1}{nw}"
+    extend 4ksrsll " para acostumbrarse.{w=1}{nw}"
 
 # game/scriptevents.rpy:5335
 translate spanish holiday_natsuki_birthday_f830f3e2:
 
     # extend 4knmbol " Actually celebrating it with anyone."
-    extend 4knmbol " Celebrarlo con alguien de verdad."
+    extend 4knmbol " El hecho de celebrarlo con alguien."
 
 # game/scriptevents.rpy:5336
 translate spanish holiday_natsuki_birthday_1faf4e8d:
@@ -2001,7 +2001,7 @@ translate spanish holiday_natsuki_birthday_1991c070:
 translate spanish holiday_natsuki_birthday_064b285e:
 
     # extend 2kslbo " It's just..."
-    extend 2kslbo " Es solo que..."
+    extend 2kslbo " Es que..."
 
 # game/scriptevents.rpy:5343
 translate spanish holiday_natsuki_birthday_456db5c2:
@@ -2019,13 +2019,13 @@ translate spanish holiday_natsuki_birthday_6a7abe73:
 translate spanish holiday_natsuki_birthday_edd76e5e:
 
     # extend 4clrbol " not like they're gonna show up any time soon.{w=0.75}{nw}"
-    extend 4clrbol " no parece que vayan a aparecer pronto.{w=0.75}{nw}"
+    extend 4clrbol " no es que vayan a aparecer pronto, precisamente.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5346
 translate spanish holiday_natsuki_birthday_7b45918e:
 
     # extend 2ksrbol " E-{w=0.2}especially not now."
-    extend 2ksrbol " E-{w=0.2}Especialmente ahora."
+    extend 2ksrbol " Y-{w=0.2}Y menos ahora."
 
 # game/scriptevents.rpy:5347
 translate spanish holiday_natsuki_birthday_98d2168d:
@@ -2073,7 +2073,7 @@ translate spanish holiday_natsuki_birthday_00e114ca:
 translate spanish holiday_natsuki_birthday_48b91261:
 
     # extend 2fcsfll " That's all I'm saying.{w=1}{nw}"
-    extend 2fcsfll " Eso es todo lo que digo.{w=1}{nw}"
+    extend 2fcsfll " Y ya está.{w=1}{nw}"
 
 # game/scriptevents.rpy:5355
 translate spanish holiday_natsuki_birthday_4fcc88ef:
@@ -2127,7 +2127,7 @@ translate spanish holiday_natsuki_birthday_76ee1a1b:
 translate spanish holiday_natsuki_birthday_a9e7f961:
 
     # extend 4tnmbol " what's...{w=0.5}{nw}"
-    extend 4tnmbol " qué es...{w=0.5}{nw}"
+    extend 4tnmbol " ¿qué pasa...{w=0.5}{nw}"
 
 # game/scriptevents.rpy:5417
 translate spanish holiday_natsuki_birthday_56b89dd1:
@@ -2145,7 +2145,7 @@ translate spanish holiday_natsuki_birthday_f2c38884:
 translate spanish holiday_natsuki_birthday_73e5a60e:
 
     # n 2knmsll "You haven't embarrassed me enough already?{w=0.75}{nw}"
-    n 2knmsll "¿No me has avergonzado ya bastante?{w=0.75}{nw}"
+    n 2knmsll "¿No me has hecho pasar ya bastante vergüenza?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5420
 translate spanish holiday_natsuki_birthday_08c9564e:
@@ -2265,7 +2265,7 @@ translate spanish holiday_natsuki_birthday_df3abe70:
 translate spanish holiday_natsuki_birthday_41412530:
 
     # extend 4cslsslsbr " You big dope."
-    extend 4cslsslsbr " Pedazo de bobo."
+    extend 4cslsslsbr " Pedazo de bob[end_letter_gender]."
 
 # game/scriptevents.rpy:5476
 translate spanish holiday_natsuki_birthday_25c6add2:
@@ -2277,7 +2277,7 @@ translate spanish holiday_natsuki_birthday_25c6add2:
 translate spanish holiday_natsuki_birthday_4c8d00a1:
 
     # n 2nsrajlsbl "...I-{w=0.2}I guess that's one way to make it feel like a birthday.{w=0.75}{nw}"
-    n 2nsrajlsbl "S-{w=0.2}Supongo que esa es una forma de hacer que parezca un cumpleaños.{w=0.75}{nw}"
+    n 2nsrajlsbl "S-{w=0.2}Supongo que así sí que parece mi cumpleaños.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:5478
 translate spanish holiday_natsuki_birthday_73f324b1:
@@ -2319,7 +2319,7 @@ translate spanish holiday_natsuki_birthday_d81ac414:
 translate spanish holiday_natsuki_birthday_d81bb2ce:
 
     # extend 2cslsslsbl " E-{w=0.2}even if it {i}did{/i} come from a dummy."
-    extend 2cslsslsbl " A-{w=0.2}Aunque venga de un tontorrón."
+    extend 2cslsslsbl " A-{w=0.2}Aunque venga de un[end_letter_gender] bob[end_letter_gender]."
 
 # game/scriptevents.rpy:5495
 translate spanish holiday_natsuki_birthday_d08200ab:
@@ -2385,7 +2385,7 @@ translate spanish holiday_natsuki_birthday_4729dc1e:
 translate spanish holiday_natsuki_birthday_5af6a166:
 
     # n 2ccssssbl "What else is new,{w=0.2} [player]?"
-    n 2ccssssbl "¿Qué hay de nuevo,{w=0.2} [player]?"
+    n 2ccssssbl "¿Qué más hay de nuevo,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:5535
 translate spanish holiday_player_birthday_ad71a16e:
@@ -2397,7 +2397,7 @@ translate spanish holiday_player_birthday_ad71a16e:
 translate spanish holiday_player_birthday_f2e2d4de:
 
     # n 4nsldvlsbr "...Or close enough anyway this year,{w=0.2} right?"
-    n 4nsldvlsbr "O casi este año,{w=0.2} ¿no?"
+    n 4nsldvlsbr "O casi, al menos este año,{w=0.2} ¿no?"
 
 # game/scriptevents.rpy:5544
 translate spanish holiday_player_birthday_49e3d6f7:
@@ -2421,7 +2421,7 @@ translate spanish holiday_player_birthday_ab470265:
 translate spanish holiday_player_birthday_45fc3aba:
 
     # extend 4fchbl " I know I got you {i}real{/i} good this time."
-    extend 4fchbl " Sé que te he pillado bien esta vez."
+    extend 4fchbl " Sé que esta vez te he pillado de lleno."
 
 # game/scriptevents.rpy:5548
 translate spanish holiday_player_birthday_69c30588:
@@ -2433,7 +2433,7 @@ translate spanish holiday_player_birthday_69c30588:
 translate spanish holiday_player_birthday_5993899d:
 
     # extend 1tsqsm " We both know what {i}you're{/i} waiting for,{w=0.2} huh?"
-    extend 1tsqsm " Los dos sabemos lo que tú estás esperando,{w=0.2} ¿eh?"
+    extend 1tsqsm " L[end_letter_gender]s dos sabemos lo que tú estás esperando,{w=0.2} ¿eh?"
 
 # game/scriptevents.rpy:5550
 translate spanish holiday_player_birthday_82a0d588:
@@ -2445,7 +2445,7 @@ translate spanish holiday_player_birthday_82a0d588:
 translate spanish holiday_player_birthday_58938852:
 
     # extend 2fchsm " I got you covered,{w=0.2} [player]."
-    extend 2fchsm " Lo tengo cubierto,{w=0.2} [player]."
+    extend 2fchsm " Lo tengo todo pensado,{w=0.2} [player]."
 
 # game/scriptevents.rpy:5556
 translate spanish holiday_player_birthday_2358cab8:
@@ -2505,7 +2505,7 @@ translate spanish holiday_player_birthday_a0c5d6e4_1:
 translate spanish holiday_player_birthday_a2948b1e:
 
     # n 1tsqsm "So,{w=0.2} [player]?{w=1}{nw}"
-    n 1tsqsm "Entonces,{w=0.2} [player]?{w=1}{nw}"
+    n 1tsqsm "¿Entonces,{w=0.2} [player]?{w=1}{nw}"
 
 # game/scriptevents.rpy:5567
 translate spanish holiday_player_birthday_b3d8e471:
@@ -2517,7 +2517,7 @@ translate spanish holiday_player_birthday_b3d8e471:
 translate spanish holiday_player_birthday_bb9551c9:
 
     # n 4tlrpu "...Better come up with one soon,{w=0.2} actually.{w=1}{nw}"
-    n 4tlrpu "Será mejor que se te ocurra uno pronto,{w=0.2} la verdad.{w=1}{nw}"
+    n 4tlrpu "Más te vale dar con uno pronto,{w=0.2} eso sí.{w=1}{nw}"
 
 # game/scriptevents.rpy:5569
 translate spanish holiday_player_birthday_77e7dad5:
@@ -2619,7 +2619,7 @@ translate spanish holiday_player_birthday_45883e37:
 translate spanish holiday_player_birthday_4dedf2df:
 
     # extend 4fsrdvl " kinda forgot about {i}that{/i} aspect."
-    extend 4fsrdvl " como que me he olvidado de ese detalle."
+    extend 4fsrdvl " se me había pasado ese detalle."
 
 # game/scriptevents.rpy:5590
 translate spanish holiday_player_birthday_5a3f8ce5:
@@ -2667,7 +2667,7 @@ translate spanish holiday_player_birthday_7cc4d0b7:
 translate spanish holiday_player_birthday_8cfa0de1:
 
     # n 2fcseml "I-{w=0.2}I know it's not some {i}fancy{/i} gift,{w=1}{nw}"
-    n 2fcseml "S-{w=0.2}Sé que no es un regalo lujoso,{w=1}{nw}"
+    n 2fcseml "S-{w=0.2}Sé que no es un regalo por todo lo alto,{w=1}{nw}"
 
 # game/scriptevents.rpy:5614
 translate spanish holiday_player_birthday_ba2bd351:
@@ -2733,7 +2733,7 @@ translate spanish holiday_player_birthday_aad58d3d:
 translate spanish holiday_player_birthday_4a9da9df:
 
     # n 1fcsemf "J-{w=0.2}just hurry up and read it.{w=1}{nw}"
-    n 1fcsemf "D-{w=0.2}Date prisa y léelo.{w=1}{nw}"
+    n 1fcsemf "D-{w=0.2}Date prisa y léelo ya.{w=1}{nw}"
 
 # game/scriptevents.rpy:5628
 translate spanish holiday_player_birthday_596f9735:
@@ -2787,7 +2787,7 @@ translate spanish holiday_player_birthday_2adbdf27:
 translate spanish holiday_player_birthday_0ed520c8:
 
     # extend 4fslssl " just put that poem back in my desk for now."
-    extend 4fslssl " guardar ese poema en mi escritorio por ahora."
+    extend 4fslssl " guardar ese poema en el cajón de mi pupitre por ahora."
 
 # game/scriptevents.rpy:5643
 translate spanish holiday_player_birthday_67fc40f0:
@@ -2817,13 +2817,13 @@ translate spanish holiday_player_birthday_5a803fa6:
 translate spanish holiday_player_birthday_a5b4b89b:
 
     # n 1fcsajl "I guess I'll just keep it in my desk for now.{w=1}{nw}"
-    n 1fcsajl "Supongo que lo guardaré en mi escritorio por ahora.{w=1}{nw}"
+    n 1fcsajl "Supongo que lo guardaré en el cajón de mi pupitre por ahora.{w=1}{nw}"
 
 # game/scriptevents.rpy:5648
 translate spanish holiday_player_birthday_9005aaa8:
 
     # extend 4fsrssl " I-{w=0.2}in case you wanted to reference my writing skills later,{w=0.2} {i}obviously{/i}."
-    extend 4fsrssl " P-{w=0.2}Por si querías consultar mis dotes de escritura más tarde,{w=0.2} obviamente."
+    extend 4fsrssl " P-{w=0.2}Por si luego quieres repasar lo bien que escribo,{w=0.2} obviamente."
 
 # game/scriptevents.rpy:5654
 translate spanish holiday_player_birthday_7ef2b6a3:
@@ -2885,7 +2885,7 @@ translate spanish strings:
 
     # game/scriptevents.rpy:2329
     old "What's with the plant, [n_name]?"
-    new "¿Qué pasa con la planta, [n_name]?"
+    new "¿Y esa planta, [n_name]?"
 
     # game/scriptevents.rpy:2329
     old "Looks like you and the plant have something in common..."
@@ -2905,7 +2905,7 @@ translate spanish strings:
 
     # game/scriptevents.rpy:4522
     old "I don't really celebrate Christmas."
-    new "No celebro la Navidad."
+    new "La verdad es que no celebro la Navidad."
 
     # game/scriptevents.rpy:4797
     old "[prompt]"

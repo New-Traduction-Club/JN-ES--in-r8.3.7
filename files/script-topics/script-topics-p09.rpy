@@ -3,19 +3,19 @@
 translate spanish talk_chocolate_preference_9a039be8:
 
     # n 2ksrfssbl "...And Sayori practically drooling over it."
-    n 2ksrfssbl "Y Sayori prácticamente babeando con eso."
+    n 2ksrfssbl "Y Sayori, que casi babeaba por él."
 
 # game/scripttopics.rpy:9689
 translate spanish talk_chocolate_preference_2c20693f:
 
     # n 2kchsm "Maybe I should go dig that out later..."
-    n 2kchsm "Quizá debería ir a rescatarlo luego..."
+    n 2kchsm "Quizá debería ir a buscarlo luego..."
 
 # game/scripttopics.rpy:9694
 translate spanish talk_chocolate_preference_dc6f3eea:
 
     # n 1fllajlsbr "A-{w=0.2}anyway!{w=0.75}{nw}"
-    n 1fllajlsbr "E-{w=0.2}En fin, ¡total!{w=0.75}{nw}"
+    n 1fllajlsbr "¡E-{w=0.2}En fin!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9695
 translate spanish talk_chocolate_preference_c3f16966:
@@ -105,7 +105,7 @@ translate spanish talk_chocolate_preference_c6c7b492:
 translate spanish talk_chocolate_preference_b34b543b:
 
     # n 2fllssless "H-{w=0.2}how else would our time together be this sweet?"
-    n 2fllssless "¿C-{w=0.2}Cómo si no iba a ser tan dulce el tiempo que pasamos juntos?"
+    n 2fllssless "¿C-{w=0.2}Cómo si no iba a ser tan dulce el tiempo que pasamos junt[end_letter_gender]s?"
 
 # game/scripttopics.rpy:9715
 translate spanish talk_chocolate_preference_ef8694e2:
@@ -141,7 +141,7 @@ translate spanish talk_chocolate_preference_6032d0c7:
 translate spanish talk_chocolate_preference_4cd3839f:
 
     # extend 2tnmpu " actually kinda hard to guess,{w=0.75}{nw}"
-    extend 2tnmpu " en realidad un poco difícil de adivinar,{w=0.75}{nw}"
+    extend 2tnmpu " un poco difícil de adivinar,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9725
 translate spanish talk_chocolate_preference_f689a83d:
@@ -249,7 +249,7 @@ translate spanish talk_learning_languages_425be775:
 translate spanish talk_learning_languages_745c4be1:
 
     # n 3uchgn "Moin moin,{w=0.2} [player]!{w=0.75}{nw}"
-    n 3uchgn "Moin moin,{w=0.2} [player]!{w=0.75}{nw}"
+    n 3uchgn "¡Moin moin,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9769
 translate spanish talk_learning_languages_34c8238f:
@@ -303,7 +303,7 @@ translate spanish talk_learning_languages_afba9279:
 translate spanish talk_learning_languages_989c2105:
 
     # n 4flrbglsbr "O-oder wie man auch sagt -{w=0.3}{nw}"
-    n 4flrbglsbr "O-Oder wie man auch sagt -{w=0.3}{nw}"
+    n 4flrbglsbr "O-oder wie man auch sagt -{w=0.3}{nw}"
 
 # game/scripttopics.rpy:9778
 translate spanish talk_learning_languages_7fc4073c:
@@ -381,7 +381,7 @@ translate spanish talk_learning_languages_fc193e76:
 translate spanish talk_learning_languages_4898b716:
 
     # extend 2flleml " I can {i}totally{/i} ace it alone."
-    extend 2flleml " Puedo bordarlo yo solita perfectamente."
+    extend 2flleml " Puedo bordarlo yo solita sin problema."
 
 # game/scripttopics.rpy:9793
 translate spanish talk_learning_languages_638135d4:
@@ -441,7 +441,7 @@ translate spanish talk_learning_languages_ae7fedeb:
 translate spanish talk_learning_languages_000aaeaf:
 
     # extend 2nslss " obviously -{w=0.75}{nw}"
-    extend 2nslss " obvio...{w=0.75}{nw}"
+    extend 2nslss "  obviamente...{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9804
 translate spanish talk_learning_languages_11be99e1:
@@ -459,7 +459,7 @@ translate spanish talk_learning_languages_6a31968b:
 translate spanish talk_learning_languages_13e582ce:
 
     # n 4unmem "But when neither of you actually {i}know{/i} the language,{w=0.5}{nw}"
-    n 4unmem "Pero cuando ninguno de los dos sabe el idioma realmente,{w=0.5}{nw}"
+    n 4unmem "Pero cuando ninguno de los dos sabe bien el idioma,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9807
 translate spanish talk_learning_languages_151dfe20:
@@ -471,7 +471,7 @@ translate spanish talk_learning_languages_151dfe20:
 translate spanish talk_learning_languages_d0f622dc:
 
     # n 1fllaj "Then with all the other studies flying around,{w=0.5}{nw}"
-    n 1fllaj "Y luego con todas las otras asignaturas de por medio,{w=0.5}{nw}"
+    n 1fllaj "Y luego, con el resto de asignaturas de por medio,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9809
 translate spanish talk_learning_languages_75a464ce:
@@ -483,7 +483,7 @@ translate spanish talk_learning_languages_75a464ce:
 translate spanish talk_learning_languages_0b3b5f3d:
 
     # n 3tsqpu "Plus,{w=0.2} with how complex all the rules are and how much repetition you need,{w=0.5}{nw}"
-    n 3tsqpu "Además,{w=0.2} con lo complejas que son las reglas y todo lo que hay que repetir,{w=0.5}{nw}"
+    n 3tsqpu "Además,{w=0.2} con lo complejas que son las reglas y la de veces que hay que repetir las cosas,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9811
 translate spanish talk_learning_languages_c049ec6e:
@@ -543,13 +543,13 @@ translate spanish talk_learning_languages_7adc6f57:
 translate spanish talk_learning_languages_89665697:
 
     # n 3nsqpo "I just wish we got to actually,{w=0.2} well..."
-    n 3nsqpo "Solo desearía que hubiéramos podido,{w=0.2} bueno..."
+    n 3nsqpo "Ojalá hubiéramos podido,{w=0.2} bueno..."
 
 # game/scripttopics.rpy:9821
 translate spanish talk_learning_languages_acdf3eb2:
 
     # n 3kslpo "{i}Learn them{/i},{w=0.2} you know?"
-    n 3kslpo "Aprenderlos de verdad,{w=0.2} ¿sabes?"
+    n 3kslpo "aprenderlos de verdad,{w=0.2} ¿sabes?"
 
 # game/scripttopics.rpy:9822
 translate spanish talk_learning_languages_a40ad9d2:
@@ -561,7 +561,7 @@ translate spanish talk_learning_languages_a40ad9d2:
 translate spanish talk_learning_languages_fef1d522:
 
     # extend 4fslsr " Not like any of that ever stopped {i}Monika{/i},{w=0.2} of course."
-    extend 4fslsr " Aunque nada de eso detuvo nunca a Monika,{w=0.2} claro."
+    extend 4fslsr " Aunque a Monika nunca la frenó nada de eso,{w=0.2} claro."
 
 # game/scripttopics.rpy:9824
 translate spanish talk_learning_languages_32a79b85:
@@ -573,19 +573,19 @@ translate spanish talk_learning_languages_32a79b85:
 translate spanish talk_learning_languages_c3ba585b:
 
     # n 2fnmsll "I still kinda feel like I was robbed of experiences in that way."
-    n 2fnmsll "Sigo sintiendo un poco como si me hubieran robado experiencias en ese sentido."
+    n 2fnmsll "sigo teniendo la sensación de que me robaron experiencias en ese sentido."
 
 # game/scripttopics.rpy:9826
 translate spanish talk_learning_languages_ce6b8808:
 
     # n 1fllss "It's easy to forget there's a whole world out there when you only interact with a certain language-speaking part of it!"
-    n 1fllss "¡Es fácil olvidar que hay un mundo entero ahí fuera cuando solo interactúas con la parte que habla cierto idioma!"
+    n 1fllss "¡Es fácil olvidar que hay un mundo entero ahí fuera cuando solo te mueves entre gente que habla un idioma!"
 
 # game/scripttopics.rpy:9829
 translate spanish talk_learning_languages_299c8bdd:
 
     # n 2tllaj "I think I mentioned before that I've never flown anywhere.{w=0.5}{nw}"
-    n 2tllaj "Creo que ya he mencionado antes que nunca he viajado en avión.{w=0.5}{nw}"
+    n 2tllaj "Creo que ya te dije que nunca he viajado en avión.{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9830
 translate spanish talk_learning_languages_9b7af843:
@@ -597,7 +597,7 @@ translate spanish talk_learning_languages_9b7af843:
 translate spanish talk_learning_languages_761c30a4:
 
     # n 1fcsss "I'd want to at least try to learn a little of the language for where I'm going."
-    n 1fcsss "Querría intentar al menos aprender un poco del idioma del sitio al que fuera."
+    n 1fcsss "Intentaría aprender al menos un poco del idioma del sitio al que fuera."
 
 # game/scripttopics.rpy:9832
 translate spanish talk_learning_languages_723195fb:
@@ -609,25 +609,25 @@ translate spanish talk_learning_languages_723195fb:
 translate spanish talk_learning_languages_f9be7d17:
 
     # extend 1fcsbg " If you're already putting in all that money and effort to arrange it all..."
-    extend 1fcsbg " Si ya estás invirtiendo todo ese dinero y esfuerzo en organizarlo todo..."
+    extend 1fcsbg " Si ya te gastas todo ese dinero y te esfuerzas tanto en organizarlo todo..."
 
 # game/scripttopics.rpy:9834
 translate spanish talk_learning_languages_09aae4d6:
 
     # n 3tsqsmesm "What's a little extra to show some respect,{w=0.2} right?"
-    n 3tsqsmesm "¿Qué cuesta un poco más para mostrar algo de respeto,{w=0.2} no?"
+    n 3tsqsmesm "¿Qué cuesta esforzarse un poco más por respeto,{w=0.2} no?"
 
 # game/scripttopics.rpy:9837
 translate spanish talk_learning_languages_faf491e6:
 
     # n 2tsqss "And with how much more you unlock when you know how to talk the languages there?"
-    n 2tsqss "¿Y con todo lo que desbloqueas cuando sabes hablar los idiomas de allí?"
+    n 2tsqss "¿Y todo lo que se te abre cuando sabes hablar los idiomas de allí?"
 
 # game/scripttopics.rpy:9838
 translate spanish talk_learning_languages_e9fde626:
 
     # n 1fsqsr "You'd have to be a real dummy not to at {i}least{/i} think about it.{w=0.5}{nw}"
-    n 1fsqsr "Tendrías que ser muy tont[end_letter_gender] para no planteárselo al menos.{w=0.5}{nw}"
+    n 1fsqsr "Tendrías que ser muy tont[end_letter_gender] para no planteártelo al menos.{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9839
 translate spanish talk_learning_languages_0c481c57:
@@ -675,7 +675,7 @@ translate spanish talk_learning_languages_40f571f0:
 translate spanish talk_learning_languages_09d86438:
 
     # n 2fsqsfl "...And you're telling me you went and learned another one?!"
-    n 2fsqsfl "¿Y me estás diciendo que has ido y has aprendido otro más?"
+    n 2fsqsfl "¿Y me estás diciendo que encima has aprendido otro más?"
 
 # game/scripttopics.rpy:9854
 translate spanish talk_learning_languages_d2472968:
@@ -699,7 +699,7 @@ translate spanish talk_learning_languages_0c481c57_1:
 translate spanish talk_learning_languages_32e9a000:
 
     # n 1tsqcs "Oho?{w=0.75}{nw}"
-    n 1tsqcs "¿Ojo?{w=0.75}{nw}"
+    n 1tsqcs "¿Ah, sí?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9860
 translate spanish talk_learning_languages_cde22a92:
@@ -717,7 +717,7 @@ translate spanish talk_learning_languages_6396f020:
 translate spanish talk_learning_languages_1d4e0bca:
 
     # n 1usqsm "You aren't the {i}only{/i} multilingual here,{w=0.2} after all.{w=0.5}{nw}"
-    n 1usqsm "Al fin y al cabo,{w=0.2} aquí no eres l[end_letter_gender] únic[end_letter_gender] que es políglota.{w=0.5}{nw}"
+    n 1usqsm "Al fin y al cabo,{w=0.2} aquí no eres l[end_letter_gender] únic[end_letter_gender] políglota.{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9863
 translate spanish talk_learning_languages_0c481c57_2:
@@ -969,7 +969,7 @@ translate spanish talk_rage_rooms_a2149011:
 translate spanish talk_rage_rooms_0acad85b:
 
     # n 1ulrbo "This is kinda random,{w=0.5}{nw}"
-    n 1ulrbo "Esto es un poco random,{w=0.5}{nw}"
+    n 1ulrbo "Esto viene un poco de la nada,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9951
 translate spanish talk_rage_rooms_53942bb7:
@@ -1047,7 +1047,7 @@ translate spanish talk_rage_rooms_319f4da0:
 translate spanish talk_rage_rooms_6ebe3ddf:
 
     # n 1ullss "You basically get an entire room full of useless old junk:{w=0.5}{nw}"
-    n 1ullss "Básicamente te dan una habitación entera llena de chatarra vieja e inútil:{w=0.5}{nw}"
+    n 1ullss "Te dan una habitación entera llena de chatarra vieja e inútil:{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9965
 translate spanish talk_rage_rooms_5d5082eb:
@@ -1119,7 +1119,7 @@ translate spanish talk_rage_rooms_7ce5dc36:
 translate spanish talk_rage_rooms_89dc1bc2:
 
     # extend 1fchbs " You just get to go wild!"
-    extend 1fchbs " ¡Puedes volverte loc[end_letter_gender]!"
+    extend 1fchbs " ¡Puedes desmadrarte!"
 
 # game/scripttopics.rpy:9977
 translate spanish talk_rage_rooms_17431816:
@@ -1149,7 +1149,7 @@ translate spanish talk_rage_rooms_2e7f0981:
 translate spanish talk_rage_rooms_ecd2bfee:
 
     # extend 3fchgn " imagine {i}Yuri{/i} trying out something like that!"
-    extend 3fchgn " ¡imagínate a Yuri probando algo así!"
+    extend 3fchgn " ¡Imagínate a Yuri probando algo así!"
 
 # game/scripttopics.rpy:9982
 translate spanish talk_rage_rooms_3d20baed:
@@ -1173,7 +1173,7 @@ translate spanish talk_rage_rooms_15c809bf:
 translate spanish talk_rage_rooms_2102ac50:
 
     # extend 1ullbo " they already supply a bunch of their own things you can smash up...{w=0.75}"
-    extend 1ullbo " ellos ya ponen un montón de cosas suyas que puedes destrozar...{w=0.75}"
+    extend 1ullbo " allí ya te ponen un montón de cosas para destrozar...{w=0.75}"
 
 # game/scripttopics.rpy:9986
 translate spanish talk_rage_rooms_edafb7ee:
@@ -1191,7 +1191,7 @@ translate spanish talk_rage_rooms_916230ab:
 translate spanish talk_rage_rooms_b53e61b1:
 
     # n 1nlrbo "So long as it's all safe to break up -{w=0.5}{nw}"
-    n 1nlrbo "Siempre que sea seguro de romper...{w=0.5}{nw}"
+    n 1nlrbo "Siempre que se pueda romper sin peligro...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:9989
 translate spanish talk_rage_rooms_a53d57b6:
@@ -1203,7 +1203,7 @@ translate spanish talk_rage_rooms_a53d57b6:
 translate spanish talk_rage_rooms_fdebf35d:
 
     # n 1fsqsm "Finally had enough of that garbage printer chewing up all your assignments?"
-    n 1fsqsm "¿Harto por fin de esa basura de impresora que se traga todos tus trabajos?"
+    n 1fsqsm "¿Hart[end_letter_gender] ya de esa basura de impresora que se traga todos tus trabajos?"
 
 # game/scripttopics.rpy:9991
 translate spanish talk_rage_rooms_9b330fc1:
@@ -1239,13 +1239,13 @@ translate spanish talk_rage_rooms_1eee024e:
 translate spanish talk_rage_rooms_dc6e33d6:
 
     # extend 3kslslsbl " and it really {i}isn't{/i} a way to deal with anger issues or anything like that."
-    extend 3kslslsbl " y realmente no es una forma de lidiar con problemas de ira ni nada de eso."
+    extend 3kslslsbl " y no es una forma de tratar los problemas de ira ni nada de eso."
 
 # game/scripttopics.rpy:9997
 translate spanish talk_rage_rooms_080dc5c6:
 
     # n 1fcssm "But I gotta say,{w=0.2} [player]."
-    n 1fcssm "Pero tengo que decirte,{w=0.2} [player]."
+    n 1fcssm "Pero la verdad,{w=0.2} [player]."
 
 # game/scripttopics.rpy:9998
 translate spanish talk_rage_rooms_04b3d593:
@@ -1281,7 +1281,7 @@ translate spanish talk_take_down_deco_a7786854:
 translate spanish talk_take_down_deco_aad4d363:
 
     # n 2nslsssbl "I suppose they {i}have{/i} kinda overstayed their welcome..."
-    n 2nslsssbl "Supongo que ya han estado ahí más de la cuenta..."
+    n 2nslsssbl "Supongo que ya han durado más de la cuenta..."
 
 # game/scripttopics.rpy:10027
 translate spanish talk_take_down_deco_dc54c0be:
@@ -1311,7 +1311,7 @@ translate spanish talk_take_down_deco_b9bf79d9:
 translate spanish talk_take_down_deco_f9bb5f09:
 
     # extend 3nsrpo " I guess.{w=1}{nw}"
-    extend 3nsrpo " supongo.{w=1}{nw}"
+    extend 3nsrpo " Supongo.{w=1}{nw}"
 
 # game/scripttopics.rpy:10035
 translate spanish talk_take_down_deco_26f0e3bb:
@@ -1389,7 +1389,7 @@ translate spanish talk_thoughts_on_vegetarianism_32cadab8:
 translate spanish talk_thoughts_on_vegetarianism_be7a8ba2:
 
     # extend 4tnmbo " I gotta say."
-    extend 4tnmbo " tengo que decir."
+    extend 4tnmbo " la verdad."
 
 # game/scripttopics.rpy:10091
 translate spanish talk_thoughts_on_vegetarianism_e8e4869c:
@@ -1401,13 +1401,13 @@ translate spanish talk_thoughts_on_vegetarianism_e8e4869c:
 translate spanish talk_thoughts_on_vegetarianism_1a9b8cab:
 
     # extend 2tsqss " why do you ask,{w=0.2} [player]?"
-    extend 2tsqss " ¿por qué lo preguntas,{w=0.2} [player]?"
+    extend 2tsqss "  ¿Por qué lo preguntas,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:10093
 translate spanish talk_thoughts_on_vegetarianism_53a9a70a:
 
     # n 2fsqsm "Looking to turn over a new leaf,{w=0.2} are we?{w=0.75}{nw}"
-    n 2fsqsm "¿Buscando cambiar de hábitos,{w=0.2} acaso?{w=0.75}{nw}"
+    n 2fsqsm "¿Buscas cambiar de hábitos,{w=0.2} o qué?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10094
 translate spanish talk_thoughts_on_vegetarianism_cdca8253:
@@ -1473,7 +1473,7 @@ translate spanish talk_thoughts_on_vegetarianism_31d654d8:
 translate spanish talk_thoughts_on_vegetarianism_705d0c56:
 
     # n 1fllss "Heck,{w=0.75}{nw}"
-    n 1fllss "Es más,{w=0.75}{nw}"
+    n 1fllss "Jolín,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10106
 translate spanish talk_thoughts_on_vegetarianism_62b4af62:
@@ -1491,7 +1491,7 @@ translate spanish talk_thoughts_on_vegetarianism_6406df7b:
 translate spanish talk_thoughts_on_vegetarianism_b1a6c948:
 
     # extend 3fcscaedz " I do think it's super admirable how people can put meat aside for so many reasons!{w=1}{nw}"
-    extend 3fcscaedz " ¡sí creo que es súper admirable cómo la gente puede dejar la carne por tantas razones!{w=1}{nw}"
+    extend 3fcscaedz " ¡sí me parece admirable de verdad cómo la gente puede dejar la carne por tantas razones!{w=1}{nw}"
 
 # game/scripttopics.rpy:10109
 translate spanish talk_thoughts_on_vegetarianism_239ad972:
@@ -1503,7 +1503,7 @@ translate spanish talk_thoughts_on_vegetarianism_239ad972:
 translate spanish talk_thoughts_on_vegetarianism_f53eafaa:
 
     # n 1ullaj "I mean,{w=0.75}{nw}"
-    n 1ullaj "Quiero decir,{w=0.75}{nw}"
+    n 1ullaj "A ver,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10111
 translate spanish talk_thoughts_on_vegetarianism_2cd6a15a:
@@ -1539,19 +1539,19 @@ translate spanish talk_thoughts_on_vegetarianism_5e0704eb:
 translate spanish talk_thoughts_on_vegetarianism_8f2455ae:
 
     # extend 3fsldvsbl " ...Pun not intended."
-    extend 3fsldvsbl " Sin juego de palabras."
+    extend 3fsldvsbl " Que conste que no era un juego de palabras."
 
 # game/scripttopics.rpy:10117
 translate spanish talk_thoughts_on_vegetarianism_39f29f4c:
 
     # n 1ullaj "Of course,{w=0.5}{nw}"
-    n 1ullaj "Claro que,{w=0.5}{nw}"
+    n 1ullaj "Claro,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10118
 translate spanish talk_thoughts_on_vegetarianism_89df5712:
 
     # extend 2tllsl " maybe some people just don't like the taste.{w=0.75}{nw}"
-    extend 2tllsl " a lo mejor a alguna gente simplemente no le gusta el sabor.{w=0.75}{nw}"
+    extend 2tllsl " a lo mejor a alguna gente no le gusta el sabor.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10119
 translate spanish talk_thoughts_on_vegetarianism_de16ad76:
@@ -1575,7 +1575,7 @@ translate spanish talk_thoughts_on_vegetarianism_e1ee7061:
 translate spanish talk_thoughts_on_vegetarianism_d557dabc:
 
     # n 3ulraj "Environmental concerns,{w=0.5}{nw}"
-    n 3ulraj "Preocupaciones medioambientales,{w=0.5}{nw}"
+    n 3ulraj "El medio ambiente,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10123
 translate spanish talk_thoughts_on_vegetarianism_b7a2dcaa:
@@ -1593,7 +1593,7 @@ translate spanish talk_thoughts_on_vegetarianism_ea121f82:
 translate spanish talk_thoughts_on_vegetarianism_da5447ce:
 
     # n 4tsqsssbr "Crazy to think how a single lifestyle choice can come from so many places,{w=0.2} huh?"
-    n 4tsqsssbr "Es de locos pensar que una sola decisión sobre tu estilo de vida puede venir de tantos sitios,{w=0.2} ¿eh?"
+    n 4tsqsssbr "Es una locura que una misma elección de estilo de vida pueda venir de tantos sitios,{w=0.2} ¿eh?"
 
 # game/scripttopics.rpy:10126
 translate spanish talk_thoughts_on_vegetarianism_c8571c28:
@@ -1665,13 +1665,13 @@ translate spanish talk_thoughts_on_vegetarianism_f09925e4:
 translate spanish talk_thoughts_on_vegetarianism_38efb9c4:
 
     # n 1fcsbg "So!"
-    n 1fcsbg "¡Así que!"
+    n 1fcsbg "¡Bueno!"
 
 # game/scripttopics.rpy:10138
 translate spanish talk_thoughts_on_vegetarianism_06634384:
 
     # n 1ulraj "I don't know if you're practicing an animal-free diet already,{w=0.75}{nw}"
-    n 1ulraj "No sé si ya sigues una dieta libre de animales,{w=0.75}{nw}"
+    n 1ulraj "No sé si ya sigues una dieta sin productos animales,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10139
 translate spanish talk_thoughts_on_vegetarianism_6d8acd52:
@@ -1701,13 +1701,13 @@ translate spanish talk_thoughts_on_vegetarianism_63f7db03:
 translate spanish talk_thoughts_on_vegetarianism_1477178f:
 
     # n 4tlrss "Plus with all the recipes out there,{w=0.75}{nw}"
-    n 4tlrss "Además con todas las recetas que hay por ahí,{w=0.75}{nw}"
+    n 4tlrss "Y con todas las recetas que hay por ahí,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10144
 translate spanish talk_thoughts_on_vegetarianism_be00ab22:
 
     # extend 4tsqbg " the hard work is practically already done for you!{w=0.75}{nw}"
-    extend 4tsqbg " ¡el trabajo duro está prácticamente hecho!{w=0.75}{nw}"
+    extend 4tsqbg " ¡ya tienes casi todo el trabajo hecho!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10145
 translate spanish talk_thoughts_on_vegetarianism_30c80b31:
@@ -1719,7 +1719,7 @@ translate spanish talk_thoughts_on_vegetarianism_30c80b31:
 translate spanish talk_thoughts_on_vegetarianism_29c63046:
 
     # n 3tnmsm "And anyway,{w=0.75}{nw}"
-    n 3tnmsm "Y de todas formas,{w=0.75}{nw}"
+    n 3tnmsm "Y total,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10147
 translate spanish talk_thoughts_on_vegetarianism_d70135f7:
@@ -1737,7 +1737,7 @@ translate spanish talk_thoughts_on_vegetarianism_92ef3c28:
 translate spanish talk_thoughts_on_vegetarianism_3bcc4479:
 
     # n 4tslsm "Well,{w=0.2} at any rate -{w=0.5}{nw}"
-    n 4tslsm "Bueno,{w=0.2} en cualquier caso...{w=0.5}{nw}"
+    n 4tslsm "Bueno,{w=0.2} en fin...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10150
 translate spanish talk_thoughts_on_vegetarianism_5b3e9501:
@@ -1749,7 +1749,7 @@ translate spanish talk_thoughts_on_vegetarianism_5b3e9501:
 translate spanish talk_thoughts_on_vegetarianism_3a523fc2:
 
     # extend 1fcsss " so I think that's about all I have to say on that topic."
-    extend 1fcsss " así que creo que eso es todo lo que tengo que decir sobre el tema."
+    extend 1fcsss " así que creo que ya está todo dicho."
 
 # game/scripttopics.rpy:10152
 translate spanish talk_thoughts_on_vegetarianism_08d20f29:
@@ -1839,7 +1839,7 @@ translate spanish talk_thoughts_on_vegetarianism_80f4c1e6:
 translate spanish talk_thoughts_on_vegetarianism_8250bde8:
 
     # extend 2fsrsr " It's not like I have much to say about it."
-    extend 2fsrsr " Tampoco es que tenga mucho que decir al respecto."
+    extend 2fsrsr " Tampoco es que tenga mucho que decir sobre eso."
 
 # game/scripttopics.rpy:10175
 translate spanish talk_thoughts_on_vegetarianism_4c7f823f:
@@ -1857,7 +1857,7 @@ translate spanish talk_thoughts_on_vegetarianism_a8adf9e2:
 translate spanish talk_thoughts_on_vegetarianism_213704ff:
 
     # n 2fcsaj "It takes some real guts to cut out so many options from your diet.{w=0.75}{nw}"
-    n 2fcsaj "Hay que echarle narices para eliminar tantas opciones de tu dieta.{w=0.75}{nw}"
+    n 2fcsaj "Hay que echarle narices para quitar tantas cosas de tu dieta.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10178
 translate spanish talk_thoughts_on_vegetarianism_7da3c641:
@@ -1905,7 +1905,7 @@ translate spanish talk_thoughts_on_vegetarianism_33e3db6a:
 translate spanish talk_thoughts_on_vegetarianism_c9f5b630:
 
     # extend 2ksrbo " even just fruits and veggies being cheaper to buy in bulk."
-    extend 2ksrbo " o incluso simplemente que la fruta y la verdura sean más baratas al por mayor."
+    extend 2ksrbo " o incluso que la fruta y la verdura salgan más baratas comprando a granel."
 
 # game/scripttopics.rpy:10186
 translate spanish talk_thoughts_on_vegetarianism_5416601f:
@@ -1917,7 +1917,7 @@ translate spanish talk_thoughts_on_vegetarianism_5416601f:
 translate spanish talk_thoughts_on_vegetarianism_4873b556:
 
     # extend 1ncssl " Just like the choice to start going animal-free or not."
-    extend 1ncssl " Igual que la elección de dejar los productos animales o no."
+    extend 1ncssl " Igual que elegir dejar los productos animales o no."
 
 # game/scripttopics.rpy:10188
 translate spanish talk_thoughts_on_vegetarianism_734fc70f:
@@ -1929,7 +1929,7 @@ translate spanish talk_thoughts_on_vegetarianism_734fc70f:
 translate spanish talk_thoughts_on_vegetarianism_acf9f01b:
 
     # extend 2fsqsl " And speaking of choices people make..."
-    extend 2fsqsl " Y hablando de las elecciones que hace la gente..."
+    extend 2fsqsl " Y hablando de elecciones..."
 
 # game/scripttopics.rpy:10190
 translate spanish talk_thoughts_on_vegetarianism_5d279ffd:
@@ -1947,7 +1947,7 @@ translate spanish talk_thoughts_on_vegetarianism_4be383c3:
 translate spanish talk_thoughts_on_vegetarianism_f55001f8:
 
     # n 1fcsan "Oh,{w=0.75}{nw}"
-    n 1fcsan "Ay,{w=0.75}{nw}"
+    n 1fcsan "Anda,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10196
 translate spanish talk_thoughts_on_vegetarianism_b9a33514:
@@ -2049,13 +2049,13 @@ translate spanish talk_staying_motivated_fcca2db3:
 translate spanish talk_staying_motivated_40d9dd3e:
 
     # extend 4fsqfl " If there's one thing I {i}really{/i} can't stand?"
-    extend 4fsqfl " ¿Si hay una cosa que de verdad no soporto?"
+    extend 4fsqfl " ¿Que qué es lo que de verdad no soporto?"
 
 # game/scripttopics.rpy:10236
 translate spanish talk_staying_motivated_75610afe:
 
     # n 1fllem "It's when for whatever reason,{w=0.2} I just can't get motivated about anything.{w=1}{nw}"
-    n 1fllem "Es cuando por lo que sea,{w=0.2} simplemente no consigo motivarme con nada.{w=1}{nw}"
+    n 1fllem "Es cuando por lo que sea,{w=0.2} no consigo motivarme con nada.{w=1}{nw}"
 
 # game/scripttopics.rpy:10237
 translate spanish talk_staying_motivated_bfc7f4cf:
@@ -2079,7 +2079,7 @@ translate spanish talk_staying_motivated_323b9673:
 translate spanish talk_staying_motivated_e2feac1a:
 
     # extend 2ksqsl " or you feel like you're just putting something off.{w=0.75}{nw}"
-    extend 2ksqsl " o sientes que simplemente estás posponiendo algo.{w=0.75}{nw}"
+    extend 2ksqsl " o sientes que solo estás aplazando algo.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10241
 translate spanish talk_staying_motivated_df0283d0:
@@ -2169,7 +2169,7 @@ translate spanish talk_staying_motivated_6addeb0d:
 translate spanish talk_staying_motivated_7cb3903c:
 
     # n 2fchgn "'Cause I know just how to tell that kind of mood to stick it!"
-    n 2fchgn "¡Porque sé perfectamente cómo mandar a paseo a ese tipo de estado de ánimo!"
+    n 2fchgn "¡Porque sé perfectamente cómo mandar ese estado de ánimo a paseo!"
 
 # game/scripttopics.rpy:10258
 translate spanish talk_staying_motivated_f53eafaa:
@@ -2187,25 +2187,25 @@ translate spanish talk_staying_motivated_6b95c4d1:
 translate spanish talk_staying_motivated_c332e4b2:
 
     # extend 2nslss " Having at least {i}some{/i} kind of structure to follow can help."
-    extend 2nslss " Tener al menos algo de estructura que seguir puede ayudar."
+    extend 2nslss " Tener al menos una estructura que seguir ayuda."
 
 # game/scripttopics.rpy:10261
 translate spanish talk_staying_motivated_736aa2fc:
 
     # n 1tnmaj "But personally?{w=0.75}{nw}"
-    n 1tnmaj "¿Pero personalmente?{w=0.75}{nw}"
+    n 1tnmaj "¿Pero en mi caso?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10264
 translate spanish talk_staying_motivated_0a0d2d39:
 
     # n 1tlraj "Personally?{w=0.75}{nw}"
-    n 1tlraj "¿Personalmente?{w=0.75}{nw}"
+    n 1tlraj "¿En mi caso?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10266
 translate spanish talk_staying_motivated_7f3890e7:
 
     # extend 1unmaj " I find most of the problem is just getting in the right mood -{w=0.5}{nw}"
-    extend 1unmaj " creo que la mayor parte del problema es ponerse en el estado de ánimo adecuado...{w=0.5}{nw}"
+    extend 1unmaj " Creo que casi todo es entrar en el ambiente adecuado...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10267
 translate spanish talk_staying_motivated_2bdbf57e:
@@ -2295,7 +2295,7 @@ translate spanish talk_staying_motivated_b49d4f72:
 translate spanish talk_staying_motivated_958b0270:
 
     # extend 2fnmgs " You gotta commit!"
-    extend 2fnmgs " ¡Tienes que comprometerte!"
+    extend 2fnmgs " ¡Tienes que seguir hasta el final!"
 
 # game/scripttopics.rpy:10287
 translate spanish talk_staying_motivated_f0d6c4a2:
@@ -2325,7 +2325,7 @@ translate spanish talk_staying_motivated_0073b3b9:
 translate spanish talk_staying_motivated_05bd2baa:
 
     # n 1fcsfl "Just...{w=0.75}{nw}"
-    n 1fcsfl "Simplemente...{w=0.75}{nw}"
+    n 1fcsfl "Eso sí...{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10293
 translate spanish talk_staying_motivated_73f54b6d:
@@ -2445,7 +2445,7 @@ translate spanish talk_staying_motivated_a644a6da:
 translate spanish talk_staying_motivated_65e6a85d:
 
     # n 3fchbgedz "Getting more pro tips from yours truly!"
-    n 3fchbgedz "¡Recibir más consejos profesionales de una servidora!"
+    n 3fchbgedz "¡Recibir más consejos de una experta!"
 
 # game/scripttopics.rpy:10320
 translate spanish talk_staying_motivated_4fc811cf:
@@ -2505,7 +2505,7 @@ translate spanish talk_daily_jokes_unlock_d2cbca54:
 translate spanish talk_daily_jokes_unlock_c48eda0f:
 
     # extend 2nlraj " To visit,{w=0.2} I mean."
-    extend 2nlraj " De visita,{w=0.2} digo."
+    extend 2nlraj " A verme,{w=0.2} me refiero."
 
 # game/scripttopics.rpy:10349
 translate spanish talk_daily_jokes_unlock_cabe026a:
@@ -2547,7 +2547,7 @@ translate spanish talk_daily_jokes_unlock_2c2c6ac8:
 translate spanish talk_daily_jokes_unlock_567878d9:
 
     # n 1fcsaj "It's just..."
-    n 1fcsaj "Es solo que..."
+    n 1fcsaj "Es que..."
 
 # game/scripttopics.rpy:10363
 translate spanish talk_daily_jokes_unlock_a7038c2f:
@@ -2613,7 +2613,7 @@ translate spanish talk_daily_jokes_unlock_b4e9a08b:
 translate spanish talk_daily_jokes_unlock_ab35f2d4:
 
     # extend 4fcspo " And nothing different ever happened by just sitting around {i}waiting{/i} for it."
-    extend 4fcspo " Y nunca ha pasado nada diferente por quedarse sentada esperando a que pase."
+    extend 4fcspo " Y nada diferente ha pasado nunca por quedarse sentada esperando."
 
 # game/scripttopics.rpy:10374
 translate spanish talk_daily_jokes_unlock_8e146bb9:
@@ -2679,7 +2679,7 @@ translate spanish talk_daily_jokes_unlock_4ddb10e8:
 translate spanish talk_daily_jokes_unlock_b8c0aa1e:
 
     # n "Since when did this become the official school {i}dumping ground{/i}?!{w=1}{nw}"
-    n "¿Desde cuándo se ha convertido esto en el vertedero oficial del instituto?!{w=1}{nw}"
+    n "¡¿Desde cuándo se ha convertido esto en el vertedero oficial del instituto?!{w=1}{nw}"
 
 # game/scripttopics.rpy:10392
 translate spanish talk_daily_jokes_unlock_5cbe3ff3:
@@ -2697,7 +2697,7 @@ translate spanish talk_daily_jokes_unlock_f0717f06:
 translate spanish talk_daily_jokes_unlock_05c543af:
 
     # extend " what is this?{w=0.75}{nw}"
-    extend " ¿qué es esto?{w=0.75}{nw}"
+    extend " ¿Qué es esto?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10401
 translate spanish talk_daily_jokes_unlock_38b9f242:
@@ -2739,7 +2739,7 @@ translate spanish talk_daily_jokes_unlock_3412d6ae:
 translate spanish talk_daily_jokes_unlock_3db27c6d:
 
     # extend " i-{w=0.2}is that my homework?!{w=0.75} WHO-{w=0.5}{nw}"
-    extend " ¿e-{w=0.2}esos son mis deberes?!{w=0.75} QUIÉN-{w=0.5}{nw}"
+    extend " ¡¿e-{w=0.2}esos son mis deberes?!{w=0.75} QUIÉN-{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10413
 translate spanish talk_daily_jokes_unlock_df3adcb0:
@@ -2841,7 +2841,7 @@ translate spanish talk_daily_jokes_unlock_c4d532bb:
 translate spanish talk_daily_jokes_unlock_173b9006:
 
     # n 4uchgneme "Guess what I fooound~?{w=0.75}{nw}"
-    n 4uchgneme "¿Adivina qué he encontrado?{w=0.75}{nw}"
+    n 4uchgneme "¿Adivina qué he encontraaado?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10439
 translate spanish talk_daily_jokes_unlock_102df988:
@@ -2865,7 +2865,7 @@ translate spanish talk_daily_jokes_unlock_9ae54fa5:
 translate spanish talk_daily_jokes_unlock_538b14ec:
 
     # extend 1fchbgedz " Duh!"
-    extend 1fchbgedz " ¡Obvio!"
+    extend 1fchbgedz " ¡Pues claro!"
 
 # game/scripttopics.rpy:10449
 translate spanish talk_daily_jokes_unlock_18bcb916:
@@ -2883,7 +2883,7 @@ translate spanish talk_daily_jokes_unlock_4b95f91c:
 translate spanish talk_daily_jokes_unlock_cc4398bb:
 
     # extend 1fsrposbl " any that {i}isn't{/i} just my own stuff,{w=0.2} anyway."
-    extend 1fsrposbl " alguna que no sean solo mis cosas,{w=0.2} al menos."
+    extend 1fsrposbl " alguna aparte de mis cosas,{w=0.2} al menos."
 
 # game/scripttopics.rpy:10452
 translate spanish talk_daily_jokes_unlock_f6c57e0b:
@@ -2937,7 +2937,7 @@ translate spanish talk_daily_jokes_unlock_d587e757:
 translate spanish talk_daily_jokes_unlock_08c4b1e2:
 
     # n 1fcsbg "Yep!{w=0.75}{nw}"
-    n 1fcsbg "¡Sip!{w=0.75}{nw}"
+    n 1fcsbg "¡Sep!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10461
 translate spanish talk_daily_jokes_unlock_e331d050:
@@ -2997,7 +2997,7 @@ translate spanish talk_daily_jokes_unlock_51a40e43:
 translate spanish talk_daily_jokes_unlock_200e1ce6:
 
     # extend 1nsqslsbr " Or we'd just end up right back where we were.{w=1.25}{nw}"
-    extend 1nsqslsbr " O acabaríamos volviendo al mismo punto en el que estábamos.{w=1.25}{nw}"
+    extend 1nsqslsbr " O volveríamos a estar como antes.{w=1.25}{nw}"
 
 # game/scripttopics.rpy:10471
 translate spanish talk_daily_jokes_unlock_934bfaf9:
@@ -3027,13 +3027,13 @@ translate spanish talk_daily_jokes_unlock_8db0852f:
 translate spanish talk_daily_jokes_unlock_7f306211:
 
     # extend 1fcsss " Of course it does."
-    extend 1fcsss " Claro que te lo parece."
+    extend 1fcsss " Claro que sí."
 
 # game/scripttopics.rpy:10476
 translate spanish talk_daily_jokes_unlock_48d4bc6f:
 
     # n 1fcsgs "So!{w=0.5}{nw}"
-    n 1fcsgs "¡Así que!{w=0.5}{nw}"
+    n 1fcsgs "¡Bueno!{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10477
 translate spanish talk_daily_jokes_unlock_0ec35aa4:
@@ -3045,7 +3045,7 @@ translate spanish talk_daily_jokes_unlock_0ec35aa4:
 translate spanish talk_daily_jokes_unlock_11f98eac:
 
     # n 1fchgn "'Cause I {i}definitely{/i} am!{w=1}{nw}"
-    n 1fchgn "¡Porque yo desde luego que lo estoy!{w=1}{nw}"
+    n 1fchgn "¡Porque yo sí que tengo ganas!{w=1}{nw}"
 
 # game/scripttopics.rpy:10479
 translate spanish talk_daily_jokes_unlock_c8e414bd:
@@ -3063,13 +3063,13 @@ translate spanish talk_daily_jokes_unlock_e4d686ee:
 translate spanish talk_daily_jokes_unlock_29ae629a:
 
     # n 1fllbg "In fact...{w=1}{nw}"
-    n 1fllbg "De hecho...{w=1}{nw}"
+    n 1fllbg "Oye...{w=1}{nw}"
 
 # game/scripttopics.rpy:10483
 translate spanish talk_daily_jokes_unlock_dfc54b89:
 
     # extend 1fsqbg " you know what,{w=0.2} [player]?{w=0.75}{nw}"
-    extend 1fsqbg " ¿sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
+    extend 1fsqbg "  ¿Sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10484
 translate spanish talk_daily_jokes_unlock_54b27fdd:
@@ -3099,7 +3099,7 @@ translate spanish talk_daily_joke_ccb8c1cb:
 translate spanish talk_daily_joke_52f4a4f7:
 
     # extend 3fsqbg " I think we both know what it's time for now,{w=0.2} huh?{w=1.25}{nw}"
-    extend 3fsqbg " Creo que los dos sabemos qué toca ahora,{w=0.2} ¿eh?{w=1.25}{nw}"
+    extend 3fsqbg " Creo que l[end_letter_gender]s dos sabemos qué toca ahora,{w=0.2} ¿eh?{w=1.25}{nw}"
 
 # game/scripttopics.rpy:10515
 translate spanish talk_daily_joke_7aeb3a8c:
@@ -3129,7 +3129,7 @@ translate spanish talk_daily_joke_76baa662:
 translate spanish talk_daily_joke_90cca62b:
 
     # n 2fcsaj "Right!{w=1}{nw}"
-    n 2fcsaj "¡Correcto!{w=1}{nw}"
+    n 2fcsaj "¡Eso es!{w=1}{nw}"
 
 # game/scripttopics.rpy:10524
 translate spanish talk_daily_joke_a1a0b8ae:
@@ -3255,7 +3255,7 @@ translate spanish talk_daily_joke_ebdd99d3:
 translate spanish talk_daily_joke_219a29d8:
 
     # extend 1fllflsbr " I'm still gonna at least {i}try{/i} and keep things fresh!{w=1}{nw}"
-    extend 1fllflsbr " ¡Aún así voy a intentar al menos no repetirme!{w=1}{nw}"
+    extend 1fllflsbr " ¡Aun así, voy a intentar al menos no repetirme!{w=1}{nw}"
 
 # game/scripttopics.rpy:10563
 translate spanish talk_daily_joke_8ff299da:
@@ -3411,13 +3411,13 @@ translate spanish talk_daily_joke_e92e446b:
 translate spanish talk_daily_joke_8d96137f:
 
     # extend 1fchgn " This'll do!"
-    extend 1fchgn " ¡Esto servirá!"
+    extend 1fchgn " ¡Este vale!"
 
 # game/scripttopics.rpy:10636
 translate spanish talk_daily_joke_64b6e57f:
 
     # n 1unmbs "Oh!{w=0.5} Oh!{w=0.75}{nw}"
-    n 1unmbs "¡Ah!{w=0.5}{nw}"
+    n 1unmbs "¡Ah! ¡Ah!{w=0.5}{nw}"
 
 # game/scripttopics.rpy:10637
 translate spanish talk_daily_joke_d9a0f2c7:
@@ -3447,7 +3447,7 @@ translate spanish talk_daily_joke_5180b552:
 translate spanish talk_daily_joke_7bb323cd:
 
     # extend 1fnmbg " how about this one,{w=0.2} [player]?"
-    extend 1fnmbg " ¿qué te parece este,{w=0.2} [player]?"
+    extend 1fnmbg "  ¿Qué te parece este,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:10648
 translate spanish talk_daily_joke_b57332c8:
@@ -3495,7 +3495,7 @@ translate spanish talk_daily_joke_57d0bb6c:
 translate spanish talk_daily_joke_dcbaaa97:
 
     # extend 1fchbg " I {i}told{/i} you this book had some good stuff!"
-    extend 1fchbg " ¡Te dije que este libro tenía material bueno!"
+    extend 1fchbg " ¡Te dije que este libro tenía cosas buenas!"
 
 # game/scripttopics.rpy:10669
 translate spanish talk_daily_joke_a4aca471:
@@ -3621,7 +3621,7 @@ translate spanish talk_daily_joke_e068397e:
 translate spanish talk_daily_joke_429f016e:
 
     # extend 1fwlbg " Better luck next time,{w=0.2} [player]!"
-    extend 1fwlbg " ¡Mejor suerte la próxima vez,{w=0.2} [player]!"
+    extend 1fwlbg " ¡A ver si la próxima tienes más suerte,{w=0.2} [player]!"
 
 # game/scripttopics.rpy:10701
 translate spanish talk_daily_joke_455e7646:
@@ -3663,13 +3663,13 @@ translate spanish talk_daily_joke_49a54215:
 translate spanish talk_daily_joke_5e4cc799:
 
     # extend 1fchgn " Sorry [player]."
-    extend 1fchgn " Lo siento [player]."
+    extend 1fchgn " Lo siento, [player]."
 
 # game/scripttopics.rpy:10710
 translate spanish talk_daily_joke_3d8a03fd:
 
     # n 1fsqbg "But that's all you're getting for today!"
-    n 1fsqbg "¡Pero eso es todo lo que vas a tener por hoy!"
+    n 1fsqbg "¡Pero por hoy ya has tenido bastante!"
 
 # game/scripttopics.rpy:10716
 translate spanish talk_daily_joke_e5c1cee3:
@@ -3681,7 +3681,7 @@ translate spanish talk_daily_joke_e5c1cee3:
 translate spanish talk_daily_joke_ec418057:
 
     # extend 1fbkwr " who the hell approved {i}that{/i} one?{w=0.75}{nw}"
-    extend 1fbkwr " ¿quién narices aprobó ese?{w=0.75}{nw}"
+    extend 1fbkwr "  ¿Quién narices aprobó ese?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10718
 translate spanish talk_daily_joke_a9f87c36:
@@ -3693,7 +3693,7 @@ translate spanish talk_daily_joke_a9f87c36:
 translate spanish talk_daily_joke_d8b87732:
 
     # n 1fslpo "I can't believe someone {i}actually{/i} paid money for this.{w=1.25}{nw}"
-    n 1fslpo "No me puedo creer que alguien pagara dinero de verdad por esto.{w=1.25}{nw}"
+    n 1fslpo "No me creo que alguien pagara por esto de verdad.{w=1.25}{nw}"
 
 # game/scripttopics.rpy:10720
 translate spanish talk_daily_joke_2c4ec0b8:
@@ -3771,7 +3771,7 @@ translate spanish talk_daily_joke_e8fcee0f:
 translate spanish talk_daily_joke_3f28a70b:
 
     # n 1fbkwr "Why do so many of these just {w=0.2}{i}stink{/i}{w=0.2}?!{w=1.25}{nw}"
-    n 1fbkwr "¿Por qué hay tantos que simplemente {w=0.2}apestan{w=0.2}?!{w=1.25}{nw}"
+    n 1fbkwr "¡¿Por qué hay tantos que {w=0.2}apestan{w=0.2}?!{w=1.25}{nw}"
 
 # game/scripttopics.rpy:10737
 translate spanish talk_daily_joke_743f6172:
@@ -3801,7 +3801,7 @@ translate spanish talk_daily_joke_4ac3e5a2:
 translate spanish talk_daily_joke_7ca51fdf:
 
     # extend 1fcsca " I think that's more than enough for today."
-    extend 1fcsca " Creo que ya es más que suficiente por hoy."
+    extend 1fcsca " Creo que por hoy ya hemos tenido bastante."
 
 # game/scripttopics.rpy:10747
 translate spanish talk_daily_joke_3c8a3fd0:
@@ -3855,7 +3855,7 @@ translate spanish talk_daily_joke_afd44568:
 translate spanish talk_daily_joke_8d4c81ce:
 
     # extend 1cnmemsbr " Was that even {i}meant{/i} to be funny or what?"
-    extend 1cnmemsbr " ¿Se suponía siquiera que eso tenía gracia o qué?"
+    extend 1cnmemsbr " ¿Eso se suponía que tenía gracia o qué?"
 
 # game/scripttopics.rpy:10758
 translate spanish talk_daily_joke_ea5946a1:
@@ -3939,7 +3939,7 @@ translate spanish talk_daily_joke_c8e414bd:
 translate spanish talk_daily_jokes_start_70e3bc9e:
 
     # n 2usqss "Oho?{w=1}{nw}"
-    n 2usqss "¿Ojo?{w=1}{nw}"
+    n 2usqss "¿Ah, sí?{w=1}{nw}"
 
 # game/scripttopics.rpy:10818
 translate spanish talk_daily_jokes_start_3e6541fd:
@@ -3957,13 +3957,13 @@ translate spanish talk_daily_jokes_start_4221046f:
 translate spanish talk_daily_jokes_start_6bb4cdb8:
 
     # n 2fcsbg "Seems you really {w=0.2}{i}can't{/i}{w=0.2} get enough of my amazing joke delivery after all!"
-    n 2fcsbg "¡Parece que al final no tienes suficiente de mi increíble forma de contar chistes!"
+    n 2fcsbg "¡Parece que al final no te cansas de mi increíble forma de contar chistes!"
 
 # game/scripttopics.rpy:10821
 translate spanish talk_daily_jokes_start_7171aa80:
 
     # n 2fsqsmeme "Ehehe."
-    n 2fsqsmeme " Je, je, je."
+    n 2fsqsmeme "Je, je, je."
 
 # game/scripttopics.rpy:10822
 translate spanish talk_daily_jokes_start_589d8cc9:
@@ -3981,7 +3981,7 @@ translate spanish talk_daily_jokes_start_0990052c:
 translate spanish talk_daily_jokes_start_fa14ec18:
 
     # n 3fchgn "'Cause I'm gonna pick out all the {i}extra{/i} corny ones now.{w=1}{nw}"
-    n 3fchgn "Porque ahora voy a elegir todos los que sean extra chorras.{w=1}{nw}"
+    n 3fchgn "Porque ahora voy a elegir los más chorras de todos.{w=1}{nw}"
 
 # game/scripttopics.rpy:10825
 translate spanish talk_daily_jokes_start_29fec5e7:

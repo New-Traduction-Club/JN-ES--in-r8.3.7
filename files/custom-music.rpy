@@ -10,7 +10,7 @@ translate spanish music_menu_51c77a72:
 translate spanish music_menu_a07ebb68:
 
     # n 4klrflsbr "Hey...{w=0.75}{nw}"
-    n 4klrflsbr "Oye... {w=0.75}{nw}"
+    n 4klrflsbr "Oye...{w=0.75}{nw}"
 
 # game/custommusic.rpy:344
 translate spanish music_menu_e09d83bc:
@@ -28,7 +28,7 @@ translate spanish music_menu_7792fa58:
 translate spanish music_menu_314046ab:
 
     # extend 4kslsssbr " can you just check everything out real quick?"
-    extend 4kslsssbr " ¿puedes echarle un vistasillo?"
+    extend 4kslsssbr " ¿Puedes echarle un vistacillo?"
 
 # game/custommusic.rpy:347
 translate spanish music_menu_0540d399:
@@ -46,7 +46,7 @@ translate spanish music_menu_690cd915:
 translate spanish music_menu_09d13c59:
 
     # n 2fcsbgsbl "Just make sure it's all in {i}.mp3,{w=0.1} .ogg or .wav{/i} format!"
-    n 2fcsbgsbl "¡Asegúrate de que todo esté en formato .mp3,{w=0.1} .ogg o .wav!"
+    n 2fcsbgsbl "¡Todo tiene que estar en formato .mp3,{w=0.1} .ogg o .wav!"
 
 # game/custommusic.rpy:357
 translate spanish music_menu_b1212255:
@@ -64,7 +64,7 @@ translate spanish music_menu_16897643:
 translate spanish music_menu_169b17a0:
 
     # n 2tsgsg "And {i}how{/i} exactly do you plan to hear any music with the volume at zero?"
-    n 2tsgsg "¿Y cómo piensas escuchar música exactamente con el volumen a cero?"
+    n 2tsgsg "¿Y cómo piensas escuchar nada con el volumen a cero?"
 
 # game/custommusic.rpy:360
 translate spanish music_menu_59ad81ca:
@@ -118,13 +118,13 @@ translate spanish music_menu_b388399c:
 translate spanish music_menu_f86174f9:
 
     # extend 2unmaj " what did you wanna listen to?"
-    extend 2unmaj " ¿qué querías escuchar?"
+    extend 2unmaj " ¿Qué querías escuchar?"
 
 # game/custommusic.rpy:379
 translate spanish music_menu_1b0ce3d8:
 
     # n 3fcsbg "The sound of silence it is,{w=0.1} then!{w=0.5}{nw}"
-    n 3fcsbg "¡Pues a disfrutar del silencio,{w=0.1} entonces!{w=0.5}{nw}"
+    n 3fcsbg "¡Pues silencio,{w=0.1} y ya está!{w=0.5}{nw}"
 
 # game/custommusic.rpy:380
 translate spanish music_menu_849deea0:
@@ -160,7 +160,7 @@ translate spanish music_menu_9eeb4ca2:
 translate spanish music_menu_27d48d15:
 
     # extend 3kchbgsbl " and I'll stop switching around the music too.{w=2}{nw}"
-    extend 3kchbgsbl " dejaré de cambiar la música yo también.{w=2}{nw}"
+    extend 3kchbgsbl " y yo también dejaré de cambiarte la música.{w=2}{nw}"
 
 # game/custommusic.rpy:453
 translate spanish music_menu_fe31193e:
@@ -230,11 +230,11 @@ translate spanish strings:
 
     # game/custommusic.rpy:69
     old "And...{w=0.3} we're good!"
-    new "Y... {w=0.3} ¡ya estamos!"
+    new "Y...{w=0.3} ¡ya estamos!"
 
     # game/custommusic.rpy:69
     old "Okie-dokie!{w=0.2} Ehehe."
-    new "¡Oki doki! {w=0.2} Je, je, je."
+    new "¡Oki doki!{w=0.2} Je, je, je."
 
     # game/custommusic.rpy:277
     old "Unknown track"
@@ -258,7 +258,7 @@ translate spanish strings:
 
     # game/custommusic.rpy:387
     old "You wanna put something else on?{w=0.2} You got it!"
-    new "¿Quieres poner otra cosa? {w=0.2} ¡Dalo por hecho!"
+    new "¿Quieres poner otra cosa?{w=0.2} ¡Dalo por hecho!"
 
     # game/custommusic.rpy:387
     old "You better play something good,{w=0.2} [player]!"
@@ -266,23 +266,23 @@ translate spanish strings:
 
     # game/custommusic.rpy:387
     old "You wanna play something?{w=0.2} Sure!"
-    new "¿Quieres poner algo? {w=0.2} ¡Claro!"
+    new "¿Quieres poner algo?{w=0.2} ¡Claro!"
 
     # game/custommusic.rpy:387
     old "Some different music?{w=0.2} {i}Now{/i} we're talking!"
-    new "¿Música distinta? {w=0.2} ¡Ahora nos entendemos!"
+    new "¿Música distinta?{w=0.2} ¡Ahora nos entendemos!"
 
     # game/custommusic.rpy:387
     old "Another track?{w=0.2} Sure thing!"
-    new "¿Otra pista? {w=0.2} ¡Claro que sí!"
+    new "¿Otra pista?{w=0.2} ¡Claro que sí!"
 
     # game/custommusic.rpy:387
     old "You wanna play something else?{w=0.2} Go for it!"
-    new "¿Quieres poner otra cosa? {w=0.2} ¡Adelante!"
+    new "¿Quieres poner otra cosa?{w=0.2} ¡Adelante!"
 
     # game/custommusic.rpy:387
     old "Huh?{w=0.2} What did you have in mind,{w=0.2} [player]?"
-    new "¿Eh? {w=0.2} ¿Qué tenías en mente,{w=0.2} [player]?"
+    new "¿Eh?{w=0.2} ¿Qué tenías en mente,{w=0.2} [player]?"
 
     # game/custommusic.rpy:409
     old "Just quiet for now,{w=0.2} huh?"
@@ -290,43 +290,43 @@ translate spanish strings:
 
     # game/custommusic.rpy:409
     old "Not in the mood,{w=0.2} [player]?{w=0.2} No worries!"
-    new "¿No estás de humor,{w=0.2} [player]? {w=0.2} ¡No pasa nada!"
+    new "¿No estás de humor,{w=0.2} [player]?{w=0.2} ¡No pasa nada!"
 
     # game/custommusic.rpy:409
     old "'Kay!{w=0.2} I'll just turn that off..."
-    new "¡Vale! {w=0.2} Voy a apagar eso..."
+    new "¡Vale!{w=0.2} Voy a quitarla..."
 
     # game/custommusic.rpy:409
     old "Alright!{w=0.2} Let me get that for you real quick..."
-    new "¡Muy bien! {w=0.2} Déjame que me encargue en un periquete..."
+    new "¡Muy bien!{w=0.2} Ahora mismo te lo arreglo..."
 
     # game/custommusic.rpy:409
     old "Sure thing!{w=0.2} Let me just get that for you..."
-    new "¡Hecho! {w=0.2} Déjame que lo haga..."
+    new "¡Hecho!{w=0.2} Ahora mismo te lo pongo..."
 
     # game/custommusic.rpy:409
     old "No worries!{w=0.2} Just give me a sec..."
-    new "¡Tranqui! {w=0.2} Dame un segundo..."
+    new "¡Tranqui!{w=0.2} Dame un segundo..."
 
     # game/custommusic.rpy:446
     old "Oho?{w=0.2} You want me to pick?"
-    new "¿Ojo? {w=0.2} ¿Quieres que elija yo?"
+    new "¿Ah, sí?{w=0.2} ¿Quieres que elija yo?"
 
     # game/custommusic.rpy:446
     old "Huh?{w=0.2} You want me to choose something?"
-    new "¿Eh? {w=0.2} ¿Quieres que escoja algo?"
+    new "¿Eh?{w=0.2} ¿Quieres que escoja algo?"
 
     # game/custommusic.rpy:446
     old "Hmm?{w=0.2} You want me to pick?"
-    new "¿Mmm? {w=0.2} ¿Quieres que elija yo?"
+    new "¿Mmm?{w=0.2} ¿Quieres que elija yo?"
 
     # game/custommusic.rpy:446
     old "Oh?{w=0.2} You want me to choose something to play?"
-    new "¿Ah? {w=0.2} ¿Quieres que elija qué poner?"
+    new "¿Ah?{w=0.2} ¿Quieres que elija qué poner?"
 
     # game/custommusic.rpy:446
     old "Eh?{w=0.2} Is it my turn to pick?"
-    new "¿Eh? {w=0.2} ¿Me toca elegir a mí?"
+    new "¿Eh?{w=0.2} ¿Me toca elegir a mí?"
 
     # game/custommusic.rpy:455
     old "Sure!"
@@ -342,11 +342,11 @@ translate spanish strings:
 
     # game/custommusic.rpy:455
     old "Heh.{w=0.2} Leave it to me,{w=0.2} [player]!"
-    new "Je. {w=0.2} ¡Déjamelo a mí,{w=0.2} [player]!"
+    new "Je.{w=0.2} ¡Déjamelo a mí,{w=0.2} [player]!"
 
     # game/custommusic.rpy:455
     old "Ehehe.{w=0.2} About time too,{w=0.2} [player]!"
-    new "Je, je, je. {w=0.2} ¡Ya era hora,{w=0.2} [player]!"
+    new "Je, je, je.{w=0.2} ¡Ya era hora,{w=0.2} [player]!"
 
     # game/custommusic.rpy:455
     old "Okie-dokie,{w=0.2} [player]!"
@@ -354,7 +354,7 @@ translate spanish strings:
 
     # game/custommusic.rpy:455
     old "Finally!{w=0.2} Ahaha."
-    new "¡Por fin! {w=0.2} Ja, ja, ja."
+    new "¡Por fin!{w=0.2} Ja, ja, ja."
 
     # game/custommusic.rpy:455
     old "{i}Now{/i} we're talking!"
@@ -362,7 +362,7 @@ translate spanish strings:
 
     # game/custommusic.rpy:474
     old "Now,{w=0.2} let's see..."
-    new "A ver,{w=0.2} veamos..."
+    new "Bueno,{w=0.2} a ver..."
 
     # game/custommusic.rpy:474
     old "Let me take a look..."
@@ -370,11 +370,11 @@ translate spanish strings:
 
     # game/custommusic.rpy:474
     old "Alright,{w=0.2} what have we got..."
-    new "Vale,{w=0.2} qué tenemos por aquí..."
+    new "Vale,{w=0.2} a ver qué tenemos por aquí..."
 
     # game/custommusic.rpy:474
     old "Oh!{w=0.2} How about this?"
-    new "¡Ah! {w=0.2} ¿Qué tal esto?"
+    new "¡Ah!{w=0.2} ¿Qué tal esto?"
 
     # game/custommusic.rpy:474
     old "Let's see here..."
@@ -386,11 +386,11 @@ translate spanish strings:
 
     # game/custommusic.rpy:502
     old "Whatever works,{w=0.2} huh?"
-    new "Lo que sirva,{w=0.2} ¿no?"
+    new "Cualquiera vale,{w=0.2} ¿no?"
 
     # game/custommusic.rpy:502
     old "You got it!"
-    new "¡Pan comido!"
+    new "¡Hecho!"
 
     # game/custommusic.rpy:502
     old "Well,{w=0.2} you're the boss!"
@@ -398,11 +398,11 @@ translate spanish strings:
 
     # game/custommusic.rpy:502
     old "Just the usual,{w=0.2} huh?{w=0.2} Sure thing!"
-    new "¿Lo de siempre,{w=0.2} eh? {w=0.2} ¡Sin problema!"
+    new "Lo de siempre,{w=0.2} ¿eh?{w=0.2} ¡Sin problema!"
 
     # game/custommusic.rpy:502
     old "Sure thing!{w=0.2} Just give me a sec..."
-    new "¡Claro! {w=0.2} Dame un segundito..."
+    new "¡Claro!{w=0.2} Dame un segundito..."
 
     # game/custommusic.rpy:581
     old "Nevermind"

@@ -46,7 +46,7 @@ translate spanish weather_change_29b9d923:
 translate spanish weather_change_34d66da0:
 
     # extend 1kllpol " it stopped snowing...{w=3}{nw}"
-    extend 1kllpol " ha dejado de nevar... {w=3}{nw}"
+    extend 1kllpol " ha dejado de nevar...{w=3}{nw}"
 
 # game/atmosphere.rpy:706
 translate spanish weather_change_98bb48dc:
@@ -58,7 +58,7 @@ translate spanish weather_change_98bb48dc:
 translate spanish weather_change_20375db5:
 
     # extend 2ulrbo " It just cleared up outside.{w=3}{nw}"
-    extend 2ulrbo " Acaba de despejarse fuera.{w=3}{nw}"
+    extend 2ulrbo " Acaba de despejar ahí fuera.{w=3}{nw}"
 
 # game/atmosphere.rpy:712
 translate spanish weather_change_67a0d164:
@@ -70,7 +70,7 @@ translate spanish weather_change_67a0d164:
 translate spanish weather_change_9bcb26a1:
 
     # extend 4kllsl " rain {i}again{/i}?{w=1}{nw}"
-    extend 4kllsl " ¿otra vez lluvia?{w=1}{nw}"
+    extend 4kllsl " ¿Otra vez lluvia?{w=1}{nw}"
 
 # game/atmosphere.rpy:714
 translate spanish weather_change_dac5af20:
@@ -100,7 +100,7 @@ translate spanish weather_change_bd4032c9:
 translate spanish weather_change_db49c31a:
 
     # n 2nllem "I gotta say,{w=0.75}{nw}"
-    n 2nllem "Tengo que decir,{w=0.75}{nw}"
+    n 2nllem "La verdad es{w=0.75}{nw}"
 
 # game/atmosphere.rpy:725
 translate spanish weather_change_4663773e:
@@ -160,7 +160,7 @@ translate spanish weather_change_38949ae3:
 translate spanish weather_change_b885f8d1:
 
     # n 4ullbg "Heeey!{w=0.75}{nw}"
-    n 4ullbg "¡Ehhh!{w=0.75}{nw}"
+    n 4ullbg "¡Eeeh!{w=0.75}{nw}"
 
 # game/atmosphere.rpy:743
 translate spanish weather_change_d244185e:
@@ -172,7 +172,7 @@ translate spanish strings:
 
     # game/atmosphere.rpy:260
     old "Ugh... raining again. [angry_emote]"
-    new "Uf... lloviendo otra vez. [angry_emote]"
+    new "Uf... está lloviendo otra vez. [angry_emote]"
 
     # game/atmosphere.rpy:260
     old "Ew. Rain. [angry_emote]"
@@ -180,7 +180,7 @@ translate spanish strings:
 
     # game/atmosphere.rpy:260
     old "Man... why does it have to rain so much?"
-    new "Jolín... ¿por qué tiene que llover tanto?"
+    new "Jolín... ¿Por qué tiene que llover tanto?"
 
     # game/atmosphere.rpy:260
     old "Huh? It's raining? Gross... [angry_emote]"
@@ -188,7 +188,7 @@ translate spanish strings:
 
     # game/atmosphere.rpy:278
     old "Those clouds look really dark, huh? :<"
-    new "Esas nubes son muy oscuras, ¿eh? :<"
+    new "Qué oscuras están esas nubes, ¿eh? :<"
 
     # game/atmosphere.rpy:278
     old "It was a dark and stormy night..."
@@ -200,7 +200,7 @@ translate spanish strings:
 
     # game/atmosphere.rpy:278
     old "Hey... is it stormy over there too? :/"
-    new "Oye... ¿hay tormenta por ahí también? :/"
+    new "Oye... ¿También hay tormenta por ahí? :/"
 
     # game/atmosphere.rpy:296
     old "[player]! [player]! It's snowing! [happy_emote]"
@@ -216,5 +216,5 @@ translate spanish strings:
 
     # game/atmosphere.rpy:363
     old "Failed to update weather; please check log for more information."
-    new "No se ha podido actualizar el clima; revisa el 'log' para más información."
+    new "No se ha podido actualizar el tiempo; consulta el log para más información."
 

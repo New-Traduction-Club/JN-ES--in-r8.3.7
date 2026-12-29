@@ -22,7 +22,7 @@ translate spanish idle_twitch_playing_6b4946c5:
 translate spanish idle_twitch_playing_54b87444:
 
     # n 1fllsssbr "Just gotta save real quick..."
-    n 1fllsssbr "Solo tengo que guardar un momento..."
+    n 1fllsssbr "Espera, que guardo un segundo..."
 
 # game/scriptidles.rpy:264
 translate spanish idle_twitch_playing_6e5453d1:
@@ -64,7 +64,7 @@ translate spanish idle_reading_parfait_girls_be0fa1b9:
 translate spanish idle_reading_parfait_girls_363a3977:
 
     # n 1fcssssbl "Just gotta find a good stopping point here..."
-    n 1fcssssbl "Solo tengo que encontrar un buen punto para dejarlo..."
+    n 1fcssssbl "Espera, que busco un buen sitio para parar..."
 
 # game/scriptidles.rpy:335
 translate spanish idle_reading_renpy_for_dummies_098caab5:
@@ -142,7 +142,7 @@ translate spanish idle_reading_a_la_mode_db96fe62:
 translate spanish idle_reading_a_la_mode_09db7551:
 
     # n 1fsqsm "I {i}juuuust{/i} finished that chapter~.{w=1.25}{nw}"
-    n 1fsqsm "Justo acabo de terminar el capítulo.{w=1.25}{nw}"
+    n 1fsqsm "Acabooo de terminar el capítulo~.{w=1.25}{nw}"
 
 # game/scriptidles.rpy:384
 translate spanish idle_reading_a_la_mode_cdca8253:
@@ -184,7 +184,7 @@ translate spanish idle_reading_a_la_mode_ff9de2a3:
 translate spanish idle_reading_a_la_mode_d8dc5da0:
 
     # extend 1fspgs " But man,{w=0.2} this is a good read!"
-    extend 1fspgs " Pero jolín,{w=0.2} ¡es una lectura buenísima!"
+    extend 1fspgs " Pero jolín,{w=0.2} ¡este libro es buenísimo!"
 
 # game/scriptidles.rpy:393
 translate spanish idle_reading_a_la_mode_3b6be53b:
@@ -208,7 +208,7 @@ translate spanish idle_reading_step_by_step_cf43413a:
 translate spanish idle_reading_step_by_step_d6848e7b:
 
     # extend 1unmfllesu " Oh!{w=0.75}{nw}"
-    extend 1unmfllesu " Ah!{w=0.75}{nw}"
+    extend 1unmfllesu " ¡Ah!{w=0.75}{nw}"
 
 # game/scriptidles.rpy:420
 translate spanish idle_reading_step_by_step_71430710:
@@ -550,7 +550,7 @@ translate spanish idle_vibing_headphones_f0c0f58a:
 translate spanish idle_vibing_headphones_829cb6d4:
 
     # extend 4fnmemlsbr " How long have you just been {i}sitting there{/i}?!{w=1.25}{nw}"
-    extend 4fnmemlsbr " ¿Cuánto tiempo llevas ahí sentad[end_letter_gender]?!{w=1.25}{nw}"
+    extend 4fnmemlsbr " ¡¿Cuánto tiempo llevas ahí sentad[end_letter_gender]?!{w=1.25}{nw}"
 
 # game/scriptidles.rpy:566
 translate spanish idle_vibing_headphones_13cc4765:
@@ -838,7 +838,7 @@ translate spanish idle_plantcare_8ca7775d:
 translate spanish idle_plantcare_ee4f9f2e:
 
     # n 1cdltr "I gotta do right by Sanjo after all,{w=0.5}{nw}"
-    n 1cdltr "Tengo que cuidar bien de Sanjo después de todo,{w=0.5}{nw}"
+    n 1cdltr "Hay que cuidar bien de Sanjo,{w=0.5}{nw}"
 
 # game/scriptidles.rpy:706
 translate spanish idle_plantcare_be63d6ab:
@@ -928,5 +928,5 @@ translate spanish idle_plantcare_9b4e1e86:
 translate spanish idle_plantcare_a4e32231:
 
     # n 1fcssmesm "Juuuust making sure I'm keeping Sanjo here in tip-top shape!"
-    n 1fcssmesm "¡Solo me aseguro de que Sanjo esté en plena forma!"
+    n 1fcssmesm "¡Estoy cuidando de Sanjo para que esté en plena forma!"
 

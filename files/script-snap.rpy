@@ -22,13 +22,13 @@ translate spanish snap_intro_1ccd259a:
 translate spanish snap_intro_f6c20aa5:
 
     # extend 4tllca " You know,{w=0.2} on how it works?"
-    extend 4tllca " Ya sabes, cómo funciona."
+    extend 4tllca " ya sabes, cómo funciona."
 
 # game/scriptsnap.rpy:249
 translate spanish snap_intro_a1db18ed:
 
     # n 4nchsm "It's a super simple game,{w=0.2} but I thought I'd better ask."
-    n 4nchsm "Es un juego supersencillo, pero he pensado que mejor preguntaba."
+    n 4nchsm "Es un juego supersencillo, pero pensé que era mejor preguntarte."
 
 # game/scriptsnap.rpy:250
 translate spanish snap_intro_a530333c:
@@ -100,13 +100,13 @@ translate spanish snap_explanation_b9c70373:
 translate spanish snap_explanation_a211f634:
 
     # n 4unmaj "Basically,{w=0.2} we each get half a deck of cards."
-    n 4unmaj "Básicamente, cada uno tiene media baraja de cartas."
+    n 4unmaj "Nos repartimos la baraja a medias."
 
 # game/scriptsnap.rpy:275
 translate spanish snap_explanation_b89284a3:
 
     # n 2nchss "Then,{w=0.2} we take it in turns placing a card face up on the table -{w=0.5}{nw}"
-    n 2nchss "Luego nos turnamos para poner una carta boca arriba en la mesa... {w=0.5}{nw}"
+    n 2nchss "Luego vamos poniendo por turnos una carta boca arriba en la mesa... {w=0.5}{nw}"
 
 # game/scriptsnap.rpy:276
 translate spanish snap_explanation_739000bc:
@@ -238,13 +238,13 @@ translate spanish snap_explanation_f38a9d96:
 translate spanish snap_explanation_9f242a7d:
 
     # extend 1fchgn " Some fighting spirit!"
-    extend 1fchgn " ¡Un poco de espíritu de lucha!"
+    extend 1fchgn " ¡Esa es la actitud!"
 
 # game/scriptsnap.rpy:307
 translate spanish snap_explanation_87149b16:
 
     # n 2fsqbg "I should warn you though,{w=0.2} [player]..."
-    n 2fsqbg "Aunque debo advertirte, [player]... "
+    n 2fsqbg "Aunque te advierto una cosa, [player]... "
 
 # game/scriptsnap.rpy:308
 translate spanish snap_explanation_fdf2acd4:
@@ -256,7 +256,7 @@ translate spanish snap_explanation_fdf2acd4:
 translate spanish snap_explanation_575fc569:
 
     # extend 2uchgn " Let's do this!"
-    extend 2uchgn " ¡Hagámoslo!"
+    extend 2uchgn " ¡A por ello!"
 
 # game/scriptsnap.rpy:315
 translate spanish snap_explanation_156a8cce_1:
@@ -358,7 +358,7 @@ translate spanish snap_start_ca273644:
 translate spanish snap_start_9826237f:
 
     # extend 2fcsca " I guess I'll go first then,{w=0.2} [player]."
-    extend 2fcsca " Supongo que empiezo yo entonces, [player]."
+    extend 2fcsca " Supongo que entonces empiezo yo, [player]."
 
 # game/scriptsnap.rpy:475
 translate spanish snap_quip_8c6fdb0e:
@@ -448,7 +448,7 @@ translate spanish snap_quip_8fb9fbd0:
 translate spanish snap_quip_12790921:
 
     # n 2fsrbo "We're done with this game,{w=0.2} [player]."
-    n 2fsrbo "Hemos terminado con este juego, [player]."
+    n 2fsrbo "Se acabó el juego, [player]."
 
 # game/scriptsnap.rpy:576
 translate spanish snap_quip_6fa6f025:
@@ -472,7 +472,7 @@ translate spanish snap_end_3d29ce76:
 translate spanish snap_end_303110c6:
 
     # n 2csrsssbr "...You nerd."
-    n 2csrsssbr "Sabelotodo."
+    n 2csrsssbr "Sabelotod[end_letter_gender]."
 
 # game/scriptsnap.rpy:604
 translate spanish snap_end_65a207c3:
@@ -490,7 +490,7 @@ translate spanish snap_end_914b1fb8:
 translate spanish snap_end_516b8eae:
 
     # extend 2fbkwrl " {b}on{/b}!"
-    extend 2fbkwrl " ¡ya!"
+    extend 2fbkwrl " ya!"
 
 # game/scriptsnap.rpy:607
 translate spanish snap_end_b5c6e2d9:
@@ -574,7 +574,7 @@ translate spanish snap_end_385d0e27:
 translate spanish snap_end_7c9c8a6e:
 
     # n 1fcsbgsbr "'Cause that lucky streak won't last forever!"
-    n 1fcsbgsbr "¡Porque esa racha de suerte no durará para siempre!"
+    n 1fcsbgsbr "¡Porque esa racha no te va a durar siempre!"
 
 # game/scriptsnap.rpy:627
 translate spanish snap_end_e9440d53:
@@ -586,7 +586,7 @@ translate spanish snap_end_e9440d53:
 translate spanish snap_end_6085e53d:
 
     # extend 2nslsssbr " I guess that's it,{w=0.2} huh?"
-    extend 2nslsssbr " Supongo que eso es todo, ¿eh?"
+    extend 2nslsssbr " Supongo que ya está, ¿eh?"
 
 # game/scriptsnap.rpy:629
 translate spanish snap_end_34b4257a:
@@ -604,7 +604,7 @@ translate spanish snap_end_4bf6fefe:
 translate spanish snap_end_f0b0ff10:
 
     # n 1fcsss "Man,{w=0.5}{nw}"
-    n 1fcsss "Tío,{w=0.5}{nw}"
+    n 1fcsss "Tí[end_letter_gender],{w=0.5}{nw}"
 
 # game/scriptsnap.rpy:637
 translate spanish snap_end_97ef2e45:
@@ -640,13 +640,13 @@ translate spanish snap_end_df30bfa0:
 translate spanish snap_end_eb0168fc:
 
     # n 2cllss "Wow...{w=1}{nw}"
-    n 2cllss "Guau... {w=1}{nw}"
+    n 2cllss "Hala... {w=1}{nw}"
 
 # game/scriptsnap.rpy:645
 translate spanish snap_end_d1c257e0:
 
     # extend 2fchgn " is {i}someone{/i} having a bad day or what?"
-    extend 2fchgn " ¿alguien está teniendo un mal día o qué?"
+    extend 2fchgn " ¿alguien tiene un mal día o qué?"
 
 # game/scriptsnap.rpy:646
 translate spanish snap_end_0f1f07f6:
@@ -676,7 +676,7 @@ translate spanish snap_end_37c688e1:
 translate spanish snap_end_9ab566b0:
 
     # n 4fchgn "The sound of five in a row {i}already{/i}?{w=0.75}{nw}"
-    n 4fchgn "¿El sonido de cinco seguidas ya?{w=0.75}{nw}"
+    n 4fchgn "¿Ya van cinco seguidas?{w=0.75}{nw}"
 
 # game/scriptsnap.rpy:653
 translate spanish snap_end_c8e414bd:
@@ -694,7 +694,7 @@ translate spanish snap_end_5697d900:
 translate spanish snap_end_47d26df3:
 
     # extend 2fcsbgeme " There's plenty more where {i}that{/i} came from!"
-    extend 2fcsbgeme " ¡Hay mucho más de donde ha salido eso!"
+    extend 2fcsbgeme " ¡Y eso no es nada comparado con lo que viene!"
 
 # game/scriptsnap.rpy:658
 translate spanish snap_end_6a33fa86:
@@ -706,7 +706,7 @@ translate spanish snap_end_6a33fa86:
 translate spanish snap_end_0b491749:
 
     # extend 2fchbg " Yep!{w=0.75}{nw}"
-    extend 2fchbg " ¡Sip!{w=0.75}{nw}"
+    extend 2fchbg " ¡Sí!{w=0.75}{nw}"
 
 # game/scriptsnap.rpy:660
 translate spanish snap_end_43249efd:
@@ -832,7 +832,7 @@ translate spanish snap_end_0988b2d5:
 translate spanish snap_end_1a53bcf9:
 
     # extend 2fcsbs " That {i}can't{/i} be all you've got!"
-    extend 2fcsbs " ¡Eso no puede ser todo lo que tienes!"
+    extend 2fcsbs " ¡No me digas que eso es todo lo que tienes!"
 
 # game/scriptsnap.rpy:700
 translate spanish snap_end_253d8b89:
@@ -910,7 +910,7 @@ translate spanish snap_end_bb3cbf54_1:
 translate spanish snap_end_7ce25d9f:
 
     # n 2fsqcs "...Just bring more fight with you next time."
-    n 2fsqcs "Pero la próxima vez ven con más ganas de guerra."
+    n 2fsqcs "Pero la próxima vez ven a dar más guerra."
 
 # game/scriptsnap.rpy:734
 translate spanish snap_end_3495165e:
@@ -952,7 +952,7 @@ translate spanish snap_forfeit_5bb4f701:
 translate spanish snap_forfeit_8f14d2c6:
 
     # n "Are you?" nointeract
-    n "¿Verdad?" nointeract
+    n "¿O sí?" nointeract
 
 # game/scriptsnap.rpy:769
 translate spanish snap_forfeit_6f99f5fd:
@@ -982,7 +982,7 @@ translate spanish snap_forfeit_45647018:
 translate spanish snap_forfeit_c9c5484d:
 
     # extend 4fcsbg " {b}now{/b} it's on,{w=0.2} [player]!"
-    extend 4fcsbg " ¡ahora sí que empieza lo bueno, [player]!"
+    extend 4fcsbg " ahora sí que empieza lo bueno, [player]!"
 
 translate spanish strings:
 
@@ -1076,7 +1076,7 @@ translate spanish strings:
 
     # game/scriptsnap.rpy:520
     old "Real smooth,{w=0.2} [player].{w=0.2} Ehehe."
-    new "Muy hábil,{w=0.2} [player].{w=0.2} Je, je, je."
+    new "Qué fin[end_letter_gender],{w=0.2} [player].{w=0.2} Je, je, je."
 
     # game/scriptsnap.rpy:520
     old "Ahaha!{w=0.2} What was that,{w=0.2} [player]?"
@@ -1084,7 +1084,7 @@ translate spanish strings:
 
     # game/scriptsnap.rpy:520
     old "Hey,{w=0.2} [player] -{w=0.2} you're meant to read the cards!{w=0.2} Ehehe."
-    new "Oye,{w=0.2} [player]... ¡Se supone que tienes que leer las cartas!{w=0.2} Je, je, je."
+    new "Oye,{w=0.2} [player]... ¡A ver si lees las cartas!{w=0.2} Je, je, je."
 
     # game/scriptsnap.rpy:520
     old "Great play,{w=0.2} dummy!{w=0.2} Ahaha!"
@@ -1180,11 +1180,11 @@ translate spanish strings:
 
     # game/scriptsnap.rpy:765
     old "In your dreams!"
-    new "¡En tus sueños!"
+    new "¡Ni en sueños!"
 
     # game/scriptsnap.rpy:824
     old "Cards down: {0}"
-    new "Cartas en mesa: {0}"
+    new "Cartas en la mesa: {0}"
 
     # game/scriptsnap.rpy:825
     old "Your hand: {0}"

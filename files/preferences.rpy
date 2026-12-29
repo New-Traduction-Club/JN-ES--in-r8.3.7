@@ -3,7 +3,7 @@ translate spanish strings:
 
     # game/preferences.rpy:29
     old "Never"
-    new "No"
+    new "Nunca"
 
     # game/preferences.rpy:29
     old "Rarely"
@@ -15,9 +15,9 @@ translate spanish strings:
 
     # game/preferences.rpy:29
     old "Frequent"
-    new "Frecuente"
+    new "A menudo"
 
     # game/preferences.rpy:29
     old "Often"
-    new "Con mayor frecuencia"
+    new "Muy a menudo"
 

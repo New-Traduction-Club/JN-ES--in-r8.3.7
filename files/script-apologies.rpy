@@ -46,7 +46,7 @@ translate spanish apology_bad_nickname_9b54c6fa:
 translate spanish apology_bad_nickname_49e7143e:
 
     # n 1flrbo "Something {i}other{/i} than the name I've been called all my life."
-    n 1flrbo "Algo distinto al nombre por el que me han llamado toda la vida."
+    n 1flrbo "Algo que no sea el nombre que he tenido toda la vida."
 
 # game/scriptapologies.rpy:91
 translate spanish apology_bad_nickname_55636bf6:
@@ -70,7 +70,7 @@ translate spanish apology_bad_nickname_207433ab:
 translate spanish apology_bad_nickname_5b619586:
 
     # n 2fsqem "...So what do you {i}seriously{/i} think it shows when you use that trust to {i}insult{/i} me?"
-    n 2fsqem "Así que, ¿qué crees realmente que demuestras cuando usas esa confianza para insultarme?"
+    n 2fsqem "Así que, en serio, ¿qué crees que demuestras cuando usas esa confianza para insultarme?"
 
 # game/scriptapologies.rpy:95
 translate spanish apology_bad_nickname_8520e18d:
@@ -100,7 +100,7 @@ translate spanish apology_bad_nickname_fac27b3e:
 translate spanish apology_bad_nickname_779152ee:
 
     # extend 4ksqsll " try to consider my feelings next time."
-    extend 4ksqsll " que intentes tener en cuenta mis sentimientos la próxima vez."
+    extend 4ksqsll " que pienses en cómo me siento la próxima vez."
 
 # game/scriptapologies.rpy:100
 translate spanish apology_bad_nickname_d2f2450a:
@@ -214,7 +214,7 @@ translate spanish apology_bad_nickname_313ff45c:
 translate spanish apology_bad_nickname_069027dc:
 
     # n 2fsqfu "...You're just being an ass."
-    n 2fsqfu "Solo estás siendo un capullo."
+    n 2fsqfu "Solo estás siendo gilipollas."
 
 # game/scriptapologies.rpy:127
 translate spanish apology_bad_nickname_eb6dea9f_2:
@@ -238,7 +238,7 @@ translate spanish apology_bad_nickname_d943ef6a:
 translate spanish apology_bad_nickname_8302e679:
 
     # n 1fsqsl "But I'm not taking much more crap from you."
-    n 1fsqsl "Pero no voy a aguantarte muchas más mierdas."
+    n 1fsqsl "Pero no te voy a aguantar muchas más mierdas."
 
 # game/scriptapologies.rpy:131
 translate spanish apology_bad_nickname_df1769cb:
@@ -250,7 +250,7 @@ translate spanish apology_bad_nickname_df1769cb:
 translate spanish apology_bad_nickname_6d5379c1:
 
     # n 2fcsan "...I honestly don't know what I find more {i}gross{/i} about you,{w=0.2} [player]."
-    n 2fcsan "Sinceramente, no sé qué me da más asco de ti,{w=0.2} [player]."
+    n 2fcsan "No sé qué me da más asco de ti, sinceramente,{w=0.2} [player]."
 
 # game/scriptapologies.rpy:137
 translate spanish apology_bad_nickname_c7b62c46:
@@ -262,7 +262,7 @@ translate spanish apology_bad_nickname_c7b62c46:
 translate spanish apology_bad_nickname_a8b8f4f4:
 
     # n 4fsqful "...Or that you think a simple apology makes all that a-{w=0.2}okay."
-    n 4fsqful "O que creas que una simple disculpa hace que todo esté bien."
+    n 4fsqful "O que creas que con una disculpa ya está todo arreglado."
 
 # game/scriptapologies.rpy:139
 translate spanish apology_bad_nickname_62fad7a6:
@@ -280,7 +280,7 @@ translate spanish apology_bad_nickname_d145cef1:
 translate spanish apology_bad_nickname_98d18393:
 
     # n 4fsqsrltsb "Because it {i}doesn't.{/i}"
-    n 4fsqsrltsb "Porque no lo hace."
+    n 4fsqsrltsb "Porque no cambia nada."
 
 # game/scriptapologies.rpy:146
 translate spanish apology_bad_nickname_ad731007:
@@ -322,7 +322,7 @@ translate spanish apology_bad_nickname_b0c929c8:
 translate spanish apology_bad_nickname_9ec6d86b:
 
     # n 2nllbo "I appreciate the apology,{w=0.5}{nw}"
-    n 2nllbo "Agradezco la disculpa,{w=0.5}{nw}"
+    n 2nllbo "Te agradezco la disculpa,{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:153
 translate spanish apology_bad_nickname_9bf09805:
@@ -334,7 +334,7 @@ translate spanish apology_bad_nickname_9bf09805:
 translate spanish apology_bad_nickname_082c353a:
 
     # n 2kcspu "But I am {i}not{/i} gonna have my trust broken any more with this.{w=1}{nw}"
-    n 2kcspu "Pero no voy a dejar que rompas mi confianza de nuevo con esto.{w=1}{nw}"
+    n 2kcspu "Pero no voy a dejar que vuelvas a romper mi confianza con esto.{w=1}{nw}"
 
 # game/scriptapologies.rpy:155
 translate spanish apology_bad_nickname_a5f00cb5:
@@ -346,7 +346,7 @@ translate spanish apology_bad_nickname_a5f00cb5:
 translate spanish apology_bad_nickname_798187d8:
 
     # n 1fcsaj "...So you better get used to 'Natsuki',{w=0.2} [player]."
-    n 1fcsaj "Así que ve acostumbrándote a \"Natsuki\",{w=0.2} [player]."
+    n 1fcsaj "Así que ve acostumbrándote a 'Natsuki',{w=0.2} [player]."
 
 # game/scriptapologies.rpy:157
 translate spanish apology_bad_nickname_503d729c:
@@ -382,19 +382,19 @@ translate spanish apology_bad_nickname_6b58a60f:
 translate spanish apology_bad_nickname_d8732824:
 
     # n 4fsqsr "But I am {i}done{/i} with you making a fool out of me with this."
-    n 4fsqsr "Pero se acabó lo de que me tomes el pelo con esto."
+    n 4fsqsr "Pero se acabó que me dejes en ridículo con esto."
 
 # game/scriptapologies.rpy:167
 translate spanish apology_bad_nickname_c05675fb:
 
     # extend 4fsqem " Capiche?"
-    extend 4fsqem " ¿Capichi?"
+    extend 4fsqem " ¿Capisci?"
 
 # game/scriptapologies.rpy:168
 translate spanish apology_bad_nickname_d08a359b:
 
     # n 1fsqca "...It's always going to be {i}just{/i} 'Natsuki' to you."
-    n 1fsqca "Para ti siempre será \"Natsuki\" a secas."
+    n 1fsqca "Para ti siempre será 'Natsuki' a secas."
 
 # game/scriptapologies.rpy:169
 translate spanish apology_bad_nickname_33748b2a:
@@ -430,13 +430,13 @@ translate spanish apology_bad_nickname_c3fed86e:
 translate spanish apology_bad_nickname_838dcf1f:
 
     # n 1fcsaj "I {i}said{/i} actions have consequences.{w=1}{nw}"
-    n 1fcsaj "Ya dije que los actos tienen consecuencias.{w=1}{nw}"
+    n 1fcsaj "Ya te dije que todo tiene consecuencias.{w=1}{nw}"
 
 # game/scriptapologies.rpy:179
 translate spanish apology_bad_nickname_c3725a15:
 
     # extend 2fsqan " So I guess now you're just going to have to learn the hard way."
-    extend 2fsqan " Así que supongo que vas a tener que aprender por las malas."
+    extend 2fsqan " Así que te va a tocar aprender por las malas."
 
 # game/scriptapologies.rpy:180
 translate spanish apology_bad_nickname_3d18fac7:
@@ -448,7 +448,7 @@ translate spanish apology_bad_nickname_3d18fac7:
 translate spanish apology_bad_nickname_669530dc:
 
     # n 2fsqsr "But that's {i}all{/i} you're getting."
-    n 2fsqsr "Pero es lo único que vas a conseguir."
+    n 2fsqsr "Pero no vas a conseguir nada más."
 
 # game/scriptapologies.rpy:186
 translate spanish apology_bad_nickname_2674df28:
@@ -466,7 +466,7 @@ translate spanish apology_bad_nickname_5a45a740:
 translate spanish apology_bad_nickname_d27e5073:
 
     # n 4fnmfultsc "{i}Now{/i} you choose to apologize?"
-    n 4fnmfultsc "¿Y decides disculparte ahora?"
+    n 4fnmfultsc "¿Y ahora decides disculparte?"
 
 # game/scriptapologies.rpy:189
 translate spanish apology_bad_nickname_c2ac5d06:
@@ -484,7 +484,7 @@ translate spanish apology_bad_nickname_ffe41421:
 translate spanish apology_bad_nickname_39e1bffd:
 
     # extend 2fcsfultsa " I literally don't care."
-    extend 2fcsfultsa " Literalmente me la suda."
+    extend 2fcsfultsa " Me la suda, sin más."
 
 # game/scriptapologies.rpy:192
 translate spanish apology_bad_nickname_06b74e9d:
@@ -676,7 +676,7 @@ translate spanish apology_generic_3b40c80d:
 translate spanish apology_generic_425d2917:
 
     # extend 2tnmbo " You're sorry?"
-    extend 2tnmbo " ¿Lo sientes?"
+    extend 2tnmbo " ¿Que lo sientes?"
 
 # game/scriptapologies.rpy:279
 translate spanish apology_generic_8b5618ab:
@@ -718,7 +718,7 @@ translate spanish apology_generic_d67683a6:
 translate spanish apology_generic_3ffde25b:
 
     # extend 3fcsbg " there's no point sitting around here feeling sorry for yourself!"
-    extend 3fcsbg " ¡no tiene sentido quedarse ahí lamentándose!"
+    extend 3fcsbg " ¡no tiene sentido quedarte ahí lamentándote!"
 
 # game/scriptapologies.rpy:286
 translate spanish apology_generic_fb27a0e2:
@@ -778,7 +778,7 @@ translate spanish apology_generic_441e348e:
 translate spanish apology_generic_425d2917_1:
 
     # extend 2tnmbo " You're sorry?"
-    extend 2tnmbo " ¿Lo sientes?"
+    extend 2tnmbo " ¿Que lo sientes?"
 
 # game/scriptapologies.rpy:299
 translate spanish apology_generic_1c180140:
@@ -796,7 +796,7 @@ translate spanish apology_generic_85a2175b:
 translate spanish apology_generic_54faaf19:
 
     # n 2fsqcal "...Did you go and do something dumb that I don't know about?"
-    n 2fsqcal "¿Has ido y has hecho alguna estupidez de la que no me he enterado?"
+    n 2fsqcal "¿Es que has hecho alguna estupidez de la que no me he enterado?"
 
 # game/scriptapologies.rpy:302
 translate spanish apology_generic_79e70a9f:
@@ -850,7 +850,7 @@ translate spanish apology_generic_7283aafc:
 translate spanish apology_generic_57953cc8:
 
     # extend 1fsqbo " You're sorry,{w=0.2} are you?"
-    extend 1fsqbo " ¿Lo sientes,{w=0.2} eh?"
+    extend 1fsqbo " ¿Que lo sientes,{w=0.2} eh?"
 
 # game/scriptapologies.rpy:313
 translate spanish apology_generic_c1244354:
@@ -886,13 +886,13 @@ translate spanish apology_generic_aea1048b:
 translate spanish apology_generic_739a4740:
 
     # n 2fsqem "But you {i}better{/i} go make things right,{w=0.2} [player]."
-    n 2fsqem "Pero será mejor que vayas a arreglar las cosas,{w=0.2} [player]."
+    n 2fsqem "Pero más te vale ir a arreglar las cosas,{w=0.2} [player]."
 
 # game/scriptapologies.rpy:319
 translate spanish apology_generic_2c94b62d:
 
     # n 2fllsl "You can do that,{w=0.5}{nw}"
-    n 2fllsl "Puedes hacer eso,{w=0.5}{nw}"
+    n 2fllsl " Eso sí que puedes hacerlo,{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:320
 translate spanish apology_generic_99c58c01:
@@ -1030,7 +1030,7 @@ translate spanish apology_generic_37260bba:
 translate spanish apology_generic_b7c0bf2b:
 
     # n 4fsqfu "...Do you even know how you sound?"
-    n 4fsqfu "¿Siquiera sabes cómo suenas?"
+    n 4fsqfu "¿Es que no sabes ni cómo suenas?"
 
 # game/scriptapologies.rpy:361
 translate spanish apology_generic_153dac61:
@@ -1048,7 +1048,7 @@ translate spanish apology_generic_f7de1a83:
 translate spanish apology_generic_49c4a69b:
 
     # extend 2fsqfultsb " {i}get out of my face{/i}."
-    extend 2fsqfultsb " quítate de mi vista."
+    extend 2fsqfultsb " fuera de mi vista."
 
 # game/scriptapologies.rpy:384
 translate spanish apology_prolonged_leave_a031e445:
@@ -1066,7 +1066,7 @@ translate spanish apology_prolonged_leave_3a9e8bb6:
 translate spanish apology_prolonged_leave_8b7f376f:
 
     # extend 2knmbo " been together a while now,{w=0.2} haven't we?"
-    extend 2knmbo " juntos un tiempo,{w=0.2} ¿verdad?"
+    extend 2knmbo " junt[end_letter_gender]s un tiempo,{w=0.2} ¿verdad?"
 
 # game/scriptapologies.rpy:387
 translate spanish apology_prolonged_leave_77098686:
@@ -1096,13 +1096,13 @@ translate spanish apology_prolonged_leave_3a9e8bb6_1:
 translate spanish apology_prolonged_leave_5cedc03a:
 
     # extend 2knmbo " been here together a while now,{w=0.2} haven't we?"
-    extend 2knmbo " aquí juntos un tiempo,{w=0.2} ¿no?"
+    extend 2knmbo " aquí junt[end_letter_gender]s un tiempo,{w=0.2} ¿no?"
 
 # game/scriptapologies.rpy:394
 translate spanish apology_prolonged_leave_10db1ac2:
 
     # n 2fcsun "I...{w=0.75}{nw}"
-    n 2fcsun "Yo...{w=0.75}{nw}"
+    n 2fcsun "A mí...{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:395
 translate spanish apology_prolonged_leave_9c0607d6:
@@ -1114,7 +1114,7 @@ translate spanish apology_prolonged_leave_9c0607d6:
 translate spanish apology_prolonged_leave_c66825da:
 
     # extend 4ksrbol " like spending time with you.{w=1}{nw}"
-    extend 4ksrbol " disfruto pasando tiempo contigo.{w=1}{nw}"
+    extend 4ksrbol " me gusta estar contigo.{w=1}{nw}"
 
 # game/scriptapologies.rpy:397
 translate spanish apology_prolonged_leave_e3f8d0e6_1:
@@ -1126,7 +1126,7 @@ translate spanish apology_prolonged_leave_e3f8d0e6_1:
 translate spanish apology_prolonged_leave_66c26908:
 
     # n 4klrfll "So can you imagine how it feels when you just...{w=1}{nw}"
-    n 4klrfll "Así que te puedes imaginar cómo me siento cuando simplemente...{w=1}{nw}"
+    n 4klrfll "Así que imagínate cómo me siento cuando...{w=1}{nw}"
 
 # game/scriptapologies.rpy:400
 translate spanish apology_prolonged_leave_e8bdcc3c:
@@ -1150,7 +1150,7 @@ translate spanish apology_prolonged_leave_e71a631d:
 translate spanish apology_prolonged_leave_1422811f:
 
     # n 4kslbol "I waited a really long time."
-    n 4kslbol "Te esperé muchísimo tiempo."
+    n 4kslbol "Te he esperado muchísimo."
 
 # game/scriptapologies.rpy:404
 translate spanish apology_prolonged_leave_e6f7aa84:
@@ -1216,7 +1216,7 @@ translate spanish apology_prolonged_leave_f4189aba:
 translate spanish apology_prolonged_leave_449bee9f:
 
     # n 4knmbol "Right?"
-    n 4knmbol " ¿No?"
+    n 4knmbol "¿No?"
 
 # game/scriptapologies.rpy:419
 translate spanish apology_prolonged_leave_8b76c59c:
@@ -1246,13 +1246,13 @@ translate spanish apology_prolonged_leave_2f437f59:
 translate spanish apology_prolonged_leave_30b81d50:
 
     # extend 2flremlsbl " How am {i}I{/i} meant to know if you'd be back?{w=0.75}{nw}"
-    extend 2flremlsbl " ¿Cómo se supone que voy a saber si vas a volver?{w=0.75}{nw}"
+    extend 2flremlsbl " ¿Cómo voy a saber si vas a volver?{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:424
 translate spanish apology_prolonged_leave_71c6ac64:
 
     # extend 2fcswrlsbl " Or if something happened?!"
-    extend 2fcswrlsbl " ¿O si había pasado algo?"
+    extend 2fcswrlsbl " ¡¿O si había pasado algo?!"
 
 # game/scriptapologies.rpy:425
 translate spanish apology_prolonged_leave_e15d0925:
@@ -1288,7 +1288,7 @@ translate spanish apology_prolonged_leave_0f50a87c:
 translate spanish apology_prolonged_leave_48d34dc1:
 
     # extend 2fsrbolsbl " It's not like we're not super close or anything like that,{w=0.2} e-{w=0.2}either."
-    extend 2fsrbolsbl " Tampoco es que no estemos súper unidos ni nada de eso,{w=0.2} t-{w=0.2}tampoco."
+    extend 2fsrbolsbl " Tampoco es que no estemos súper unid[end_letter_gender]s ni nada de eso,{w=0.2} t-{w=0.2}tampoco."
 
 # game/scriptapologies.rpy:431
 translate spanish apology_prolonged_leave_07c3ad8b:
@@ -1318,7 +1318,7 @@ translate spanish apology_prolonged_leave_9802e170:
 translate spanish apology_prolonged_leave_a8f52068:
 
     # n 2fcsfr "I know we haven't exactly been seeing eye-to-eye lately."
-    n 2fcsfr "Sé que últimamente no hemos estado muy de acuerdo."
+    n 2fcsfr "Sé que últimamente no nos hemos entendido muy bien."
 
 # game/scriptapologies.rpy:440
 translate spanish apology_prolonged_leave_6d8d8192:
@@ -1432,7 +1432,7 @@ translate spanish apology_rude_e3bb09d1:
 translate spanish apology_rude_b2e76236:
 
     # n 3fcsaj "But that was really,{w=0.75}{nw}"
-    n 3fcsaj "Pero eso ha sido realmente,{w=0.75}{nw}"
+    n 3fcsaj "Pero eso ha sido de verdad,{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:481
 translate spanish apology_rude_e916feaf:
@@ -1450,7 +1450,7 @@ translate spanish apology_rude_d517c550:
 translate spanish apology_rude_2620b970:
 
     # n 3fcsfl "There was no need for that at all."
-    n 3fcsfl "No había ninguna necesidad de hacer eso."
+    n 3fcsfl "No hacía ninguna falta hacer eso."
 
 # game/scriptapologies.rpy:484
 translate spanish apology_rude_fa605956:
@@ -1486,13 +1486,13 @@ translate spanish apology_rude_9873047e:
 translate spanish apology_rude_ff997f84:
 
     # n 1klrbol "It would mean a lot -{w=0.5}{nw}"
-    n 1klrbol "Significaría mucho...{w=0.5}{nw}"
+    n 1klrbol "De verdad que te lo agradecería...{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:490
 translate spanish apology_rude_0fe07b06:
 
     # extend 4knmbol " and we {i}both{/i} know you're better than that."
-    extend 4knmbol " y ambos sabemos que eres mejor que eso."
+    extend 4knmbol " y l[end_letter_gender]s dos sabemos que eres mejor que eso."
 
 # game/scriptapologies.rpy:495
 translate spanish apology_rude_995c78a3:
@@ -1642,7 +1642,7 @@ translate spanish apology_rude_e98ef14f:
 translate spanish apology_rude_944046a0:
 
     # n 1fcsss "Ha...{w=0.3} aha..."
-    n 1fcsss "Ja...{w=0.3} ajá..."
+    n 1fcsss "Ja...{w=0.3} ja..."
 
 # game/scriptapologies.rpy:528
 translate spanish apology_rude_cfa0f653:
@@ -1684,7 +1684,7 @@ translate spanish apology_rude_891a02d6:
 translate spanish apology_rude_af526e4d:
 
     # n 1fsqanltsc "It means {i}nothing{/i} to me."
-    n 1fsqanltsc "No significa nada para mí."
+    n 1fsqanltsc "Para mí no vale absolutamente nada."
 
 # game/scriptapologies.rpy:553
 translate spanish apology_sudden_leave_f9055ce3:
@@ -1738,13 +1738,13 @@ translate spanish apology_sudden_leave_87e3c931:
 translate spanish apology_sudden_leave_b4d6d843:
 
     # n 1ksqfllsbl "...Right before I get ripped out of existence."
-    n 1ksqfllsbl "Justo antes de ser arrancada de la existencia."
+    n 1ksqfllsbl "Justo antes de que me borren de la existencia."
 
 # game/scriptapologies.rpy:562
 translate spanish apology_sudden_leave_ba681017:
 
     # n 4kcsfll "It sucks,{w=0.2} [player].{w=0.5} It really sucks.{w=1}{nw}"
-    n 4kcsfll "Es una mierda,{w=0.2} [player].{w=0.5} Es una verdadera mierda.{w=1}{nw}"
+    n 4kcsfll "Es una mierda,{w=0.2} [player].{w=0.5} Es una mierda de verdad.{w=1}{nw}"
 
 # game/scriptapologies.rpy:563
 translate spanish apology_sudden_leave_d6eebf3e:
@@ -1774,13 +1774,13 @@ translate spanish apology_sudden_leave_a2edec9e:
 translate spanish apology_sudden_leave_31aac426:
 
     # n 2ksqsll "Just let me know when you're heading off."
-    n 2ksqsll "Solo avísame cuando vayas a salir."
+    n 2ksqsll "Solo avísame cuando te vayas a ir."
 
 # game/scriptapologies.rpy:568
 translate spanish apology_sudden_leave_f07cf49e:
 
     # n 2ksqbolsbr "You can at least spare the time to say goodbye properly to me,{w=0.2} right?"
-    n 2ksqbolsbr "Al menos puedes dedicar tiempo a despedirte de mí como es debido,{w=0.2} ¿no?"
+    n 2ksqbolsbr "Al menos puedes tomarte un momento para despedirte de mí como es debido,{w=0.2} ¿no?"
 
 # game/scriptapologies.rpy:573
 translate spanish apology_sudden_leave_cbb4b863:
@@ -1798,19 +1798,19 @@ translate spanish apology_sudden_leave_90e2efc8:
 translate spanish apology_sudden_leave_55af45d9:
 
     # n 2fnmaj "Have you ever had a conversation where one person just walks away?"
-    n 2fnmaj "¿Alguna vez has tenido una conversación en la que alguien se marcha sin más?"
+    n 2fnmaj "¿Te ha pasado alguna vez que estás hablando con alguien y se marcha sin más?"
 
 # game/scriptapologies.rpy:576
 translate spanish apology_sudden_leave_d8d25f1f:
 
     # n 2flrfl "No 'Goodbye',{w=0.5}{nw}"
-    n 2flrfl "Sin un \"Adiós\",{w=0.5}{nw}"
+    n 2flrfl "Sin un 'Adiós',{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:577
 translate spanish apology_sudden_leave_ec2bc158:
 
     # extend 2fllfl " no 'See you later',{w=0.5}{nw}"
-    extend 2fllfl " sin un \"Hasta luego\",{w=0.5}{nw}"
+    extend 2fllfl " sin un 'Hasta luego',{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:578
 translate spanish apology_sudden_leave_69490c1f:
@@ -1822,13 +1822,13 @@ translate spanish apology_sudden_leave_69490c1f:
 translate spanish apology_sudden_leave_d14e767a:
 
     # extend 1ksqem " They just leave?"
-    extend 1ksqem " ¿Simplemente se van?"
+    extend 1ksqem " ¿Se van sin más?"
 
 # game/scriptapologies.rpy:580
 translate spanish apology_sudden_leave_c9510fa0:
 
     # n 4fsqbo "...How would that make you feel?"
-    n 4fsqbo "¿Cómo te haría sentir eso a ti?"
+    n 4fsqbo "¿Cómo te sentirías tú?"
 
 # game/scriptapologies.rpy:581
 translate spanish apology_sudden_leave_dcc566a9:
@@ -1840,13 +1840,13 @@ translate spanish apology_sudden_leave_dcc566a9:
 translate spanish apology_sudden_leave_c0eabb66:
 
     # extend 4fsqfl " Not worth the manners?"
-    extend 4fsqfl " ¿Que no mereces ni un poco de educación?"
+    extend 4fsqfl " ¿Que no mereces ni que te traten con educación?"
 
 # game/scriptapologies.rpy:583
 translate spanish apology_sudden_leave_53b5575d:
 
     # n 2fllsl "Because that's just how you made me feel,{w=0.2} [player].{w=0.75}{nw}"
-    n 2fllsl "Porque así es exactamente como me has hecho sentir,{w=0.2} [player].{w=0.75}{nw}"
+    n 2fllsl "Pues así es como me has hecho sentir tú,{w=0.2} [player].{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:584
 translate spanish apology_sudden_leave_b085c246:
@@ -1882,7 +1882,7 @@ translate spanish apology_sudden_leave_8e19f599:
 translate spanish apology_sudden_leave_d770e23e:
 
     # n 4tllbo "You can do that much.{w=0.75}{nw}"
-    n 4tllbo "Eso puedes hacerlo.{w=0.75}{nw}"
+    n 4tllbo "Eso sí que puedes hacerlo.{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:590
 translate spanish apology_sudden_leave_c9dc9171:
@@ -1900,7 +1900,7 @@ translate spanish apology_sudden_leave_b4290654:
 translate spanish apology_sudden_leave_c3c91816:
 
     # n 2fsqan "Do you even {i}care{/i} how rude that is?"
-    n 2fsqan "¿Siquiera te importa lo maleducado que es eso?"
+    n 2fsqan "¿Es que no te importa lo maleducado que es eso?"
 
 # game/scriptapologies.rpy:597
 translate spanish apology_sudden_leave_c7a2a32c:
@@ -1912,7 +1912,7 @@ translate spanish apology_sudden_leave_c7a2a32c:
 translate spanish apology_sudden_leave_0b18d37f:
 
     # extend 2fnmem " Even knowing doing that {i}hurts{/i}?"
-    extend 2fnmem " ¿Incluso sabiendo que hacer eso duele?"
+    extend 2fnmem " ¿Aun sabiendo que duele?"
 
 # game/scriptapologies.rpy:599
 translate spanish apology_sudden_leave_a432177c:
@@ -2056,7 +2056,7 @@ translate spanish apology_unhealthy_9601c1e8:
 translate spanish apology_unhealthy_e720d32e:
 
     # n 2knmbol "Just look after yourself better from now on,{w=0.2} alright?"
-    n 2knmbol "Solo cuídate mejor a partir de ahora,{w=0.2} ¿vale?"
+    n 2knmbol "A partir de ahora cuídate más,{w=0.2} ¿vale?"
 
 # game/scriptapologies.rpy:645
 translate spanish apology_unhealthy_becbb8a5:
@@ -2134,7 +2134,7 @@ translate spanish apology_unhealthy_63712b6f:
 translate spanish apology_unhealthy_065bbaee:
 
     # n 4fcsfll "I-{w=0.2}I just care about all my friends like this,{w=0.75}{nw}"
-    n 4fcsfll "S-{w=0.2}Simplemente me preocupo por todos mis amigos así,{w=0.75}{nw}"
+    n 4fcsfll " S-{w=0.2}Solo me preocupo así por todos mis amigos,{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:667
 translate spanish apology_unhealthy_2a083da8:
@@ -2152,7 +2152,7 @@ translate spanish apology_unhealthy_c5f921c2:
 translate spanish apology_unhealthy_9993322f:
 
     # n 2knmsll "Just make more of an effort to look after yourself."
-    n 2knmsll "Solo esfuérzate más en cuidarte."
+    n 2knmsll "Esfuérzate más por cuidarte."
 
 # game/scriptapologies.rpy:670
 translate spanish apology_unhealthy_7260cbca:
@@ -2206,7 +2206,7 @@ translate spanish apology_unhealthy_b0466f0d:
 translate spanish apology_unhealthy_c848804d:
 
     # n 1fcsem "But I'm really struggling to see why I should care."
-    n 1fcsem "Pero me cuesta ver por qué debería importarme."
+    n 1fcsem "Pero no veo por qué debería importarme."
 
 # game/scriptapologies.rpy:683
 translate spanish apology_unhealthy_a3bfb2cc:
@@ -2218,7 +2218,7 @@ translate spanish apology_unhealthy_a3bfb2cc:
 translate spanish apology_unhealthy_c124078c:
 
     # n 2fsqan "...Then what does that say about me?"
-    n 2fsqan "¿Entonces qué dice eso de mí?"
+    n 2fsqan "¿Y eso qué dice de mí?"
 
 # game/scriptapologies.rpy:685
 translate spanish apology_unhealthy_b023a3ec:
@@ -2236,7 +2236,7 @@ translate spanish apology_unhealthy_be32f90c:
 translate spanish apology_unhealthy_5c60599b:
 
     # extend 2fllsl " Just some food for thought,{w=0.75}{nw}"
-    extend 2fllsl " Solo para que reflexiones,{w=0.75}{nw}"
+    extend 2fllsl " Piénsalo un poco,{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:688
 translate spanish apology_unhealthy_fb38058e:
@@ -2302,7 +2302,7 @@ translate spanish apology_scare_49e746ef:
 translate spanish apology_scare_460f7344:
 
     # n 4ksqbol "...No more surprises like that,{w=0.2} okay?"
-    n 4ksqbol "Nada más de sorpresas así,{w=0.2} ¿vale?"
+    n 4ksqbol "No más sorpresas así,{w=0.2} ¿vale?"
 
 # game/scriptapologies.rpy:721
 translate spanish apology_scare_77bf2544:
@@ -2320,7 +2320,7 @@ translate spanish apology_scare_76cc200c:
 translate spanish apology_scare_e48fd063:
 
     # n 4fbkwrl "A-{w=0.2}and you're right to {i}be{/i} sorry,{w=0.2} [player]!"
-    n 4fbkwrl "¡Y-{w=0.2}Y haces bien en sentirlo,{w=0.2} [player]!"
+    n 4fbkwrl "¡Y-{w=0.2}Y haces bien en disculparte,{w=0.2} [player]!"
 
 # game/scriptapologies.rpy:728
 translate spanish apology_scare_89286d0d:
@@ -2374,7 +2374,7 @@ translate spanish apology_scare_07f47143:
 translate spanish apology_scare_de01e7a3:
 
     # n 3nsrsl "I'm not messing around,{w=0.2} [player]."
-    n 3nsrsl "No estoy de broma,{w=0.2} [player]."
+    n 3nsrsl "No lo digo de broma,{w=0.2} [player]."
 
 # game/scriptapologies.rpy:741
 translate spanish apology_scare_8ccd189f:
@@ -2392,7 +2392,7 @@ translate spanish apology_scare_d6726c47:
 translate spanish apology_scare_bebfc9be:
 
     # extend 2fnmwr " Why are you trying to make me feel even worse?"
-    extend 2fnmwr " ¿Por qué intentas hacerme sentir aún peor?"
+    extend 2fnmwr " ¿Por qué quieres que me sienta aún peor?"
 
 # game/scriptapologies.rpy:744
 translate spanish apology_scare_18eb65f6:
@@ -2440,7 +2440,7 @@ translate spanish apology_scare_60041b96:
 translate spanish apology_scare_e9cdffe8:
 
     # n 4fcsanltsa "We {i}both{/i} know you don't mean that."
-    n 4fcsanltsa "Ambos sabemos que no lo sientes."
+    n 4fcsanltsa "L[end_letter_gender]s dos sabemos que no lo sientes."
 
 # game/scriptapologies.rpy:776
 translate spanish apology_bad_player_name_8ea9db5a:
@@ -2470,13 +2470,13 @@ translate spanish apology_bad_player_name_d9895035:
 translate spanish apology_bad_player_name_67d664d2:
 
     # n 4kcstr "I really hate when I try to do something nice...{w=1}{nw}"
-    n 4kcstr "Odio cuando intento hacer algo bonito...{w=1}{nw}"
+    n 4kcstr "Odio cuando intento hacer algo bueno...{w=1}{nw}"
 
 # game/scriptapologies.rpy:781
 translate spanish apology_bad_player_name_8b631139:
 
     # extend 4ksqsr " and it just gets thrown back in my face,{w=0.2} you know?"
-    extend 4ksqsr " y me lo tiran a la cara,{w=0.2} ¿sabes?"
+    extend 4ksqsr " y me lo echan en cara,{w=0.2} ¿sabes?"
 
 # game/scriptapologies.rpy:782
 translate spanish apology_bad_player_name_e20217f3:
@@ -2488,7 +2488,7 @@ translate spanish apology_bad_player_name_e20217f3:
 translate spanish apology_bad_player_name_b7b44f40:
 
     # n 2knmsrl "...So do you seriously think saying stuff like that {i}makes{/i} me want to do that again in the future?"
-    n 2knmsrl "¿De verdad crees que decir cosas así hace que quiera volver a hacerlo en el futuro?"
+    n 2knmsrl "¿De verdad crees que diciendo cosas así me van a entrar ganas de repetir?"
 
 # game/scriptapologies.rpy:784
 translate spanish apology_bad_player_name_2b1c2f84:
@@ -2590,7 +2590,7 @@ translate spanish apology_bad_player_name_20b2c4c2:
 translate spanish apology_bad_player_name_5894e7f6:
 
     # extend 4fcsca " I'm a bigger person than that."
-    extend 4fcsca " Soy mejor persona que eso."
+    extend 4fcsca " Yo estoy por encima de eso."
 
 # game/scriptapologies.rpy:805
 translate spanish apology_bad_player_name_130c91b5:
@@ -2692,7 +2692,7 @@ translate spanish apology_bad_player_name_ba87ef52:
 translate spanish apology_bad_player_name_5f85bba6:
 
     # n 2fsqfutsb "But only because it's less effort than getting angry about it."
-    n 2fsqfutsb "Pero solo porque cuesta menos que enfadarse por ello."
+    n 2fsqfutsb "Pero solo porque me cuesta menos que enfadarme."
 
 # game/scriptapologies.rpy:828
 translate spanish apology_bad_player_name_18a1f07d:
@@ -2740,7 +2740,7 @@ translate spanish apology_bad_player_name_fe7778c3:
 translate spanish apology_bad_player_name_015b9d7e:
 
     # extend 1fskfuftdc " Not like you {i}aren't{/i} acting like it."
-    extend 1fskfuftdc " No es como si no te comportaras como tal."
+    extend 1fskfuftdc " No es que no te comportes como tal, precisamente."
 
 # game/scriptapologies.rpy:836
 translate spanish apology_bad_player_name_dfbe3943:
@@ -2764,7 +2764,7 @@ translate spanish apology_bad_player_name_91655638:
 translate spanish apology_bad_player_name_e6b07fba:
 
     # n 4knmaj "...Exactly how many times did I warn you?"
-    n 4knmaj "¿Exactamente cuántas veces te he avisado?"
+    n 4knmaj "¿Se puede saber cuántas veces te he avisado?"
 
 # game/scriptapologies.rpy:844
 translate spanish apology_bad_player_name_936c7369:
@@ -2800,13 +2800,13 @@ translate spanish apology_bad_player_name_d1ae3dcd:
 translate spanish apology_bad_player_name_5ba0a478:
 
     # n 4fsqunl "And I am {i}not{/i} going to be the butt of this one again."
-    n 4fsqunl "Y no voy a volver a ser el blanco de esta."
+    n 4fsqunl "Y no voy a volver a ser el blanco de la broma."
 
 # game/scriptapologies.rpy:850
 translate spanish apology_bad_player_name_ffa851fb:
 
     # n 4fcsajl "So."
-    n 4fcsajl "Así que."
+    n 4fcsajl "En fin."
 
 # game/scriptapologies.rpy:851
 translate spanish apology_bad_player_name_3319704b:
@@ -2830,7 +2830,7 @@ translate spanish apology_bad_player_name_5620f6ec:
 translate spanish apology_bad_player_name_c62e5243:
 
     # extend 3fsqbol " But we're done with names here."
-    extend 3fsqbol " Pero se acabaron los nombres aquí."
+    extend 3fsqbol " Pero se acabaron los apodos."
 
 # game/scriptapologies.rpy:859
 translate spanish apology_bad_player_name_49f1431a:
@@ -2842,13 +2842,13 @@ translate spanish apology_bad_player_name_49f1431a:
 translate spanish apology_bad_player_name_e0cb20a8:
 
     # n 2fllaj "You were a jerk so many times to me about that..."
-    n 2fllaj "Te portaste como un capullo tantas veces conmigo por eso..."
+    n 2fllaj "Te portaste como un[end_letter_gender] capull[end_letter_gender] tantas veces conmigo por eso..."
 
 # game/scriptapologies.rpy:861
 translate spanish apology_bad_player_name_8d39a4e4:
 
     # n 2fsqan "...And you leave it this long to even {i}apologize{/i}?"
-    n 2fsqan "¿Y esperas tanto tiempo para siquiera disculparte?"
+    n 2fsqan "¿Y has tardado tanto en disculparte?"
 
 # game/scriptapologies.rpy:862
 translate spanish apology_bad_player_name_2a16493b:
@@ -2884,7 +2884,7 @@ translate spanish apology_bad_player_name_5b4a1e1a:
 translate spanish apology_bad_player_name_c4f3b3eb:
 
     # n 2fsqtr "I'm done being messed around."
-    n 2fsqtr "Se acabó lo de que me tomen el pelo."
+    n 2fsqtr "Estoy harta de que juegues conmigo."
 
 # game/scriptapologies.rpy:872
 translate spanish apology_bad_player_name_79d8e136:
@@ -2896,7 +2896,7 @@ translate spanish apology_bad_player_name_79d8e136:
 translate spanish apology_bad_player_name_99d7a8da:
 
     # extend 2fcsfu " I would say I'm speechless,{w=0.3} if it were literally {i}anyone{/i} else."
-    extend 2fcsfu " Diría que estoy sin palabras,{w=0.3} si fuese literalmente cualquier otra persona."
+    extend 2fcsfu " Diría que me he quedado sin palabras,{w=0.3} si se tratara de cualquier otra persona."
 
 # game/scriptapologies.rpy:874
 translate spanish apology_bad_player_name_0da2838b:
@@ -2908,7 +2908,7 @@ translate spanish apology_bad_player_name_0da2838b:
 translate spanish apology_bad_player_name_1bb4c5e2:
 
     # n 2fcsem "I've about come to {i}expect{/i} this sort of crap from you."
-    n 2fcsem "Casi que he llegado a esperarme este tipo de mierda de ti."
+    n 2fcsem "Ya casi me espero este tipo de mierda de ti."
 
 # game/scriptapologies.rpy:876
 translate spanish apology_bad_player_name_6f087a57:
@@ -2962,19 +2962,19 @@ translate spanish apology_bad_player_name_67ddd590:
 translate spanish apology_bad_player_name_044641c9:
 
     # n 2fcswrltsd "You {i}need{/i} a walk if you {i}seriously{/i} think after all of your crap,{w=0.75}{nw}"
-    n 2fcswrltsd "Te hace falta el paseo si en serio crees que después de toda tu mierda,{w=0.75}{nw}"
+    n 2fcswrltsd "Te hace falta ese paseo si en serio crees que, después de toda tu mierda,{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:887
 translate spanish apology_bad_player_name_d8fb4340:
 
     # extend 4fskwrftdcean " I'm gonna be the one listening to {b}you{/b}!"
-    extend 4fskwrftdcean " ¡que voy a ser yo la que te escuche a {b}ti{/b}!"
+    extend 4fskwrftdcean " ¡voy a ser yo la que te escuche a {b}ti{/b}!"
 
 translate spanish strings:
 
     # game/scriptapologies.rpy:69
     old "For calling you a hurtful name."
-    new "Por llamarte por un nombre ofensivo."
+    new "Por ponerte un nombre ofensivo."
 
     # game/scriptapologies.rpy:200
     old "For cheating during our games."
@@ -2990,7 +2990,7 @@ translate spanish strings:
 
     # game/scriptapologies.rpy:465
     old "For being rude to you."
-    new "Por ser grosero contigo."
+    new "Por ser groser[end_letter_gender] contigo."
 
     # game/scriptapologies.rpy:541
     old "For leaving without saying goodbye."
@@ -3006,5 +3006,5 @@ translate spanish strings:
 
     # game/scriptapologies.rpy:762
     old "For asking you to call me a bad name."
-    new "Por pedirte que me llames por un nombre ofensivo."
+    new "Por pedirte que me pongas un nombre ofensivo."
 

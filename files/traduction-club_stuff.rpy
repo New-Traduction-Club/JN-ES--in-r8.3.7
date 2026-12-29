@@ -4,7 +4,7 @@
 translate spanish affectionmenu_a127a176:
 
     # n "Your affinity with Nat is [persistent.affinity] points."
-    n "La afinidad con Natsuki es de [persistent.affinity] puntos."
+    n "Tu afinidad con Nat es de [persistent.affinity] puntos."
 
 translate spanish strings:
 
@@ -30,11 +30,11 @@ translate spanish strings:
 
     # game/traductionclub_stuff.rpy:116
     old "Predefined Gifts"
-    new "Regalos por defecto"
+    new "Regalos predefinidos"
 
     # game/traductionclub_stuff.rpy:162
     old "Enter the name of the gift for Nat\n(include the '.nats' extension):"
-    new "Coloca el nombre del regalo\n(recuerda colocar \".nats\" al final del nombre):"
+    new "Pon el nombre del regalo para Nat\n(incluye la extensión '.nats'):"
 
     old "Give Gift"
     new "Dar regalo"

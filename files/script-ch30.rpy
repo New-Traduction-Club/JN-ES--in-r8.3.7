@@ -160,7 +160,7 @@ translate spanish try_force_quit_3aa55e20:
 translate spanish try_force_quit_00f1d1fd:
 
     # extend 2fsqem " Jerk.{w=1}{nw}"
-    extend 2fsqem " Capullo.{w=1}{nw}"
+    extend 2fsqem " Capull[end_letter_gender].{w=1}{nw}"
 
 # game/scriptch30.rpy:933
 translate spanish try_force_quit_f486b017:
@@ -178,7 +178,7 @@ translate spanish try_force_quit_ab24e8f8:
 translate spanish try_force_quit_4c7b5428:
 
     # extend 1fsqfr "...Maybe you {i}shouldn't{/i} come back.{w=1}{nw}"
-    extend 1fsqfr " A lo mejor no deberías volver.{w=1}{nw}"
+    extend 1fsqfr "A lo mejor no deberías volver.{w=1}{nw}"
 
 # game/scriptch30.rpy:940
 translate spanish try_force_quit_7270d068:
@@ -198,7 +198,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:343
     old "Wanna talk? [happy_emote]"
-    new " ¿Te apetece hablar? [happy_emote]"
+    new "¿Te apetece hablar? [happy_emote]"
 
     # game/scriptch30.rpy:343
     old "[player]! I got something! [happy_emote]"
@@ -214,7 +214,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:343
     old "I'm talking to you, dummy! [tease_emote]"
-    new "¡Te estoy hablando a ti, bobo! [tease_emote]"
+    new "¡Te estoy hablando a ti, bob[end_letter_gender]! [tease_emote]"
 
     # game/scriptch30.rpy:352
     old "Wanna talk?"
@@ -230,7 +230,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:352
     old "Hey dummy! I'm talking to you!"
-    new "¡Eh, bobo! ¡Te estoy hablando!"
+    new "¡Eh, bob[end_letter_gender]! ¡Te estoy hablando!"
 
     # game/scriptch30.rpy:352
     old "[player]! I just thought of something! [confused_emote]"
@@ -294,7 +294,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:622
     old "What's on your mind,{w=0.1} [player]?"
-    new "¿Qué tienes en la cabeza,{w=0.1} [player]?"
+    new "¿En qué piensas,{w=0.1} [player]?"
 
     # game/scriptch30.rpy:622
     old "Something up,{w=0.1} [player]?"
@@ -326,7 +326,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:622
     old "I'm all ears,{w=0.1} [player]!"
-    new "¡Soy toda oídos,{w=0.1} [player]!"
+    new "¡Te escucho,{w=0.1} [player]!"
 
     # game/scriptch30.rpy:622
     old "I've always got time for you,{w=0.1} [player]!"
@@ -350,7 +350,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:622
     old "Shoot,{w=0.2} [player]!{w=0.3} Ehehe."
-    new "Dispara,{w=0.2} [player]!{w=0.3} Je, je, je."
+    new "¡Dispara,{w=0.2} [player]!{w=0.3} Je, je, je."
 
     # game/scriptch30.rpy:622
     old "Shoot,{w=0.2} [player]!"
@@ -390,7 +390,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:645
     old "You wanna share something?"
-    new "¿Quieres compartir algo?"
+    new "¿Quieres contarme algo?"
 
     # game/scriptch30.rpy:645
     old "What's new,{w=0.1} [player]?"
@@ -426,7 +426,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:660
     old "What is it this time?"
-    new "¿Qué es esta vez?"
+    new "¿Qué pasa esta vez?"
 
     # game/scriptch30.rpy:660
     old "Yeah?{w=0.2} What?"
@@ -434,7 +434,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:660
     old "This better be good."
-    new "Más vale que sea bueno."
+    new "Más vale que merezca la pena."
 
     # game/scriptch30.rpy:673
     old "...?"
@@ -458,7 +458,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:673
     old "Get it over with."
-    new "Acabemos con esto."
+    new "Acaba de una vez."
 
     # game/scriptch30.rpy:673
     old "What do {i}you{/i} want?"
@@ -534,5 +534,5 @@ translate spanish strings:
 
     # game/scriptch30.rpy:805
     old "Can you search again for new items?"
-    new "¿Puedes buscar objetos nuevos otra vez?"
+    new "¿Puedes volver a buscar cosas nuevas?"
 

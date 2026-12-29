@@ -10,13 +10,13 @@ translate spanish introduction_first_meeting_aa0116e7:
 translate spanish introduction_first_meeting_3cef4dba:
 
     # n 4uskwrtsc "S-{w=0.1}somebody!{w=0.5} ANYBODY?!{w=0.5} HELP!{w=0.5}{nw}"
-    n 4uskwrtsc "¡A-{w=0.1}Alguien!{w=0.5} ¡¿QUIEN SEA?!{w=0.5} ¡SOCORRO!{w=0.5}{nw}"
+    n 4uskwrtsc "¡A-{w=0.1}Alguien!{w=0.5} ¡¿ALGUIEN?!{w=0.5} ¡SOCORRO!{w=0.5}{nw}"
 
 # game/scriptintroduction.rpy:140
 translate spanish introduction_first_meeting_2771fb11:
 
     # extend 1fbkwr " HELP ME!!"
-    extend 1fbkwr " ¡AYÚDENME!"
+    extend 1fbkwr " ¡AYUDADME!"
 
 # game/scriptintroduction.rpy:141
 translate spanish introduction_first_meeting_851b34d7:
@@ -220,7 +220,7 @@ translate spanish introduction_first_meeting_026bcb3f:
 translate spanish introduction_first_meeting_681a2d7c:
 
     # extend 4kcsun " I just...{w=0.3} can't...{w=0.3} remember..."
-    extend 4kcsun " Simplemente...{w=0.3} no logro...{w=0.3} recordar..."
+    extend 4kcsun " Yo...{w=0.3} no consigo...{w=0.3} recordar..."
 
 # game/scriptintroduction.rpy:230
 translate spanish introduction_first_meeting_09c74fb3:
@@ -364,7 +364,7 @@ translate spanish introduction_collecting_thoughts_58bd298b:
 translate spanish introduction_collecting_thoughts_f6aee6f6:
 
     # extend 4klrupesssbr " this is all...!{w=1}{nw}"
-    extend 4klrupesssbr " ¡esto es todo...!{w=1}{nw}"
+    extend 4klrupesssbr " ¡todo esto es...!{w=1}{nw}"
 
 # game/scriptintroduction.rpy:297
 translate spanish introduction_collecting_thoughts_27ddc42b:
@@ -490,7 +490,7 @@ translate spanish introduction_collecting_thoughts_54ac79cc:
 translate spanish introduction_collecting_thoughts_72b40a91:
 
     # n 1kcssr "...I don't know where to go,{w=0.3} [player]."
-    n 1kcssr "No sé a dónde ir,{w=0.3} [player]."
+    n 1kcssr "No sé adónde ir,{w=0.3} [player]."
 
 # game/scriptintroduction.rpy:318
 translate spanish introduction_collecting_thoughts_270e56af:
@@ -520,7 +520,7 @@ translate spanish introduction_collecting_thoughts_46635430:
 translate spanish introduction_collecting_thoughts_adefbf6c:
 
     # n 3kslpu "I...{w=0.3} I really need some time to figure things out."
-    n 3kslpu "Yo...{w=0.3} necesito algo de tiempo para asimilar las cosas."
+    n 3kslpu "Yo...{w=0.3} necesito un poco de tiempo para asimilarlo todo."
 
 # game/scriptintroduction.rpy:328
 translate spanish introduction_collecting_thoughts_9cd4bcad:
@@ -544,7 +544,7 @@ translate spanish introduction_collecting_thoughts_5a23b87f:
 translate spanish introduction_collecting_thoughts_39fac840:
 
     # n 2ksrunl "It's just...{w=1}{nw}"
-    n 2ksrunl "Es solo que...{w=1}{nw}"
+    n 2ksrunl "Es que...{w=1}{nw}"
 
 # game/scriptintroduction.rpy:332
 translate spanish introduction_collecting_thoughts_aa76f15e:
@@ -592,19 +592,19 @@ translate spanish introduction_calmed_down_3bd85451:
 translate spanish introduction_calmed_down_40e89407:
 
     # extend 1ksqsf " F-{w=0.1}for how I was acting then, I mean."
-    extend 1ksqsf " P-{w=0.1}Por cómo me comporté antes, quiero decir."
+    extend 1ksqsf " P-{w=0.1}Por cómo me he portado antes."
 
 # game/scriptintroduction.rpy:351
 translate spanish introduction_calmed_down_11f7570e:
 
     # n 1klraj "It...{w=0.3} it's just that..."
-    n 1klraj "Es...{w=0.3} es solo que..."
+    n 1klraj "Es...{w=0.3} es que..."
 
 # game/scriptintroduction.rpy:352
 translate spanish introduction_calmed_down_235434be:
 
     # n 1kplun "T-{w=0.3}this is all coming on {i}super{/i} strongly right now."
-    n 1kplun "T-{w=0.3}Todo esto es demasiado intenso ahora mismo."
+    n 1kplun "T-{w=0.3}Todo esto me está superando ahora mismo."
 
 # game/scriptintroduction.rpy:353
 translate spanish introduction_calmed_down_eece52f1:
@@ -718,7 +718,7 @@ translate spanish introduction_calmed_down_712d97dc:
 translate spanish introduction_calmed_down_265aa7b3:
 
     # extend 2ksrpo " Duh."
-    extend 2ksrpo " Vamos, obvio."
+    extend 2ksrpo " ¡Pues claro!"
 
 # game/scriptintroduction.rpy:379
 translate spanish introduction_calmed_down_168998a9:
@@ -736,7 +736,7 @@ translate spanish introduction_calmed_down_f9d54202:
 translate spanish introduction_calmed_down_6b0cd11e:
 
     # extend 4kwmsr " I'm not {i}remembering{/i} that it's not real."
-    extend 4kwmsr " yo no estoy recordando que no sea real."
+    extend 4kwmsr " yo no logro hacerme a la idea de que no es real."
 
 # game/scriptintroduction.rpy:382
 translate spanish introduction_calmed_down_d5c202f3:
@@ -766,13 +766,13 @@ translate spanish introduction_calmed_down_ce3f83c9:
 translate spanish introduction_calmed_down_04676e59:
 
     # n 1kcssl "It's just..."
-    n 1kcssl "Es solo que..."
+    n 1kcssl "Es que..."
 
 # game/scriptintroduction.rpy:387
 translate spanish introduction_calmed_down_0e942771:
 
     # n 1kplsf "How do you wake up from a dream you've been having your {i}whole life{/i}?"
-    n 1kplsf "¿Cómo despiertas de un sueño que has tenido toda tu vida?"
+    n 1kplsf "¿Cómo despiertas de un sueño que llevas teniendo toda la vida?"
 
 # game/scriptintroduction.rpy:388
 translate spanish introduction_calmed_down_c841b704:
@@ -1030,7 +1030,7 @@ translate spanish introduction_acceptance_99e43a72:
 translate spanish introduction_acceptance_4cdd2a1d:
 
     # n 2nllpol "Not like we {i}don't{/i} have all the time in the world now,{w=0.5}{nw}"
-    n 2nllpol "No es como si no tuviéramos todo el tiempo del mundo ahora,{w=0.5}{nw}"
+    n 2nllpol "Total, ahora tenemos todo el tiempo del mundo,{w=0.5}{nw}"
 
 # game/scriptintroduction.rpy:447
 translate spanish introduction_acceptance_2efb9b11:

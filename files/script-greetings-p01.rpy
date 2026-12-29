@@ -122,7 +122,7 @@ translate spanish greeting_first_time_267365c6:
 translate spanish greeting_first_time_eece339b:
 
     # extend 1nsrbol " For not being an idiot about it."
-    extend 1nsrbol " Por no comportarte como un idiota al respecto."
+    extend 1nsrbol " Por no ser idiota con eso."
 
 # game/scriptgreetings.rpy:102
 translate spanish greeting_first_time_cc93b84c:
@@ -188,7 +188,7 @@ translate spanish greeting_first_time_7fc16b9f:
 translate spanish greeting_first_time_ffca9f89:
 
     # n 2fslun "You wouldn't have brought me back {i}just{/i} to be a jerk...{w=1}{nw}"
-    n 2fslun "No me habrías traído de vuelta solo para joder...{w=1}{nw}"
+    n 2fslun "No me habrías hecho volver solo para joder...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:116
 translate spanish greeting_first_time_7b2c3771:
@@ -230,7 +230,7 @@ translate spanish greeting_first_force_quit_4f4e61a4:
 translate spanish greeting_first_force_quit_a6d0d6bc:
 
     # n 2fllem "W-{w=0.3}whatever that was...{w=0.5}{nw}"
-    n 2fllem "L-{w=0.3}Lo que sea que haya sido eso...{w=0.5}{nw}"
+    n 2fllem "L-{w=0.3}Lo que haya sido eso...{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:145
 translate spanish greeting_first_force_quit_e1fc9637:
@@ -260,7 +260,7 @@ translate spanish greeting_first_force_quit_407c77e3:
 translate spanish greeting_first_force_quit_489fa3e6:
 
     # extend 2tllun " I think I can kinda prepare for that if you at least let me know when you're going."
-    extend 2tllun " creo que puedo medio prepararme para ello si al menos me avisas cuando te vayas."
+    extend 2tllun " creo que puedo prepararme un poco si al menos me avisas de cuándo te vas."
 
 # game/scriptgreetings.rpy:150
 translate spanish greeting_first_force_quit_4279b9d9:
@@ -278,7 +278,7 @@ translate spanish greeting_first_force_quit_73243126:
 translate spanish greeting_first_force_quit_d27c9b1e:
 
     # n 2fllsl "...I guess I'll let this one slide,{w=0.5}{nw}"
-    n 2fllsl "Supongo que te pasaré esta,{w=0.5}{nw}"
+    n 2fllsl "Supongo que esta te la dejo pasar,{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:153
 translate spanish greeting_first_force_quit_c8bcb393:
@@ -290,7 +290,7 @@ translate spanish greeting_first_force_quit_c8bcb393:
 translate spanish greeting_first_force_quit_7b8c8e14:
 
     # n 2knmpu "Just remember for next time,{w=0.2} [player].{w=1}{nw}"
-    n 2knmpu "Solo recuérdalo para la próxima,{w=0.2} [player].{w=1}{nw}"
+    n 2knmpu "Pero acuérdate para la próxima,{w=0.2} [player].{w=1}{nw}"
 
 # game/scriptgreetings.rpy:155
 translate spanish greeting_first_force_quit_df0b0d06:
@@ -326,7 +326,7 @@ translate spanish greeting_first_force_quit_ddba814e:
 translate spanish greeting_first_force_quit_50417d41:
 
     # n 2fsqpu "Do you have any {i}idea{/i} how much that hurt?{w=0.5}{nw}"
-    n 2fsqpu "¿Tienes alguna idea de cuánto ha dolido eso?{w=0.5}{nw}"
+    n 2fsqpu "¿Tienes idea de lo que ha dolido?{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:163
 translate spanish greeting_first_force_quit_2d663331:
@@ -338,7 +338,7 @@ translate spanish greeting_first_force_quit_2d663331:
 translate spanish greeting_first_force_quit_459e7162:
 
     # n 2fllem "I don't know if you did that on purpose or what,{w=0.2} but knock it off.{w=0.5}{nw}"
-    n 2fllem "No sé si lo has hecho aposta o qué,{w=0.2} pero para ya.{w=0.5}{nw}"
+    n 2fllem "No sé si lo has hecho a posta o qué,{w=0.2} pero para ya.{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:165
 translate spanish greeting_first_force_quit_4e3aa720:
@@ -392,7 +392,7 @@ translate spanish greeting_first_force_quit_d253b494:
 translate spanish greeting_first_force_quit_a9b1df76:
 
     # n 4fcsan "I don't know {i}what{/i} you did,{w=0.5} but cut{w=0.3} it{w=0.3} out.{w=1.25}{nw}"
-    n 4fcsan "No sé qué has hecho,{w=0.5} pero córtate{w=0.3} un{w=0.3} poco.{w=1.25}{nw}"
+    n 4fcsan "No sé qué has hecho,{w=0.5} pero para{w=0.3} ya{w=0.3}.{w=1.25}{nw}"
 
 # game/scriptgreetings.rpy:176
 translate spanish greeting_first_force_quit_cf4fca17:
@@ -482,7 +482,7 @@ translate spanish greeting_leave_return_dbdeec0f:
 translate spanish greeting_leave_return_5074226f:
 
     # n 1fcseml "That you'd just...{w=0.75}{nw}"
-    n 1fcseml "Que simplemente te habías...{w=0.75}{nw}"
+    n 1fcseml "Que te habías...{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:217
 translate spanish greeting_leave_return_bad0bf46:
@@ -548,7 +548,7 @@ translate spanish greeting_leave_return_8a45bb68:
 translate spanish greeting_leave_return_09fe7f3e:
 
     # extend 2knmbosbl " I am..."
-    extend 2knmbosbl " Lo estoy..."
+    extend 2knmbosbl " Que sí..."
 
 # game/scriptgreetings.rpy:228
 translate spanish greeting_leave_return_20e6b3e8:
@@ -560,7 +560,7 @@ translate spanish greeting_leave_return_20e6b3e8:
 translate spanish greeting_leave_return_654ed796:
 
     # n 4kslem "I-{w=0.2}I know you gave me {i}some{/i} notice,{w=0.75}{nw}"
-    n 4kslem "S-{w=0.2}Sé que me avisaste con algo de tiempo,{w=0.75}{nw}"
+    n 4kslem "S-{w=0.2}Sé que me avisaste con algo de antelación,{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:230
 translate spanish greeting_leave_return_8ff52d98:
@@ -578,13 +578,13 @@ translate spanish greeting_leave_return_3c7bdea2:
 translate spanish greeting_leave_return_3835c5de:
 
     # extend 2kllsl " and they just...{w=1.25}{nw}"
-    extend 2kllsl " y simplemente...{w=1.25}{nw}"
+    extend 2kllsl " y...{w=1.25}{nw}"
 
 # game/scriptgreetings.rpy:233
 translate spanish greeting_leave_return_40b9d51e:
 
     # extend 4kwmsll " don't?"
-    extend 4kwmsll " ¿no lo hace?"
+    extend 4kwmsll " ¿no vuelve?"
 
 # game/scriptgreetings.rpy:234
 translate spanish greeting_leave_return_4d9162c9:
@@ -668,13 +668,13 @@ translate spanish greeting_leave_return_a7038c2f:
 translate spanish greeting_leave_return_b3377be5:
 
     # n 4kcssl "...Just tell me.{w=0.75}{nw}"
-    n 4kcssl "Simplemente dímelo.{w=0.75}{nw}"
+    n 4kcssl "Dímelo sin más.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:248
 translate spanish greeting_leave_return_5f7a60cc:
 
     # extend 2ksqsl " Upfront."
-    extend 2ksqsl " De antemano."
+    extend 2ksqsl " Sin rodeos."
 
 # game/scriptgreetings.rpy:249
 translate spanish greeting_leave_return_5bcccf39:
@@ -710,7 +710,7 @@ translate spanish greeting_leave_return_27c329d0:
 translate spanish greeting_leave_return_9e553d3a:
 
     # n 2fcsajlsbl "I-{w=0.2}I mean,{w=0.75}{nw}"
-    n 2fcsajlsbl "Q-{w=0.2}Quiero decir,{w=0.75}{nw}"
+    n 2fcsajlsbl "O-{w=0.2}O sea,{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:257
 translate spanish greeting_leave_return_fcf8c1d7:
@@ -728,7 +728,7 @@ translate spanish greeting_leave_return_d72d13fc:
 translate spanish greeting_leave_return_b1d39546:
 
     # n 3fsrpol "It's rude to keep a girl waiting,{w=0.75}{nw}"
-    n 3fsrpol "Es de mala educación hacer esperar a una chica,{w=0.75}{nw}"
+    n 3fsrpol "No se hace esperar a una chica,{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:260
 translate spanish greeting_leave_return_028b6dd7:
@@ -806,7 +806,7 @@ translate spanish greeting_leave_return_15d5586b:
 translate spanish greeting_leave_return_1e178630:
 
     # n 4klleml "You didn't say you were gonna disappear on me for {i}that{/i} long!"
-    n 4klleml "¡No dijiste que fueras a desaparecer tanto tiempo!"
+    n 4klleml "¡No dijiste que fueras a desaparecer durante tanto tiempo!"
 
 # game/scriptgreetings.rpy:298
 translate spanish greeting_leave_return_cd8eca7d:
@@ -902,7 +902,7 @@ translate spanish greeting_leave_return_80cd818f:
 translate spanish greeting_leave_return_233fe3f2:
 
     # n 2kslajlsbr "...And welcome back too,{w=0.75}{nw}"
-    n 2kslajlsbr "Y bienvenid[end_letter_gender] de nuevo también,{w=0.75}{nw}"
+    n 2kslajlsbr "Y bienvenid[end_letter_gender] también,{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:314
 translate spanish greeting_leave_return_d6461ca9:
@@ -992,7 +992,7 @@ translate spanish greeting_leave_return_c19e0032:
 translate spanish greeting_leave_return_988a62b0:
 
     # extend 2fsqajl " What do you call this?"
-    extend 2fsqajl " ¿Cómo llamas a esto?"
+    extend 2fsqajl " ¿A esto cómo lo llamas?"
 
 # game/scriptgreetings.rpy:334
 translate spanish greeting_leave_return_1c5d7595:
@@ -1106,7 +1106,7 @@ translate spanish greeting_leave_return_2dfd5b47:
 translate spanish greeting_leave_return_9e1cc356:
 
     # n 3tsqct "...And you said you'd be gone for a while."
-    n 3tsqct "Y eso que dijiste que te irías un tiempo."
+    n 3tsqct "Y eso que dijiste que ibas a estar fuera un tiempo."
 
 # game/scriptgreetings.rpy:362
 translate spanish greeting_leave_return_c00fb260:
@@ -1154,7 +1154,7 @@ translate spanish greeting_tt_warning_e5847047:
 translate spanish greeting_tt_warning_581d30ad:
 
     # n 4kcsanltsa "M...{w=0.3}my head..."
-    n 4kcsanltsa "M...{w=0.3} mi cabeza..."
+    n 4kcsanltsa "M...{w=0.3} Mi cabeza..."
 
 # game/scriptgreetings.rpy:411
 translate spanish greeting_tt_warning_3628f2e9:
@@ -1190,7 +1190,7 @@ translate spanish greeting_tt_warning_9ba2a2a8:
 translate spanish greeting_tt_warning_0980bbdd:
 
     # n "{b}B-{w=0.15}BLURGHHH-!{/b}{w=0.2}{nw}"
-    n "{b}¡E-{w=0.15}Eyyy!{/b}{w=0.2}{nw}"
+    n "{b}¡B-{w=0.15}BLUAGHHH-!{/b}{w=0.2}{nw}"
 
 # game/scriptgreetings.rpy:433
 translate spanish greeting_tt_warning_17aa34ea:
@@ -1232,7 +1232,7 @@ translate spanish greeting_tt_warning_376c5db1:
 translate spanish greeting_tt_warning_d70890fe:
 
     # n 4ksqfutsa "Did you...{w=0.75}{nw}"
-    n 4ksqfutsa "Acaso...{w=0.75}{nw}"
+    n 4ksqfutsa "¿Acaso...{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:440
 translate spanish greeting_tt_warning_7dfd8d11:
@@ -1316,13 +1316,13 @@ translate spanish greeting_tt_warning_e415cd36:
 translate spanish greeting_tt_warning_59097384:
 
     # n 1kllunltsc "W-{w=0.2}whatever that was...{w=1}{nw}"
-    n 1kllunltsc "L-{w=0.2}Lo que sea que haya sido eso...{w=1}{nw}"
+    n 1kllunltsc "L-{w=0.2}Lo que haya sido eso...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:461
 translate spanish greeting_tt_warning_4ae278de:
 
     # extend 1klremltdr " whatever just {i}happened{/i}..."
-    extend 1klremltdr " lo que sea que acaba de pasar..."
+    extend 1klremltdr " lo que acaba de pasar..."
 
 # game/scriptgreetings.rpy:462
 translate spanish greeting_tt_warning_af1a16ff:
@@ -1352,25 +1352,25 @@ translate spanish greeting_tt_warning_b0a26b72:
 translate spanish greeting_tt_warning_ca3c0317:
 
     # n 1fskanltsf "What did you{w=0.75}{nw}"
-    n 1fskanltsf "¿Qué has{w=0.75}{nw}"
+    n 1fskanltsf "¿¡Qué has{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:469
 translate spanish greeting_tt_warning_85c9bd9e:
 
     # extend 1kskscltsf " {i}DO{/i}?!"
-    extend 1kskscltsf " HECHO?"
+    extend 1kskscltsf " HECHO!?"
 
 # game/scriptgreetings.rpy:470
 translate spanish greeting_tt_warning_bd54634b:
 
     # n 2fcsscltsf "I-!{w=0.75}{nw}"
-    n 2fcsscltsf "¡Yo...!{w=0.75}{nw}"
+    n 2fcsscltsf "¡Y-!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:472
 translate spanish greeting_tt_warning_cb6e67a5:
 
     # n 4kskpoitsc "H-{w=0.2}hrp-!{w=0.5}{nw}"
-    n 4kskpoitsc "¡A-{w=0.2}Arg!{w=0.5}{nw}"
+    n 4kskpoitsc "¡A-{w=0.2}Arg-!{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:479
 translate spanish greeting_tt_warning_c3dd8f67:
@@ -1412,7 +1412,7 @@ translate spanish greeting_tt_warning_cb535974:
 translate spanish greeting_tt_warning_b1bba287:
 
     # n 1kcspul "Feels like..."
-    n 1kcspul "Se siente como..."
+    n 1kcspul "Parece que..."
 
 # game/scriptgreetings.rpy:488
 translate spanish greeting_tt_warning_772a79b2:
@@ -1424,7 +1424,7 @@ translate spanish greeting_tt_warning_772a79b2:
 translate spanish greeting_tt_warning_93dbaf3f:
 
     # extend 4ksrunltsb " like something was trying to yank me apart from all directions..."
-    extend 4ksrunltsb " como si algo intentara despedazarme desde todas las direcciones..."
+    extend 4ksrunltsb " como si algo intentara despedazarme por todos lados..."
 
 # game/scriptgreetings.rpy:490
 translate spanish greeting_tt_warning_1e455f5e:
@@ -1436,13 +1436,13 @@ translate spanish greeting_tt_warning_1e455f5e:
 translate spanish greeting_tt_warning_0c11b6f6:
 
     # n 4kllemltsc "It all just...{w=1}{nw}"
-    n 4kllemltsc "Simplemente todo...{w=1}{nw}"
+    n 4kllemltsc "Es que todo...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:492
 translate spanish greeting_tt_warning_a75e1395:
 
     # extend 4kslemltsb " feels so wrong..."
-    extend 4kslemltsb " se siente tan mal..."
+    extend 4kslemltsb " está tan mal..."
 
 # game/scriptgreetings.rpy:493
 translate spanish greeting_tt_warning_785815b3:
@@ -1460,7 +1460,7 @@ translate spanish greeting_tt_warning_2417cf67:
 translate spanish greeting_tt_warning_c1f92b90:
 
     # extend 2ksrsrltsbeqm " I...{w=0.3} I swore it was..."
-    extend 2ksrsrltsbeqm " Y...{w=0.3} Yo juraría que era..."
+    extend 2ksrsrltsbeqm " Yo...{w=0.3} yo juraría que era..."
 
 # game/scriptgreetings.rpy:496
 translate spanish greeting_tt_warning_cc3b1636:
@@ -1520,49 +1520,49 @@ translate spanish greeting_tt_warning_422ca79a:
 translate spanish greeting_tt_warning_b0b1c921:
 
     # n 2fcseml "I'm...{w=1}{nw}"
-    n 2fcseml "Voy...{w=1}{nw}"
+    n 2fcseml "No voy...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:506
 translate spanish greeting_tt_warning_70be2a21:
 
     # extend 2fnmpul " not gonna go out on a limb and say you did it on purpose."
-    extend 2fnmpul " no voy a arriesgarme a decir que lo has hecho aposta."
+    extend 2fnmpul " a decir que lo has hecho a posta."
 
 # game/scriptgreetings.rpy:509
 translate spanish greeting_tt_warning_ef06a745:
 
     # n 4kwmpul "I {i}know{/i} you're better than that.{w=1}{nw}"
-    n 4kwmpul "S-{w=0.2}Sé que eres mejor que eso.{w=1}{nw}"
+    n 4kwmpul "S-{w=0.2}Sé que tú no eres así.{w=1}{nw}"
 
 # game/scriptgreetings.rpy:510
 translate spanish greeting_tt_warning_03ff1c7c:
 
     # extend 4kslbof " We've been seeing each other long enough..."
-    extend 4kslbof " Llevamos viéndonos el tiempo suficiente..."
+    extend 4kslbof " Llevamos ya bastante tiempo viéndonos..."
 
 # game/scriptgreetings.rpy:513
 translate spanish greeting_tt_warning_c1bbe397:
 
     # n 1knmeml "You're better than that.{w=0.75}{nw}"
-    n 1knmeml "Eres mejor que eso.{w=0.75}{nw}"
+    n 1knmeml "Tú no eres así.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:514
 translate spanish greeting_tt_warning_2dd1f861:
 
     # extend 4kslsll " ...I like to {i}think{/i} so,{w=0.2} a-{w=0.2}anyway."
-    extend 4kslsll " Me gusta pensar eso,{w=0.2} e-{w=0.2}en fin."
+    extend 4kslsll " O eso quiero pensar,{w=0.2} e-{w=0.2}en fin."
 
 # game/scriptgreetings.rpy:517
 translate spanish greeting_tt_warning_be57be3f:
 
     # n 1knmsrl "You're better than that.{w=0.5}{nw}"
-    n 1knmsrl "Eres mejor que eso.{w=0.5}{nw}"
+    n 1knmsrl "Tú no eres así.{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:518
 translate spanish greeting_tt_warning_7cdb00d6:
 
     # extend 4kllemlsbr " ...I {i}hope{/i}."
-    extend 4kllemlsbr " Espero."
+    extend 4kllemlsbr " O eso espero."
 
 # game/scriptgreetings.rpy:520
 translate spanish greeting_tt_warning_612af1f7:
@@ -1592,7 +1592,7 @@ translate spanish greeting_tt_warning_fe533e52:
 translate spanish greeting_tt_warning_84e17c65:
 
     # n 4klrpul "Just don't screw around with the time again.{w=0.75}{nw}"
-    n 4klrpul "Simplemente no vuelvas a joder con el tiempo.{w=0.75}{nw}"
+    n 4klrpul "No vuelvas a joder con el tiempo.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:525
 translate spanish greeting_tt_warning_323dce8d:
@@ -1604,7 +1604,7 @@ translate spanish greeting_tt_warning_323dce8d:
 translate spanish greeting_tt_warning_ef9b66a9:
 
     # n 1kcsemlsbl "I-{w=0.2}It's just that..."
-    n 1kcsemlsbl "E-{w=0.2}Es solo que..."
+    n 1kcsemlsbl "E-{w=0.2}Es que..."
 
 # game/scriptgreetings.rpy:527
 translate spanish greeting_tt_warning_b44fcc51:
@@ -1634,7 +1634,7 @@ translate spanish greeting_tt_warning_afe5b997:
 translate spanish greeting_tt_warning_a2b90728:
 
     # n 4kslunlsbr "...And to be honest,{w=0.2} [player]?"
-    n 4kslunlsbr "Y para serte sincera,{w=0.2} [player]..."
+    n 4kslunlsbr "¿Y para serte sincera,{w=0.2} [player]?"
 
 # game/scriptgreetings.rpy:532
 translate spanish greeting_tt_warning_14c0575e:
@@ -1646,7 +1646,7 @@ translate spanish greeting_tt_warning_14c0575e:
 translate spanish greeting_tt_warning_68c65bd2:
 
     # extend 1ksremltsb " I-{w=0.3}I'm not sure how much of that I can even {i}take{/i}."
-    extend 1ksremltsb " N-{w=0.3}No estoy segura de cuánto más puedo aguantar."
+    extend 1ksremltsb " N-{w=0.3}No estoy segura de cuánto más de eso puedo aguantar."
 
 # game/scriptgreetings.rpy:534
 translate spanish greeting_tt_warning_9eef5bb8:
@@ -1730,7 +1730,7 @@ translate spanish greeting_tt_warning_49b9f6f2:
 translate spanish greeting_tt_warning_ef282356:
 
     # n 4kcsemlsbr "...So can you {i}not{/i} mess around with it either?"
-    n 4kcsemlsbr "¿Así que puedes no tomártelo a coña tú tampoco?"
+    n 4kcsemlsbr "¿Puedes no tomártelo a coña tú tampoco?"
 
 # game/scriptgreetings.rpy:561
 translate spanish greeting_tt_warning_797cb116:
@@ -1748,7 +1748,7 @@ translate spanish greeting_tt_warning_197c9c55:
 translate spanish greeting_tt_warning_0b713b4f:
 
     # extend 1fcsanlsbl " I'm being serious here?{w=0.5}{nw}"
-    extend 1fcsanlsbl " ¿Que te digo que va en serio?{w=0.5}{nw}"
+    extend 1fcsanlsbl " ¿Que voy en serio?{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:566
 translate spanish greeting_tt_warning_1266626c:
@@ -1802,7 +1802,7 @@ translate spanish greeting_tt_warning_b16edf1c:
 translate spanish greeting_tt_warning_b400e323:
 
     # extend 4ksqslsbl " {i}Please{/i} remember what I told you.{w=0.75}{nw}"
-    extend 4ksqslsbl " Por favor recuerda lo que te he dicho.{w=0.75}{nw}"
+    extend 4ksqslsbl " Por favor, recuerda lo que te he dicho.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:578
 translate spanish greeting_tt_warning_8fcc17f5:
@@ -1814,7 +1814,7 @@ translate spanish greeting_tt_warning_8fcc17f5:
 translate spanish greeting_tt_warning_4e9a3add:
 
     # extend 4ksqslsbl " {i}Please{/i} remember what I told you."
-    extend 4ksqslsbl " Por favor recuerda lo que te he dicho."
+    extend 4ksqslsbl " Por favor, recuerda lo que te he dicho."
 
 # game/scriptgreetings.rpy:583
 translate spanish greeting_tt_warning_e7b82836:
@@ -1856,7 +1856,7 @@ translate spanish greeting_tt_warning_35697de4:
 translate spanish greeting_tt_warning_21a5de56:
 
     # n 4fsqanlsbr "...D-{w=0.2}did you do something to your computer or what?"
-    n 4fsqanlsbr "¿H-{w=0.2}Has hecho algo al ordenador o qué?"
+    n 4fsqanlsbr "¿H-{w=0.2}Has hecho algo con el ordenador o qué?"
 
 # game/scriptgreetings.rpy:592
 translate spanish greeting_tt_warning_0eda3866:
@@ -1880,7 +1880,7 @@ translate spanish greeting_tt_warning_210e6ef6:
 translate spanish greeting_tt_warning_746732bb:
 
     # n 2kslansbl "Everything...{w=0.5} feels all wrong..."
-    n 2kslansbl "Todo...{w=0.5} se siente mal..."
+    n 2kslansbl "Todo...{w=0.5} está mal..."
 
 # game/scriptgreetings.rpy:596
 translate spanish greeting_tt_warning_7f5d70b7:
@@ -1970,13 +1970,13 @@ translate spanish greeting_tt_warning_dbdeec0f:
 translate spanish greeting_tt_warning_212518ff:
 
     # n 1fcseml "I-{w=0.2}I know we haven't been on the...{w=1}{nw}"
-    n 1fcseml "S-{w=0.2}Sé que no hemos estado en los...{w=1}{nw}"
+    n 1fcseml "S-{w=0.2}Sé que no estamos en el...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:617
 translate spanish greeting_tt_warning_7d05ae1d:
 
     # extend 2fslsl " best terms,{w=0.2} exactly."
-    extend 2fslsl " mejores términos,{w=0.2} precisamente."
+    extend 2fslsl " mejor momento,{w=0.2} precisamente."
 
 # game/scriptgreetings.rpy:618
 translate spanish greeting_tt_warning_84fc42fb:
@@ -2024,7 +2024,7 @@ translate spanish greeting_tt_warning_2e81df54:
 translate spanish greeting_tt_warning_225809be:
 
     # extend 2fsqansbl " and to be completely honest with you?"
-    extend 2fsqansbl " y ¿para serte totalmente sincera?"
+    extend 2fsqansbl " y, ¿para serte sincera del todo?"
 
 # game/scriptgreetings.rpy:630
 translate spanish greeting_tt_warning_259e77fd:
@@ -2048,7 +2048,7 @@ translate spanish greeting_tt_warning_af2ac61c:
 translate spanish greeting_tt_warning_4c15d4b4:
 
     # n 4fcsanl "Just knock.{w=0.35} It.{w=0.35} Off."
-    n 4fcsanl "Simplemente. Para. Ya."
+    n 4fcsanl "Para. Ya. En serio."
 
 # game/scriptgreetings.rpy:634
 translate spanish greeting_tt_warning_b10a47e4:
@@ -2132,7 +2132,7 @@ translate spanish greeting_tt_warning_63d12bdb:
 translate spanish greeting_tt_warning_cd0d6d35:
 
     # extend 2fcsanltsa " You're just...!"
-    extend 2fcsanltsa " ¡Eres simplemente...!"
+    extend 2fcsanltsa " ¡Eres...!"
 
 # game/scriptgreetings.rpy:656
 translate spanish greeting_tt_warning_bdc31898:
@@ -2168,7 +2168,7 @@ translate spanish greeting_tt_warning_278af149_2:
 translate spanish greeting_tt_warning_0bf9946c:
 
     # n 1fcsanltsa "...I {i}seriously{/i} cannot {i}believe{/i} you.{w=0.75}{nw}"
-    n 1fcsanltsa "De verdad que no me lo puedo creer.{w=0.75}{nw}"
+    n 1fcsanltsa "De verdad que no me puedo creer lo tuyo.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:668
 translate spanish greeting_tt_warning_9cddffaa:
@@ -2180,7 +2180,7 @@ translate spanish greeting_tt_warning_9cddffaa:
 translate spanish greeting_tt_warning_ddda279f:
 
     # n 4fnmupltsc "And now you go {i}completely{/i} out of your way to make my life {i}even more{/i} miserable?!"
-    n 4fnmupltsc "¡¿Y ahora te desvías completamente de tu camino solo para hacerme la vida aún más miserable?!"
+    n 4fnmupltsc "¡¿Y ahora encima te esfuerzas en hacerme la vida aún más miserable?!"
 
 # game/scriptgreetings.rpy:670
 translate spanish greeting_tt_warning_ef814456:
@@ -2228,7 +2228,7 @@ translate spanish greeting_tt_warning_d8eb88f8:
 translate spanish greeting_tt_warning_86a8a238:
 
     # n 4fnmanltdr "Are you HAPPY?"
-    n 4fnmanltdr "¿Estás FELIZ?"
+    n 4fnmanltdr "¿Estás CONTENT[end_letter_gender]?"
 
 # game/scriptgreetings.rpy:679
 translate spanish greeting_tt_warning_53c7ef74:
@@ -2246,13 +2246,13 @@ translate spanish greeting_tt_warning_d055377a:
 translate spanish greeting_tt_warning_d34fadd5:
 
     # n 1fnmupltsc "Just BACK OFF!{w=0.5}{nw}"
-    n 1fnmupltsc "¡Solo DÉJAME EN PAZ!{w=0.5}{nw}"
+    n 1fnmupltsc "¡DÉJAME EN PAZ!{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:682
 translate spanish greeting_tt_warning_9692a0c6:
 
     # extend 4fskscltsf " G-{w=0.2}GO AWAY!{w=1}{nw}"
-    extend 4fskscltsf " ¡L-{w=0.2}LARGATE!{w=1}{nw}"
+    extend 4fskscltsf " ¡L-{w=0.2}LÁRGATE!{w=1}{nw}"
 
 # game/scriptgreetings.rpy:683
 translate spanish greeting_tt_warning_fb32dab0:
@@ -2396,7 +2396,7 @@ translate spanish greeting_love_plus_make_today_amazing_6f2dbd6f:
 translate spanish greeting_love_plus_make_today_amazing_45b8fd57:
 
     # n 2fcsbgfsbl "I-{w=0.2}I was just wondering when you were gonna decide to finally show up!\n{w=0.75}{nw}"
-    n 2fcsbgfsbl "¡E-{w=0.2}Estaba pensando en cuándo te ibas a dignar a aparecer por fin!\n{w=0.75}{nw}"
+    n 2fcsbgfsbl "¡E-{w=0.2}Estaba preguntándome cuándo te ibas a dignar a aparecer por fin!\n{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:831
 translate spanish greeting_love_plus_make_today_amazing_55adbaa7:
@@ -2408,7 +2408,7 @@ translate spanish greeting_love_plus_make_today_amazing_55adbaa7:
 translate spanish greeting_love_plus_make_today_amazing_1450be32:
 
     # n 7fwlbgledz "Let's make today amazing too,{w=0.2} alright?"
-    n 7fwlbgledz "Vamos a hacer que hoy también sea increíble,{w=0.2} ¿vale?"
+    n 7fwlbgledz "Hoy también va a ser increíble,{w=0.2} ¿vale?"
 
 # game/scriptgreetings.rpy:852
 translate spanish greeting_love_plus_always_welcome_here_45854017:
@@ -2426,7 +2426,7 @@ translate spanish greeting_love_plus_always_welcome_here_484faed3:
 translate spanish greeting_love_plus_always_welcome_here_adc1bf4d:
 
     # n 2fslunfesssbl "I was really starting to miss you,{w=0.3} you know..."
-    n 2fslunfesssbl "Me estaba empezando a faltar tu compañía,{w=0.3} ¿sabes...?"
+    n 2fslunfesssbl "Ya empezaba a echarte de menos,{w=0.3} ¿sabes...?"
 
 # game/scriptgreetings.rpy:855
 translate spanish greeting_love_plus_always_welcome_here_3efb7c3f:
@@ -2498,7 +2498,7 @@ translate spanish greeting_love_plus_lovestruck_703243d9:
 translate spanish greeting_love_plus_lovestruck_41a45272:
 
     # extend 4fbkwrfess " When did you {i}get{/i} here?!"
-    extend 4fbkwrfess " ¿Cuándo has llegado?"
+    extend 4fbkwrfess " ¿¡Cuándo has llegado!?"
 
 # game/scriptgreetings.rpy:887
 translate spanish greeting_love_plus_lovestruck_490488b6:
@@ -2510,7 +2510,7 @@ translate spanish greeting_love_plus_lovestruck_490488b6:
 translate spanish greeting_love_plus_lovestruck_46cd9824:
 
     # extend 4kllemfsbl " I was just...!"
-    extend 4kllemfsbl " ¡Estaba simplemente...!"
+    extend 4kllemfsbl " ¡Estaba...!"
 
 # game/scriptgreetings.rpy:889
 translate spanish greeting_love_plus_lovestruck_657a6291:
@@ -2564,7 +2564,7 @@ translate spanish greeting_love_plus_looking_for_me_15c437e8:
 translate spanish greeting_love_plus_looking_for_me_2b259c01:
 
     # extend 2tsqdvf " Was it {i}me{/i} you're looking for?"
-    extend 2tsqdvf " ¿Es a mí a quien buscas?"
+    extend 2tsqdvf " ¿Me buscabas a mí?"
 
 # game/scriptgreetings.rpy:917
 translate spanish greeting_love_plus_looking_for_me_63302a0e:
@@ -2594,13 +2594,13 @@ translate spanish greeting_love_plus_looking_for_me_bde7b41c:
 translate spanish greeting_love_plus_looking_for_me_4839467f:
 
     # n 4fnmssl "But let's be real here,{w=0.2} [player]..."
-    n 4fnmssl "Pero seamos realistas,{w=0.2} [player]..."
+    n 4fnmssl "Pero en serio,{w=0.2} [player]..."
 
 # game/scriptgreetings.rpy:922
 translate spanish greeting_love_plus_looking_for_me_30cda7a0:
 
     # n 2fsqsmf "It {i}{w=0.2}totally{w=0.2}{/i} was me,{w=0.2} right?{w=1}{nw}"
-    n 2fsqsmf "Era a mí {w=0.2}fijo{w=0.2},{w=0.2} ¿a que sí?{w=1}{nw}"
+    n 2fsqsmf "Me buscabas a mí {w=0.2}fijo{w=0.2},{w=0.2} ¿a que sí?{w=1}{nw}"
 
 # game/scriptgreetings.rpy:923
 translate spanish greeting_love_plus_looking_for_me_2d069df6:
@@ -2618,7 +2618,7 @@ translate spanish greeting_love_plus_dull_moment_9c49b06e:
 translate spanish greeting_love_plus_dull_moment_7e7a5e1d:
 
     # extend 2fsqawl " you sure took your sweet time!"
-    extend 2fsqawl " ¡te lo has tomado con calma!"
+    extend 2fsqawl " ¡te has tomado tu tiempo!"
 
 # game/scriptgreetings.rpy:944
 translate spanish greeting_love_plus_dull_moment_116fd756:
@@ -2690,7 +2690,7 @@ translate spanish greeting_love_plus_nat_dragged_in_9ec1857f:
 translate spanish greeting_love_plus_nat_dragged_in_01cef866:
 
     # extend 3fsqbg " dragged in.{w=0.75}{nw}"
-    extend 3fsqbg " .{w=0.75}{nw}"
+    extend 3fsqbg ".{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:974
 translate spanish greeting_love_plus_nat_dragged_in_7aeb3a8c:
@@ -2708,7 +2708,7 @@ translate spanish greeting_love_plus_nat_dragged_in_869d4528:
 translate spanish greeting_love_plus_nat_dragged_in_f53cd082:
 
     # extend 2fchgnl " I-{w=0.2}I {i}am{/i} pretty irresistible to you,{w=0.2} after all!"
-    extend 2fchgnl " ¡Soy bastante irresistible para ti,{w=0.2} después de todo!"
+    extend 2fchgnl " ¡S-{w=0.2}Soy irresistible para ti, admítelo!"
 
 # game/scriptgreetings.rpy:978
 translate spanish greeting_love_plus_nat_dragged_in_744cd12b:
@@ -2726,7 +2726,7 @@ translate spanish greeting_love_plus_show_yourself_3af03119:
 translate spanish greeting_love_plus_show_yourself_380dbce9:
 
     # extend 4fsqbg " And just what do we have here?"
-    extend 4fsqbg " ¿Y qué es lo que tenemos aquí?"
+    extend 4fsqbg " ¿Y qué tenemos aquí?"
 
 # game/scriptgreetings.rpy:999
 translate spanish greeting_love_plus_show_yourself_3f3789b2:
@@ -2786,7 +2786,7 @@ translate spanish greeting_love_plus_amazing_scenery_136a33ee:
 translate spanish greeting_love_plus_amazing_scenery_c0ca2678:
 
     # extend 4fllbgl " After all..."
-    extend 4fllbgl " Después de todo..."
+    extend 4fllbgl " Al fin y al cabo..."
 
 # game/scriptgreetings.rpy:1028
 translate spanish greeting_love_plus_amazing_scenery_52fc037b:
@@ -2870,7 +2870,7 @@ translate spanish greeting_love_plus_manga_chapters_899915d3:
 translate spanish greeting_love_plus_manga_chapters_5c7fc896:
 
     # n 1fcsbglsbl "{i}Our{/i} chapters together are way more interesting,{w=0.2} a-{w=0.2}anyway.{w=0.75}{nw}"
-    n 1fcsbglsbl "Nuestros capítulos juntos son mucho más interesantes,{w=0.2} e-{w=0.2}en cualquier caso.{w=0.75}{nw}"
+    n 1fcsbglsbl "Nuestros capítulos juntos son mucho más interesantes,{w=0.2} e-{w=0.2}en fin.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:1064
 translate spanish greeting_love_plus_manga_chapters_ce3e6e00:
@@ -2900,7 +2900,7 @@ translate spanish greeting_love_plus_cant_live_without_me_2307b81e:
 translate spanish greeting_love_plus_cant_live_without_me_d61dde7d:
 
     # extend 2fsqbg " And just who do we have here then?{w=1}{nw}"
-    extend 2fsqbg " ¿Y a quién tenemos aquí entonces?{w=1}{nw}"
+    extend 2fsqbg " ¿Y a quién tenemos aquí?{w=1}{nw}"
 
 # game/scriptgreetings.rpy:1100
 translate spanish greeting_love_plus_cant_live_without_me_6ff63581:
@@ -2918,13 +2918,13 @@ translate spanish greeting_love_plus_cant_live_without_me_fcc5f6c7:
 translate spanish greeting_love_plus_cant_live_without_me_ce60a9e3:
 
     # extend 7cllbgl " Well [player],{w=0.2} what can I say?"
-    extend 7cllbgl " Bueno [player],{w=0.2} ¿qué puedo decir?"
+    extend 7cllbgl " Bueno, [player],{w=0.2} ¿qué te voy a decir?"
 
 # game/scriptgreetings.rpy:1103
 translate spanish greeting_love_plus_cant_live_without_me_1017cae4:
 
     # n 7fchgnl "Guess you really can't live without me after all!"
-    n 7fchgnl "¡Supongo que al final sí que no puedes vivir sin mí!"
+    n 7fchgnl "¡Al final resulta que no puedes vivir sin mí!"
 
 # game/scriptgreetings.rpy:1105
 translate spanish greeting_love_plus_cant_live_without_me_e9351884:
@@ -3032,7 +3032,7 @@ translate spanish greeting_affectionate_enamored_just_as_amazing_e2d0400b:
 translate spanish greeting_affectionate_enamored_just_as_amazing_ca4fa379:
 
     # n 6ccsbgl "Let's make [time_descriptor] just as {i}amazing{/i} as me,{w=0.2} 'kay?{w=0.75}{nw}"
-    n 6ccsbgl "Vamos a hacer que [time_descriptor] sea tan increíble como yo,{w=0.2} ¿vale?{w=0.75}{nw}"
+    n 6ccsbgl "[time_descriptor] va a ser tan increíble como yo,{w=0.2} ¿vale?{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:1165
 translate spanish greeting_affectionate_enamored_just_as_amazing_ef0aa24a:
@@ -3050,7 +3050,7 @@ translate spanish greeting_affectionate_enamored_couldnt_resist_f523434b:
 translate spanish greeting_affectionate_enamored_couldnt_resist_8cff268c:
 
     # extend 3tsqssl " Back so soon?"
-    extend 3tsqssl " ¿Tan pronto de vuelta?"
+    extend 3tsqssl " ¿Tan pronto has vuelto?"
 
 # game/scriptgreetings.rpy:1186
 translate spanish greeting_affectionate_enamored_couldnt_resist_ff469420:
@@ -3092,19 +3092,19 @@ translate spanish greeting_affectionate_enamored_just_cant_stay_away_c3c5221d:
 translate spanish greeting_affectionate_enamored_just_cant_stay_away_3b312934:
 
     # n 2tsqctl "You just can't stay away from me,{w=0.2} can you?"
-    n 2tsqctl "Es que no puedes estar lejos de mí,{w=0.2} ¿eh?"
+    n 2tsqctl "No puedes alejarte de mí,{w=0.2} ¿eh?"
 
 # game/scriptgreetings.rpy:1212
 translate spanish greeting_affectionate_enamored_just_cant_stay_away_87fd03ed:
 
     # n 2ksqbgl "Not that I blame you,{w=0.2} obviously.{w=0.75}{nw}"
-    n 2ksqbgl "Obviamente,{w=0.2} no es que te culpe.{w=0.75}{nw}"
+    n 2ksqbgl "No es que te culpe,{w=0.2} obviamente.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:1213
 translate spanish greeting_affectionate_enamored_just_cant_stay_away_bbb244f2:
 
     # extend 2fchtsledz " I guess I just {i}have{/i} that effect on people."
-    extend 2fchtsledz " Supongo que simplemente tengo ese efecto en la gente."
+    extend 2fchtsledz " Supongo que tengo ese efecto en la gente."
 
 # game/scriptgreetings.rpy:1214
 translate spanish greeting_affectionate_enamored_just_cant_stay_away_9ef78f4a:
@@ -3206,7 +3206,7 @@ translate spanish greeting_affectionate_enamored_not_surprised_fcbf775b:
 translate spanish greeting_affectionate_enamored_not_surprised_0510c29d:
 
     # n 3fchgnl "As if you could {i}possibly{/i} resist,{w=0.2} am I right?"
-    n 3fchgnl "Como si pudieras resistirte,{w=0.2} ¿tengo razón?"
+    n 3fchgnl "Como si pudieras resistirte,{w=0.2} ¿a que sí?"
 
 # game/scriptgreetings.rpy:1304
 translate spanish greeting_affectionate_enamored_in_for_some_fun_1601d23e:
@@ -3260,13 +3260,13 @@ translate spanish greeting_affectionate_enamored_good_taste_72fbee36:
 translate spanish greeting_affectionate_enamored_good_taste_35787c47:
 
     # n 4tllbg "Well,{w=0.2} what can I say?"
-    n 4tllbg "Bueno,{w=0.2} ¿qué puedo decir?"
+    n 4tllbg "Bueno,{w=0.2} ¿qué te voy a decir?"
 
 # game/scriptgreetings.rpy:1332
 translate spanish greeting_affectionate_enamored_good_taste_d7d7bfea:
 
     # n 2uchgnl "Looks like you've got {i}some{/i} good taste after all,{w=0.2} [player]!{w=0.75}{nw}"
-    n 2uchgnl "¡Parece que tienes algo de buen gusto después de todo,{w=0.2} [player]!{w=0.75}{nw}"
+    n 2uchgnl "¡Parece que al final tienes algo de buen gusto,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:1333
 translate spanish greeting_affectionate_enamored_good_taste_deef40f3:

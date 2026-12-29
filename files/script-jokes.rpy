@@ -58,7 +58,7 @@ translate spanish joke_anime_animated_d354c81d:
 translate spanish joke_anime_animated_66e2bd35:
 
     # extend 1nslsssbr " Like they {i}constantly{/i} mention it every chance they get."
-    extend 1nslsssbr " Que no paran de hablar de ello a la mínima que pueden."
+    extend 1nslsssbr " Que no paran de hablar de ello en cuanto pueden."
 
 # game/scriptjokes.rpy:701
 translate spanish joke_anime_animated_d4b34688:
@@ -88,7 +88,7 @@ translate spanish joke_pirate_shower_967fb58e:
 translate spanish joke_pirate_shower_c278b0d9:
 
     # extend 1ulraj " once they captured them?"
-    extend 1ulraj " una vez los capturaban?"
+    extend 1ulraj " una vez que los capturaban?"
 
 # game/scriptjokes.rpy:710
 translate spanish joke_pirate_shower_aef044cb:
@@ -178,7 +178,7 @@ translate spanish joke_blind_fish_7316261e:
 translate spanish joke_blind_fish_8e9c7b35:
 
     # n 1nsqcasbl "...It's {i}fsh{/i}."
-    n 1nsqcasbl "¡Simplemente nada!"
+    n 1nsqcasbl "¡Pues nada!"
 
 # game/scriptjokes.rpy:737
 translate spanish joke_skeleton_music_40416364:
@@ -262,7 +262,7 @@ translate spanish joke_ocean_greeting_362c093d:
 translate spanish joke_ocean_greeting_e5e37a38:
 
     # extend 1fchgn " it just {i}waved{/i}!"
-    extend 1fchgn " ¡simplemente le dijo ola!"
+    extend 1fchgn " ¡solo le dijo ola!"
 
 # game/scriptjokes.rpy:763
 translate spanish joke_tractor_trailer_d3e71c8f:
@@ -724,7 +724,7 @@ translate spanish joke_snek_maths_220b7148:
 translate spanish joke_snek_maths_4dc7e63b:
 
     # n 1nsqem "...{i}An adder{/i}."
-    n 1nsqem "En la que sabe sss-umar."
+    n 1nsqem "En el que sabe sss-umar."
 
 # game/scriptjokes.rpy:892
 translate spanish joke_balloonist_hot_air_17842778:
@@ -1024,7 +1024,7 @@ translate spanish joke_rabbit_lottery_bd890613:
 translate spanish joke_rabbit_lottery_8495b84c:
 
     # n 1fsqss "...How else do they join the{w=0.5}{nw}"
-    n 1fsqss "¿Si no cómo iban a hacerse...{w=0.5}{nw}"
+    n 1fsqss "¿Si no, cómo iban a hacerse...{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:974
 translate spanish joke_rabbit_lottery_c6fc509e:
@@ -1060,7 +1060,7 @@ translate spanish joke_trees_logged_out_b7560288:
 translate spanish joke_trees_logged_out_e190aae6:
 
     # n 1fnmss "Because they're always...{w=1}{nw}"
-    n 1fnmss "Porque siempre se les quedan...{w=1}{nw}"
+    n 1fnmss "¡Porque siempre se les quedan...{w=1}{nw}"
 
 # game/scriptjokes.rpy:984
 translate spanish joke_trees_logged_out_52841720:
@@ -1114,7 +1114,7 @@ translate spanish joke_con_crete_920b6b02:
 translate spanish joke_con_crete_de141833:
 
     # n 1fllfl "They got stuck with{w=0.5}{nw}"
-    n 1fllfl "Que todo era una...{w=0.5}{nw}"
+    n 1fllfl "¡Que todo era una...{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:997
 translate spanish joke_con_crete_4d1bd8df:
@@ -1144,7 +1144,7 @@ translate spanish joke_footless_snakes_7a71d0fb:
 translate spanish joke_footless_snakes_09ba8851:
 
     # n 1uwdaj "Especially with all those different sizes!"
-    n 1uwdaj "¡Sobre todo con esos tamaños!"
+    n 1uwdaj "¡Sobre todo con tantos tamaños distintos!"
 
 # game/scriptjokes.rpy:1006
 translate spanish joke_footless_snakes_ec46b789:
@@ -1246,7 +1246,7 @@ translate spanish joke_hour_feeling_78e39e61:
 translate spanish joke_hour_feeling_574f8b0b:
 
     # n 1fchgn "{i}Hour{/i}{w=1} you doing?"
-    n 1fchgn "¡*Hora*,{w=1} qué tal!"
+    n 1fchgn "¡Hora,{w=1} qué tal!"
 
 # game/scriptjokes.rpy:1039
 translate spanish joke_spotless_tigers_594d2ce8:
@@ -1294,7 +1294,7 @@ translate spanish joke_missing_bell_cacde1ec:
 translate spanish joke_missing_bell_c3a944b0:
 
     # n 1nnmbo "{i}No-bel{/i},{w=1}{nw}"
-    n 1nnmbo "¡*No-ve-l*!{w=1}{nw}"
+    n 1nnmbo "¡No-ve-l!{w=1}{nw}"
 
 # game/scriptjokes.rpy:1065
 translate spanish joke_missing_bell_4f47bce0:
@@ -1354,7 +1354,7 @@ translate spanish joke_veggie_mood_b42ba15f:
 translate spanish joke_veggie_mood_12920aa7:
 
     # n 1tnmbo "Do you have {i}any{/i} idea when vegetarians get mood swings?"
-    n 1tnmbo "¿Tienes alguna idea de cuándo tienen cambios de humor los vegetarianos?"
+    n 1tnmbo "¿Sabes cuándo les dan cambios de humor a los vegetarianos?"
 
 # game/scriptjokes.rpy:1083
 translate spanish joke_veggie_mood_3f0f471d:
@@ -1402,7 +1402,7 @@ translate spanish joke_scarecrow_award_3e228309:
 translate spanish joke_scarecrow_award_467f47c2:
 
     # n 1fsqfl "It was {i}outstanding{/i}{w=0.75}{nw}"
-    n 1fsqfl "¡Porque destacaba{w=0.75}{nw}"
+    n 1fsqfl "¡Destacaba{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1095
 translate spanish joke_scarecrow_award_8b7153f2:
@@ -1444,7 +1444,7 @@ translate spanish joke_sundae_school_6cbeb60f:
 translate spanish joke_sundae_school_14ed944b:
 
     # n 1fcsan "But the schedule meant going in on a {i}weekend{/i}!{w=0.5}{nw}"
-    n 1fcsan "¡Pero el horario implicaba ir el finde!{w=0.5}{nw}"
+    n 1fcsan "¡Pero había que ir el finde!{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1106
 translate spanish joke_sundae_school_bc4bff5f:
@@ -1492,13 +1492,13 @@ translate spanish joke_burned_tongue_917a6690:
 translate spanish joke_burned_tongue_1d899be4:
 
     # n 1nsrbo "Like...{w=0.3} what's so fun about sitting around sipping from a cup all day?"
-    n 1nsrbo "En plan...{w=0.3} ¿qué tiene de divertido estar ahí sentados sorbiendo de una taza?"
+    n 1nsrbo "En plan...{w=0.3} ¿qué tiene de divertido estar ahí sentados sorbiendo de una taza todo el día?"
 
 # game/scriptjokes.rpy:1118
 translate spanish joke_burned_tongue_4c7e2689:
 
     # n 1nllfl "In fact,{w=0.2} only yesterday I saw one of them in a café..."
-    n 1nllfl "De hecho,{w=0.2} ayer mismo vi a uno en un café..."
+    n 1nllfl "Espera,{w=0.2} ayer mismo vi a uno en un café..."
 
 # game/scriptjokes.rpy:1119
 translate spanish joke_burned_tongue_3031ee11:
@@ -1546,7 +1546,7 @@ translate spanish joke_pointless_pencil_685dac4f:
 translate spanish joke_pointless_pencil_6cd97354:
 
     # n 1cllaj "I was {i}going{/i} to tell a joke about it..."
-    n 1cllaj "Te iba a contar un chiste sobre ello..."
+    n 1cllaj "Te iba a contar un chiste de eso..."
 
 # game/scriptjokes.rpy:1131
 translate spanish joke_pointless_pencil_977f761a:
@@ -1624,7 +1624,7 @@ translate spanish joke_know_the_drill_31fbdb8c:
 translate spanish joke_know_the_drill_d7de55b3:
 
     # n 1cnmss "I guess eventually you just...{w=1}{nw}"
-    n 1cnmss "Supongo que simplemente...{w=1}{nw}"
+    n 1cnmss "Supongo que al final...{w=1}{nw}"
 
 # game/scriptjokes.rpy:1148
 translate spanish joke_know_the_drill_0c0ab209:
@@ -1738,7 +1738,7 @@ translate spanish joke_out_of_ctrl_e25faea0:
 translate spanish joke_out_of_ctrl_9aefed13:
 
     # n 1fcsgs "I mean,{w=0.5}{nw}"
-    n 1fcsgs "Quiero decir,{w=0.5}{nw}"
+    n 1fcsgs "A ver,{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1175
 translate spanish joke_out_of_ctrl_a55f83f5:
@@ -1882,7 +1882,7 @@ translate spanish joke_lead_times_56c0f2b0:
 translate spanish joke_lead_times_bde593b5:
 
     # n 1csqsl "Why is it so hard to land a job as a dog walker nowadays?"
-    n 1csqsl "¿Por qué es tan difícil encontrar paseador de perros hoy en día?"
+    n 1csqsl "¿Por qué es tan difícil trabajar paseando perros hoy en día?"
 
 # game/scriptjokes.rpy:1215
 translate spanish joke_lead_times_88789c81:
@@ -1918,7 +1918,7 @@ translate spanish joke_shark_literature_534403a2:
 translate spanish joke_shark_literature_d069ff71:
 
     # extend 1fdwbg " How about this one,{w=0.5}{nw}"
-    extend 1fdwbg " ¿qué te parece este,{w=0.5}{nw}"
+    extend 1fdwbg " ¿Qué te parece este,{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1225
 translate spanish joke_shark_literature_47f69c9a:
@@ -1972,13 +1972,13 @@ translate spanish joke_shark_literature_97884b0d:
 translate spanish joke_shark_literature_142d8ab3:
 
     # extend 1fsqbg " {i}sink their teeth into{/i},{w=0.75}{nw}"
-    extend 1fsqbg " ¡hincarle el diente!{w=0.75}{nw}"
+    extend 1fsqbg " ¡hincarles el diente!{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1234
 translate spanish joke_shark_literature_dbcedfb0:
 
     # extend 1fchgn " duh!"
-    extend 1fchgn " ¡Duh!"
+    extend 1fchgn " ¡Pues claro!"
 
 # game/scriptjokes.rpy:1239
 translate spanish joke_developers_committed_8c86e8a3:
@@ -2194,7 +2194,7 @@ translate spanish joke_befriending_sharks_75100e34:
 translate spanish joke_befriending_sharks_4f75e427:
 
     # extend 1fcsbg " How do you go about making friends with a shark?"
-    extend 1fcsbg " ¿Cómo te haces amigo de un tiburón?"
+    extend 1fcsbg " ¿Cómo te haces amig[end_letter_gender] de un tiburón?"
 
 # game/scriptjokes.rpy:1287
 translate spanish joke_befriending_sharks_f6c57e0b:
@@ -2422,7 +2422,7 @@ translate spanish joke_spices_22ac9660:
 translate spanish joke_spices_d8711e19:
 
     # n 1unmss "When would a chef start adding extra paprika and chili powder to a dish you ordered?"
-    n 1unmss "¿Cuándo le echa un chef extra de pimentón y picante a un plato?"
+    n 1unmss "¿Cuándo le echa un chef pimentón y picante de más a tu plato?"
 
 # game/scriptjokes.rpy:1345
 translate spanish joke_spices_716c6c3c:
@@ -2590,7 +2590,7 @@ translate spanish joke_octo_puss_1732dae2:
 translate spanish joke_roller_blade_9fb1e57d:
 
     # n 1fcsbg "Let's see how much this one {i}grinds{/i} you,{w=0.5}{nw}"
-    n 1fcsbg "A ver cuánto te ralla este,{w=0.5}{nw}"
+    n 1fcsbg "¡A ver cuánto te ralla este,{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1385
 translate spanish joke_roller_blade_72c66d0d:
@@ -2656,7 +2656,7 @@ translate spanish joke_roller_blade_30e7ac85:
 translate spanish joke_roller_blade_aedcef1d:
 
     # extend 1fchgn " Duh!"
-    extend 1fchgn " ¡Duh!"
+    extend 1fchgn " ¡Pues claro!"
 
 # game/scriptjokes.rpy:1400
 translate spanish joke_psychic_medium_3c8730cb:
@@ -2668,7 +2668,7 @@ translate spanish joke_psychic_medium_3c8730cb:
 translate spanish joke_psychic_medium_58a927ec:
 
     # extend 1fsqbg " Here's a {i}reading{/i} for you,{w=0.5}{nw}"
-    extend 1fsqbg " Aquí va una predicción para ti,{w=0.5}{nw}"
+    extend 1fsqbg " ¡Aquí va una predicción para ti,{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1402
 translate spanish joke_psychic_medium_83dfba59:
@@ -3556,7 +3556,7 @@ translate spanish joke_time_trial_808b8e13:
 translate spanish joke_time_trial_df9c6a9c:
 
     # extend 1fchbs " duh!"
-    extend 1fchbs " ¡duh!"
+    extend 1fchbs " ¡Pues claro!"
 
 # game/scriptjokes.rpy:1617
 translate spanish joke_wolves_alphabet_ef685375:
@@ -3640,7 +3640,7 @@ translate spanish joke_wolves_alphabet_9085edb0:
 translate spanish joke_wolves_alphabet_e95a81e2:
 
     # extend 1fchbs " Duh!"
-    extend 1fchbs " ¡Duh!"
+    extend 1fchbs " ¡Pues claro!"
 
 # game/scriptjokes.rpy:1635
 translate spanish joke_sailor_shipshape_cdbdb7f4:
@@ -3898,7 +3898,7 @@ translate spanish joke_sculptors_steak_marbled_622a03c9:
 translate spanish joke_sculptors_steak_marbled_df9c6a9c:
 
     # extend 1fchbs " duh!"
-    extend 1fchbs " ¡duh!"
+    extend 1fchbs " ¡Pues claro!"
 
 # game/scriptjokes.rpy:1694
 translate spanish joke_rhetorical_4906d7da:
@@ -4096,7 +4096,7 @@ translate spanish joke_surround_sound_89830cd4:
 translate spanish joke_rose_thorns_7ed4dad6:
 
     # n 1ccsss "You better{w=0.5}{nw}"
-    n 1ccsss "Más te vale{w=0.5}{nw}"
+    n 1ccsss "¡Más te vale{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1747
 translate spanish joke_rose_thorns_56690115:
@@ -4186,7 +4186,7 @@ translate spanish joke_acrobats_somersault_2ea1a2d2:
 translate spanish joke_acrobats_somersault_8ae04176:
 
     # n 1fcsbs "Duh!"
-    n 1fcsbs "¡Duh!"
+    n 1fcsbs "¡Pues claro!"
 
 # game/scriptjokes.rpy:1766
 translate spanish joke_acrobats_somersault_6def79a1:

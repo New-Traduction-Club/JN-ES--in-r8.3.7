@@ -4,71 +4,71 @@ translate spanish strings:
 
     # game/definitions.rpy:1811
     old "dummy"
-    new "tontito"
+    new "tontit[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you big dummy"
-    new "pedazo de tonto"
+    new "pedazo de tont[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "silly"
-    new "bobo"
+    new "bob[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "stupid"
-    new "estúpido"
+    new "estúpid[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you dork"
-    new "pasmado"
+    new "pasmad[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you big dork"
-    new "pedazo de pasmado"
+    new "pedazo de pasmad[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you goof"
-    new "payaso"
+    new "payas[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you goofball"
-    new "ganso"
+    new "gans[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you numpty"
-    new "zopenco"
+    new "zopenc[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you donut"
-    new "merluzo"
+    new "merluz[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you dope"
-    new "lelo"
+    new "lel[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you big goof"
-    new "pedazo de payaso"
+    new "pedazo de payas[end_letter_gender]"
 
     # game/definitions.rpy:1811
     old "you big dope"
-    new "pedazo de lelo"
+    new "pedazo de lel[end_letter_gender]"
 
     # game/definitions.rpy:1833
     old "dork"
-    new "pasmado"
+    new "pasmad[end_letter_gender]"
 
     # game/definitions.rpy:1833
     old "goof"
-    new "payaso"
+    new "payas[end_letter_gender]"
 
     # game/definitions.rpy:1833
     old "donut"
-    new "merluzo"
+    new "merluz[end_letter_gender]"
 
     # game/definitions.rpy:1833
     old "dope"
-    new "lelo"
+    new "lel[end_letter_gender]"
 
     # game/definitions.rpy:1846
     old "babe"
@@ -112,7 +112,7 @@ translate spanish strings:
 
     # game/definitions.rpy:1861
     old "so sweet"
-    new "tan tierno"
+    new "tan tiern[end_letter_gender]"
 
     # game/definitions.rpy:1861
     old "the best"
@@ -120,7 +120,7 @@ translate spanish strings:
 
     # game/definitions.rpy:1875
     old "jerk"
-    new "capullo"
+    new "capull[end_letter_gender]"
 
     # game/definitions.rpy:1875
     old "idiot"
@@ -128,11 +128,11 @@ translate spanish strings:
 
     # game/definitions.rpy:1875
     old "moron"
-    new "mendrugo"
+    new "mendrug[end_letter_gender]"
 
     # game/definitions.rpy:1875
     old "loser"
-    new "fracasado"
+    new "fracasad[end_letter_gender]"
 
     # game/definitions.rpy:1875
     old "you ass"

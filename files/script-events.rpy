@@ -12,7 +12,7 @@ translate spanish strings:
 
     # game/scriptevents.rpy:3141
     old "day"
-    new "dia"
+    new "día"
 
     # game/scriptevents.rpy:3141
     old "night"

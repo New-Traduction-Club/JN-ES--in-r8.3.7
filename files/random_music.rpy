@@ -46,7 +46,7 @@ translate spanish random_music_enable_39dca611:
 translate spanish random_music_enable_0f589f00:
 
     # extend 1fllbg " I almost forgot {w=0.1}-{w=0.1} let me just check there's actually any music for me to play first."
-    extend 1fllbg " Casi se me olvida...{w=0.1} déjame comprobar antes que haya música que poner."
+    extend 1fllbg " Casi se me olvida...{w=0.1} déjame comprobar primero si hay música que poner."
 
 # game/random_music.rpy:117
 translate spanish random_music_enable_eceb9cab:
@@ -58,7 +58,7 @@ translate spanish random_music_enable_eceb9cab:
 translate spanish random_music_enable_e5da1b7c:
 
     # n 1uchgn "Okaaay!{w=0.2} I think I've got enough to work with here!{w=0.5}{nw}"
-    n 1uchgn "¡Vaaale!{w=0.2} ¡Creo que tengo suficiente con lo que trabajar aquí!{w=0.5}{nw}"
+    n 1uchgn "¡Vaaale!{w=0.2} ¡Con esto tengo material de sobra!{w=0.5}{nw}"
 
 # game/random_music.rpy:125
 translate spanish random_music_enable_12ac0b74:
@@ -88,13 +88,13 @@ translate spanish random_music_enable_2c4972b9:
 translate spanish random_music_enable_4ee62d42:
 
     # n 2tsqca "And how {i}exactly{/i} do you plan to hear it with music turned off?"
-    n 2tsqca "¿Y cómo planeas escucharla exactamente con la música desactivada?"
+    n 2tsqca "¿Y cómo piensas oírla con la música apagada, a ver?"
 
 # game/random_music.rpy:135
 translate spanish random_music_enable_727c9e2f:
 
     # n 2uchbg "Geez...{w=0.3} you're such a dork sometimes,{w=0.1} [player].{w=0.5}{nw}"
-    n 2uchbg "Jolín...{w=0.3} a veces eres tan tont[end_letter_gender],{w=0.1} [player].{w=0.5}{nw}"
+    n 2uchbg "Jolín...{w=0.3} qué tont[end_letter_gender] eres a veces,{w=0.1} [player].{w=0.5}{nw}"
 
 # game/random_music.rpy:136
 translate spanish random_music_enable_12ac0b74_1:
@@ -106,19 +106,19 @@ translate spanish random_music_enable_12ac0b74_1:
 translate spanish random_music_enable_8fb452d5:
 
     # n 3fwlsm "Turn it back up,{w=0.1} and then we'll talk.{w=0.2} 'Kay?"
-    n 3fwlsm "Vuelve a subir el volumen{w=0.1} y luego hablamos.{w=0.2} ¿Vale?"
+    n 3fwlsm "Vuelve a subir el volumen,{w=0.1} y luego hablamos.{w=0.2} ¿Vale?"
 
 # game/random_music.rpy:141
 translate spanish random_music_enable_e8ebfe74:
 
     # n 1tllaj "Uhmm...{w=0.3} [player]?{w=0.5}{nw}"
-    n 1tllaj "Emm...{w=0.3} [player]?{w=0.5}{nw}"
+    n 1tllaj "Emm...{w=0.3} ¿[player]?{w=0.5}{nw}"
 
 # game/random_music.rpy:142
 translate spanish random_music_enable_3ee95da7:
 
     # extend 4tnmca " You haven't exactly given me a lot to work with here."
-    extend 4tnmca " No me has dado mucho material con el que trabajar."
+    extend 4tnmca " No me has dado mucho con lo que apañarme."
 
 # game/random_music.rpy:143
 translate spanish random_music_enable_c66fa232:
@@ -136,7 +136,7 @@ translate spanish random_music_enable_bfebd061:
 translate spanish random_music_enable_db8332ca:
 
     # n 3uchbg "Just add them to the custom music folder,{w=0.1} [chosen_tease]!"
-    n 3uchbg "¡Solo tienes que añadirlas a la carpeta de música personalizada,{w=0.1} [chosen_tease]!"
+    n 3uchbg "¡Añádelas a la carpeta de música personalizada y ya,{w=0.1} [chosen_tease]!"
 
 # game/random_music.rpy:170
 translate spanish random_music_disable_db4f8394:
@@ -160,13 +160,13 @@ translate spanish random_music_disable_895506cd:
 translate spanish random_music_disable_e253d0be:
 
     # n 1uchbg "I'm just messing with you.{w=0.2} Sure thing!{w=0.5}{nw}"
-    n 1uchbg "Solo te estaba tomando el pelo.{w=0.2} ¡Sin problema!{w=0.5}{nw}"
+    n 1uchbg "Te estaba tomando el pelo, hombre.{w=0.2} ¡Sin problema!{w=0.5}{nw}"
 
 # game/random_music.rpy:174
 translate spanish random_music_disable_57dc059d:
 
     # extend 2nchsm " I'll just put it back to the regular music."
-    extend 2nchsm " Volveré a poner la música de siempre."
+    extend 2nchsm " Vuelvo a poner la de siempre."
 
 # game/random_music.rpy:192
 translate spanish random_music_disable_a7fe8836:
@@ -178,23 +178,23 @@ translate spanish strings:
 
     # game/random_music.rpy:38
     old "Alright!{w=0.2} Time for a different tune!"
-    new "¡Muy bien!{w=0.2} ¡Hora de cambiar de melodía!"
+    new "¡Muy bien!{w=0.2} ¡A cambiar de canción!"
 
     # game/random_music.rpy:38
     old "Okaaay!{w=0.2} Time for another song!"
-    new "¡Vaaale!{w=0.2} ¡Hora de otra canción!"
+    new "¡Vaaale!{w=0.2} ¡Otra canción!"
 
     # game/random_music.rpy:38
     old "Yeah,{w=0.2} I think I'm about done with this song."
-    new "Sí,{w=0.2} creo que ya me he cansado de esta canción."
+    new "Sí,{w=0.2} esta canción ya me ha cansado."
 
     # game/random_music.rpy:38
     old "'Kay,{w=0.2} that's enough of that."
-    new "Vale,{w=0.2} ya ha sido suficiente."
+    new "Vale,{w=0.2} ya está bien de esta."
 
     # game/random_music.rpy:38
     old "New song time!"
-    new "¡Hora de una canción nueva!"
+    new "¡Canción nueva!"
 
     # game/random_music.rpy:38
     old "That's about enough of that number!"
@@ -206,7 +206,7 @@ translate spanish strings:
 
     # game/random_music.rpy:38
     old "Time to change things up!"
-    new "¡Es hora de cambiar un poco!"
+    new "¡A cambiar un poco!"
 
     # game/random_music.rpy:57
     old "Now,{w=0.2} what have we got..."
@@ -214,11 +214,11 @@ translate spanish strings:
 
     # game/random_music.rpy:57
     old "What else have we got..."
-    new "Qué más tenemos..."
+    new "¿Qué más tenemos...?"
 
     # game/random_music.rpy:57
     old "Aha!{w=0.5} Let's try this one!"
-    new "¡Ajá!{w=0.5} ¡Probemos con esta!"
+    new "¡Ajá!{w=0.5} ¡Vamos a probar esta!"
 
     # game/random_music.rpy:57
     old "Let me see..."
@@ -238,9 +238,9 @@ translate spanish strings:
 
     # game/random_music.rpy:96
     old "Can you play random custom music for me?"
-    new "¿Puedes poner música personalizada aleatoria?"
+    new "¿Puedes poner canciones personalizadas al azar?"
 
     # game/random_music.rpy:154
     old "Can you stop playing random custom music?"
-    new "¿Puedes dejar de poner música personalizada aleatoria?"
+    new "¿Puedes dejar de poner canciones personalizadas al azar?"
 

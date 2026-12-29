@@ -12,7 +12,7 @@ translate spanish strings:
 
     # game/activity.rpy:200
     old "How do you even read all that stuff?!"
-    new "¿Cómo eres capaz de leer todo eso?"
+    new "¡¿Cómo eres capaz de leer todo eso?!"
 
     # game/activity.rpy:200
     old "Well? Does it work? [tease_emote]"
@@ -20,7 +20,7 @@ translate spanish strings:
 
     # game/activity.rpy:200
     old "What even IS that mumbo-jumbo..."
-    new "Pero qué ES toda esa jerigonza... "
+    new "Pero qué ES toda esa jerigonza..."
 
     # game/activity.rpy:200
     old "I don't even know where I'd start with coding stuff..."
@@ -36,7 +36,7 @@ translate spanish strings:
 
     # game/activity.rpy:214
     old "Someone's a social butterfly, huh?"
-    new "Veo que alguien está muy sociable, ¿eh?"
+    new "Vaya, alguien está muy sociable, ¿eh?"
 
     # game/activity.rpy:214
     old "Yeah, yeah. Chat it up, [player]~"
@@ -44,7 +44,7 @@ translate spanish strings:
 
     # game/activity.rpy:214
     old "Man... I wish I had some emotes... [sad_emote]"
-    new "Jo... Ojalá yo tuviera algunos emotes... [sad_emote]"
+    new "Jo... Ojalá tuviera emotes... [sad_emote]"
 
     # game/activity.rpy:214
     old "Maybe I should start a server..."
@@ -64,7 +64,7 @@ translate spanish strings:
 
     # game/activity.rpy:214
     old "I'm not THAT boring to talk to, am I? [sad_emote]"
-    new "No soy TAN aburrida conversando, ¿verdad? [sad_emote]"
+    new "No es tan aburrido hablar conmigo, ¿verdad? [sad_emote]"
 
     # game/activity.rpy:228
     old "You better play something good!"
@@ -116,7 +116,7 @@ translate spanish strings:
 
     # game/activity.rpy:251
     old "Oh! Oh! Let me watch! [happy_emote]"
-    new "¡Ey! ¡Déjame ver! [happy_emote]"
+    new "¡Ey! ¡Ey! ¡Déjame ver! [happy_emote]"
 
     # game/activity.rpy:251
     old "What's on, [player]?"
@@ -140,7 +140,7 @@ translate spanish strings:
 
     # game/activity.rpy:262
     old "Oh! Oh! It's my website!"
-    new "¡Ey! ¡Es mi página web!"
+    new "¡Ey! ¡Ey! ¡Es mi página web!"
 
     # game/activity.rpy:262
     old "I heard only complete nerds come here... [tease_emote]"
@@ -160,7 +160,7 @@ translate spanish strings:
 
     # game/activity.rpy:274
     old "I was never any good at artwork... [sad_emote]"
-    new "Nunca se me dio bien el arte... [sad_emote]"
+    new "Nunca se me ha dado bien dibujar... [sad_emote]"
 
     # game/activity.rpy:274
     old "You're drawing? [confused_emote]"
@@ -168,7 +168,7 @@ translate spanish strings:
 
     # game/activity.rpy:274
     old "Oh! Oh! What're you drawing?"
-    new "¡Ey! ¿Qué estás dibujando?"
+    new "¡Ey! ¡Ey! ¿Qué estás dibujando?"
 
     # game/activity.rpy:274
     old "Eh? What're you drawing? [confused_emote]"
@@ -204,15 +204,15 @@ translate spanish strings:
 
     # game/activity.rpy:297
     old "You're sure you gotta do this now, [player]? [confused_emote]"
-    new "¿Segur[end_letter_gender] de que tienes que hacer esto ahora, [player]? [confused_emote]"
+    new "¿Segur[end_letter_gender] que tienes que hacer esto ahora, [player]? [confused_emote]"
 
     # game/activity.rpy:297
     old "Ugh... reminds me of my school assignments..."
-    new "Uf... me recuerda a los trabajos de clase..."
+    new "Uf... me recuerda los trabajos de clase..."
 
     # game/activity.rpy:297
     old "Great... now I'm getting flashbacks of my group projects."
-    new "Genial... ahora me estoy acordando de mis proyectos en grupo."
+    new "Genial... ahora me vienen recuerdos de los proyectos en grupo."
 
     # game/activity.rpy:297
     old "Booo-ring! Ehehe."
@@ -220,7 +220,7 @@ translate spanish strings:
 
     # game/activity.rpy:297
     old "Reminds me of schoolwork... [angry_emote]"
-    new "Me recuerda a los deberes... [angry_emote]"
+    new "Me recuerda los deberes... [angry_emote]"
 
     # game/activity.rpy:309
     old "There's so much cool art here!"
@@ -228,11 +228,11 @@ translate spanish strings:
 
     # game/activity.rpy:309
     old "I swear I could waste hours just scrolling here..."
-    new "Te juro que podría tirarme horas mirando cosas aquí..."
+    new "Te juro que podría tirarme horas haciendo scroll aquí..."
 
     # game/activity.rpy:309
     old "Oh! Oh! Am I trending?"
-    new "¿Eh? ¿Soy tendencia?"
+    new "¡Ey! ¡Ey! ¿Soy tendencia?"
 
     # game/activity.rpy:309
     old "I should probably check my Twitter, huh?"
@@ -244,15 +244,15 @@ translate spanish strings:
 
     # game/activity.rpy:320
     old "So. Much. Art."
-    new "Cuánto arte..."
+    new "Madre mía, cuánto arte."
 
     # game/activity.rpy:320
     old "Oh! Do you post here, [player]?"
-    new "¡Ey! ¿Tú publicas cosas aquí, [player]?"
+    new "¡Ey! ¿Publicas por aquí, [player]?"
 
     # game/activity.rpy:320
     old "Just... don't search up anything weird..."
-    new "Solo... no busques nada raro..."
+    new "Eso sí, no busques nada raro..."
 
     # game/activity.rpy:320
     old "I... know this place."
@@ -260,11 +260,11 @@ translate spanish strings:
 
     # game/activity.rpy:330
     old "No Parfait Girls here... [sad_emote]"
-    new "Aquí no está Parfait Girls... [sad_emote]"
+    new "Aquí no hay Parfait Girls... [sad_emote]"
 
     # game/activity.rpy:330
     old "Oh! What're you reading? [happy_emote]"
-    new "¿Qué estás leyendo? [happy_emote]"
+    new "¡Ey! ¿Qué estás leyendo? [happy_emote]"
 
     # game/activity.rpy:330
     old "Looking for an EXPERT opinion? Ehehe."
@@ -276,7 +276,7 @@ translate spanish strings:
 
     # game/activity.rpy:340
     old "I... don't like this website."
-    new "No... me gusta esta página."
+    new "No... no me gusta esta página."
 
     # game/activity.rpy:340
     old "Uuuuuu... do you HAVE to visit this place?"
@@ -292,7 +292,7 @@ translate spanish strings:
 
     # game/activity.rpy:349
     old "You better not be making a habit of that..."
-    new "Más te vale que no se convierta en costumbre..."
+    new "Más te vale no coger esa costumbre..."
 
     # game/activity.rpy:349
     old "[player]! Think of your wallet! Jeez... [confused_emote]"
@@ -304,7 +304,7 @@ translate spanish strings:
 
     # game/activity.rpy:349
     old "Just... don't make a habit of this. [angry_emote] Please?"
-    new "Solo... no te acostumbres a esto. [angry_emote] ¿Por favor?"
+    new "Eso sí, no te acostumbres a esto. [angry_emote] ¿Por favor?"
 
     # game/activity.rpy:349
     old "Ew... junk food..."
@@ -312,7 +312,7 @@ translate spanish strings:
 
     # game/activity.rpy:365
     old "So who are YOU stalking, huh? [tease_emote]"
-    new "¿Así que a quién estás cotilleando TÚ, eh? [tease_emote]"
+    new "¿Y tú a quién estás cotilleando, eh? [tease_emote]"
 
     # game/activity.rpy:365
     old "Huh? Do you post here, [player]?"
@@ -324,7 +324,7 @@ translate spanish strings:
 
     # game/activity.rpy:374
     old "Ooooh! You're making beats?"
-    new "¿Estás haciendo bases?"
+    new "¡Ooooh! ¿Estás haciendo bases?"
 
     # game/activity.rpy:374
     old "Making some tunes? [confused_emote]"
@@ -332,11 +332,11 @@ translate spanish strings:
 
     # game/activity.rpy:374
     old "...Should I start taking NOTES? Ehehe."
-    new "¿Debería empezar a tomar NOTAS? Je, je, je."
+    new "¿Debería ir tomando nota? Je, je, je."
 
     # game/activity.rpy:374
     old "Oh! Oh! I GOTTA listen to this!"
-    new "¡Tengo que escuchar esto!"
+    new "¡Ey! ¡Ey! ¡Tengo que escuchar esto sí o sí!"
 
     # game/activity.rpy:384
     old "I hope you don't believe everything you read..."
@@ -352,7 +352,7 @@ translate spanish strings:
 
     # game/activity.rpy:384
     old "You making a post, [player]? [confused_emote]"
-    new "¿Estás escribiendo una publicación, [player]? [confused_emote]"
+    new "¿Estás publicando algo, [player]? [confused_emote]"
 
     # game/activity.rpy:410
     old "What're you watching, [player]? [confused_emote]"
@@ -364,11 +364,11 @@ translate spanish strings:
 
     # game/activity.rpy:410
     old "Oh hey! Any funny video clips? [tease_emote]"
-    new "¡Ah, hola! ¿Algún vídeo gracioso? [tease_emote]"
+    new "¡Anda! ¿Algún vídeo gracioso? [tease_emote]"
 
     # game/activity.rpy:419
     old "Just... don't go overboard. [angry_emote]"
-    new "Solo... no te pases. [angry_emote]"
+    new "Eso sí, no te pases. [angry_emote]"
 
     # game/activity.rpy:419
     old "Shopping, huh? [tease_emote]"
@@ -384,15 +384,15 @@ translate spanish strings:
 
     # game/activity.rpy:419
     old "Money to burn, huh?"
-    new "Te quema el dinero, ¿eh?"
+    new "¿Te sobra el dinero, eh?"
 
     # game/activity.rpy:430
     old "W-wait... what kind of app is that, [player]? [confused_emote]"
-    new "E-Espera... ¿qué clase de aplicación es esa, [player]? [confused_emote]"
+    new "E-Espera... ¿Qué aplicación es esa, [player]? [confused_emote]"
 
     # game/activity.rpy:430
     old "Wait a second... is that some kind of recorder?"
-    new "Un segundo... ¿eso es una grabadora?"
+    new "Un segundo... ¿Eso es una grabadora?"
 
     # game/activity.rpy:430
     old "I-I hope you aren't recording me, [player]. [angry_emote]"
@@ -400,7 +400,7 @@ translate spanish strings:
 
     # game/activity.rpy:430
     old "Huh? What kind of program is that, [player]? [confused_emote]"
-    new "¿Eh? ¿Qué clase de programa es ese, [player]? [confused_emote]"
+    new "¿Eh? ¿Qué programa es ese, [player]? [confused_emote]"
 
     # game/activity.rpy:430
     old "What are you recording, [player]...? [confused_emote]"

@@ -4,7 +4,7 @@ translate spanish strings:
 
     # game/screens.rpy:34
     old "All hotkeys"
-    new "General"
+    new "Todos los atajos"
 
     # game/screens.rpy:41
     old "Talk"
@@ -28,11 +28,11 @@ translate spanish strings:
 
     # game/screens.rpy:48
     old "E"
-    new "e"
+    nEw "e"
 
     # game/screens.rpy:50
     old "Fullscreen"
-    new "Pantalla Completa"
+    new "Pantalla completa"
 
     # game/screens.rpy:51
     old "F"
@@ -40,7 +40,7 @@ translate spanish strings:
 
     # game/screens.rpy:53
     old "Hide UI"
-    new "Ocultar Interfaz"
+    new "Ocultar interfaz"
 
     # game/screens.rpy:54
     old "H"
@@ -64,7 +64,7 @@ translate spanish strings:
 
     # game/screens.rpy:70
     old "Snap hotkeys"
-    new "Snap"
+    new "Atajos de Snap"
 
     # game/screens.rpy:77
     old "Place"
@@ -84,19 +84,19 @@ translate spanish strings:
 
     # game/screens.rpy:91
     old "Blackjack hotkeys"
-    new "Blackjack"
+    new "Atajos de Blackjack"
 
     # game/screens.rpy:98
     old "Hit!"
-    new "¡Pegar!"
+    new "¡Otra carta!"
 
     # game/screens.rpy:101
     old "Stay"
-    new "Pasar"
+    new "Plantarse"
 
     # game/screens.rpy:178
     old "Nevermind."
-    new "No importa"
+    new "Déjalo."
 
     # game/screens.rpy:808
     old "History"
@@ -112,7 +112,7 @@ translate spanish strings:
 
     # game/screens.rpy:875
     old "New Game"
-    new "Nueva Partida"
+    new "Nueva partida"
 
     # game/screens.rpy:889
     old "Submods"
@@ -152,7 +152,7 @@ translate spanish strings:
 
     # game/screens.rpy:1259
     old "Menu icons"
-    new "Iconos del Menú"
+    new "Iconos del menú"
 
     # game/screens.rpy:1269
     old "Skip"
@@ -160,15 +160,15 @@ translate spanish strings:
 
     # game/screens.rpy:1270
     old "Unseen text"
-    new "Omitir texto no leído"
+    new "Texto no leído"
 
     # game/screens.rpy:1271
     old "After choices"
-    new "Omitir después de decisiones"
+    new "Después de las decisiones"
 
     # game/screens.rpy:1276
     old "Weather"
-    new "Clima"
+    new "Tiempo"
 
     # game/screens.rpy:1278
     old "Disabled"
@@ -188,7 +188,7 @@ translate spanish strings:
 
     # game/screens.rpy:1303
     old "Auto outfits"
-    new "Atuendos aleatorios"
+    new "Atuendos automáticos"
 
     # game/screens.rpy:1310
     old "Repeat topics"
@@ -196,7 +196,7 @@ translate spanish strings:
 
     # game/screens.rpy:1317
     old "Idles"
-    new "Hacer algo en inactividad"
+    new "Inactividad"
 
     # game/screens.rpy:1327
     old "Notifications"
@@ -208,7 +208,7 @@ translate spanish strings:
 
     # game/screens.rpy:1336
     old "Activity"
-    new "Todo lo demás"
+    new "Actividad"
 
     # game/screens.rpy:1347
     old "Blackjack"
@@ -216,7 +216,7 @@ translate spanish strings:
 
     # game/screens.rpy:1348
     old "Hand total"
-    new "Mano llena"
+    new "Total de la mano"
 
     # game/screens.rpy:1375
     old "Text Speed"
@@ -224,11 +224,11 @@ translate spanish strings:
 
     # game/screens.rpy:1379
     old "Auto-Forward Time"
-    new "Saltos de tiempo automáticos"
+    new "Tiempo de avance automático"
 
     # game/screens.rpy:1404
     old "Test"
-    new "Test"
+    new "Prueba"
 
     # game/screens.rpy:1407
     old "Voice Volume"
@@ -244,7 +244,7 @@ translate spanish strings:
 
     # game/screens.rpy:1563
     old "The dialogue history is empty."
-    new "La historia está vacía."
+    new "El historial está vacío."
 
     # game/screens.rpy:1669
     old "OK"
@@ -260,7 +260,7 @@ translate spanish strings:
 
     # game/screens.rpy:1375
     old "Random chatter: {0}"
-    new "Charla ocasional: {0}"
+    new "Charla aleatoria: {0}"
 
     # game/screens.rpy:1393
     old "Sunrise: {0}AM"

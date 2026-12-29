@@ -10,7 +10,7 @@ translate spanish headpats_start_ebbc48b3:
 translate spanish headpats_start_32364a90:
 
     # extend 1uwdemlsbl " D-{w=0.1}did you just say...?!"
-    extend 1uwdemlsbl " ¿A-{w=0.1}Acabas de decir...?!"
+    extend 1uwdemlsbl " ¡¿A-{w=0.1}Acabas de decir...?!"
 
 # game/scriptheadpats.rpy:57
 translate spanish headpats_start_5b3daf7d:
@@ -202,7 +202,7 @@ translate spanish headpats_milestone_500_d930846c:
 translate spanish headpats_milestone_500_a93bbcab:
 
     # n 3fcscafsbr "O-{w=0.2}once you get used to it."
-    n 3fcscafsbr "U-{w=0.2}Una vez te acostumbras."
+    n 3fcscafsbr "U-{w=0.2}Una vez que te acostumbras."
 
 # game/scriptheadpats.rpy:222
 translate spanish headpats_milestone_750_19e4ac9a:
@@ -268,7 +268,7 @@ translate spanish headpats_finished_dc43fb58:
 translate spanish headpats_finished_33538415:
 
     # n 1ksrssf "...{w=0.3}Thanks,{w=0.2} [player]."
-    n 1ksrssf "...{w=0.3} Gracias,{w=0.2} [player]."
+    n 1ksrssf "Eh...{w=0.3} gracias,{w=0.2} [player]."
 
 # game/scriptheadpats.rpy:268
 translate spanish headpats_finished_1734c889:
@@ -332,11 +332,11 @@ translate spanish strings:
 
     # game/scriptheadpats.rpy:273
     old "...Satisfied?"
-    new "¿Satisfecho"
+    new "¿Satisfech[end_letter_gender]?"
 
     # game/scriptheadpats.rpy:273
     old "Happy now,{w=0.2} [player]?"
-    new "¿Ya estás contento,{w=0.2} [player]?"
+    new "¿Ya estás content[end_letter_gender],{w=0.2} [player]?"
 
     # game/scriptheadpats.rpy:273
     old "...Y-{w=0.3}you're done now?"
@@ -364,7 +364,7 @@ translate spanish strings:
 
     # game/scriptheadpats.rpy:282
     old "T-{w=0.2}took you long enough."
-    new "T-{w=0.2}Te has tomado tu tiempo."
+    new "M-{w=0.2}Mira que has tardado."
 
     # game/scriptheadpats.rpy:282
     old "Finally..."

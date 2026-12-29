@@ -16,7 +16,7 @@ translate spanish event_caught_reading_manga_bb2cf764_1:
 translate spanish event_caught_reading_manga_991a55ad:
 
     # n "W-{w=0.2}wait...{w=0.3} what?!"
-    n "E-{w=0.2}Espera... {w=0.3}¿qué?"
+    n "E-{w=0.2}Espera... {w=0.3}¡¿qué?!"
 
 # game/scriptevents.rpy:770
 translate spanish event_caught_reading_manga_3f804d73:
@@ -46,7 +46,7 @@ translate spanish event_caught_reading_manga_3e34bb09:
 translate spanish event_caught_reading_manga_279d1ad4:
 
     # extend " {i}this{/i} is what I had to look forward to?"
-    extend " ¿esto es lo que tanto esperaba?"
+    extend " ¿para esto tanto esperar?"
 
 # game/scriptevents.rpy:775
 translate spanish event_caught_reading_manga_758a9fcd:
@@ -82,7 +82,7 @@ translate spanish event_caught_reading_manga_e06d25b2:
 translate spanish event_caught_reading_manga_f902e803:
 
     # n 1fllfu "Parfait Girls got a new editor,{w=0.3}{nw}"
-    n 1fllfu "Parfait Girls tiene nuevo editor,{w=0.3}{nw}"
+    n 1fllfu "Parfait Girls tiene un editor nuevo,{w=0.3}{nw}"
 
 # game/scriptevents.rpy:799
 translate spanish event_caught_reading_manga_62670af1:
@@ -100,7 +100,7 @@ translate spanish event_caught_reading_manga_58f3f47f:
 translate spanish event_caught_reading_manga_b968fa6c:
 
     # extend 1fcsfu " Have they even {i}read{/i} the series before?!"
-    extend 1fcsfu " ¿Acaso se han leído la serie antes?"
+    extend 1fcsfu " ¿Es que ni se han leído la serie?"
 
 # game/scriptevents.rpy:802
 translate spanish event_caught_reading_manga_0e6e259f:
@@ -124,7 +124,7 @@ translate spanish event_caught_reading_manga_66c1e7ef:
 translate spanish event_caught_reading_manga_bbba7e78:
 
     # n 1fcspo "Actually,{w=0.2} you know what?{w=0.5} It's fine."
-    n 1fcspo "En realidad,{w=0.2} ¿sabes qué?{w=0.5} Da igual."
+    n 1fcspo "Bueno,{w=0.2} ¿sabes qué?{w=0.5} Da igual."
 
 # game/scriptevents.rpy:806
 translate spanish event_caught_reading_manga_25f4c2f2:
@@ -142,7 +142,7 @@ translate spanish event_caught_reading_manga_1cd66daa:
 translate spanish event_caught_reading_manga_740f2462:
 
     # n 1nllpol "I'll just...{w=0.5}{nw}"
-    n 1nllpol "Simplemente voy a... {w=0.5}{nw}"
+    n 1nllpol "Voy a... {w=0.5}{nw}"
 
 # game/scriptevents.rpy:809
 translate spanish event_caught_reading_manga_9ee6a3bc:
@@ -190,7 +190,7 @@ translate spanish event_caught_writing_poetry_bb2cf764_1:
 translate spanish event_caught_writing_poetry_4d59019a:
 
     # n "Nnnnnn-!"
-    n "¡Ññññññ...!"
+    n "¡Nnnnnn-!"
 
 # game/scriptevents.rpy:849
 translate spanish event_caught_writing_poetry_1437b15d:
@@ -292,7 +292,7 @@ translate spanish event_relationship_doubts_bb2cf764_1:
 translate spanish event_relationship_doubts_34e80aed:
 
     # n "What is even the {i}point{/i} of this..."
-    n "¿De qué sirve siquiera esto...?"
+    n "¿Para qué sirve esto siquiera...?"
 
 # game/scriptevents.rpy:913
 translate spanish event_relationship_doubts_527e1928:
@@ -358,7 +358,7 @@ translate spanish event_relationship_doubts_42f93f6b:
 translate spanish event_relationship_doubts_672f9fe8:
 
     # n 4fcsantsa "Yeah, that's {i}just{/i} what I need right now."
-    n 4fcsantsa "Sí, justo lo que necesitaba ahora mismo."
+    n 4fcsantsa "Sí, justo lo que me hacía falta ahora mismo."
 
 # game/scriptevents.rpy:962
 translate spanish event_code_fiddling_bb2cf764:
@@ -394,7 +394,7 @@ translate spanish event_code_fiddling_a89310f2:
 translate spanish event_code_fiddling_2729f416:
 
     # extend " if I just...{w=1.5}{nw}"
-    extend " si simplemente... {w=1.5}{nw}"
+    extend " si... {w=1.5}{nw}"
 
 # game/scriptevents.rpy:968
 translate spanish event_code_fiddling_44d5a84b:
@@ -418,7 +418,7 @@ translate spanish event_code_fiddling_123d8feb:
 translate spanish event_code_fiddling_bb9bc1ad:
 
     # extend " Crap,{w=0.3} that {i}hurt{/i}!"
-    extend " Mierda,{w=0.3} ¡eso ha dolido!"
+    extend " Mierda,{w=0.3} ¡cómo ha dolido!"
 
 # game/scriptevents.rpy:977
 translate spanish event_code_fiddling_9ddd1f08:
@@ -430,7 +430,7 @@ translate spanish event_code_fiddling_9ddd1f08:
 translate spanish event_code_fiddling_3c3337a4:
 
     # n "How the hell did Monika manage this all the time?"
-    n "¿Cómo narices se las apañaba Monika con esto todo el tiempo?"
+    n "¿Cómo narices se las apañaba Monika siempre con esto?"
 
 # game/scriptevents.rpy:979
 translate spanish event_code_fiddling_4759885e:
@@ -508,7 +508,7 @@ translate spanish event_code_fiddling_c7c7dba0:
 translate spanish event_code_fiddling_6711d61c:
 
     # n 1fsrpo "Hello to you too,{w=0.2} dummy..."
-    n 1fsrpo "Hola a ti también,{w=0.2} tont[end_letter_gender]..."
+    n 1fsrpo "Pues hola,{w=0.2} tont[end_letter_gender]..."
 
 # game/scriptevents.rpy:1050
 translate spanish event_not_ready_yet_f21a2aee:
@@ -568,7 +568,7 @@ translate spanish event_not_ready_yet_4fbb2124:
 translate spanish event_not_ready_yet_08c16363:
 
     # n 4uskemfeexsbr "I-{w=0.3}I gotta get ready!"
-    n 4uskemfeexsbr "¡T-{w=0.3}Tengo que arreglarme!"
+    n 4uskemfeexsbr "¡T-{w=0.3}Tengo que prepararme!"
 
 # game/scriptevents.rpy:1082
 translate spanish event_not_ready_yet_e278441e:
@@ -616,7 +616,7 @@ translate spanish event_renpy_for_dummies_f5f5411e:
 translate spanish event_renpy_for_dummies_5c4c6263:
 
     # extend " labels exist as program points to be called or jumped to,{w=1.5}{nw}"
-    extend " las etiquetas existen como puntos del programa para ser llamadas o a los que saltar,{w=1.5}{nw}"
+    extend " las etiquetas son puntos del programa a los que se puede llamar o saltar,{w=1.5}{nw}"
 
 # game/scriptevents.rpy:1113
 translate spanish event_renpy_for_dummies_eaf3d868:
@@ -682,7 +682,7 @@ translate spanish event_renpy_for_dummies_bb2cf764_4:
 translate spanish event_renpy_for_dummies_0b7c056c:
 
     # n "Yep!{w=1.5}{nw}"
-    n "¡Yep!{w=1.5}{nw}"
+    n "¡Pues sí!{w=1.5}{nw}"
 
 # game/scriptevents.rpy:1135
 translate spanish event_renpy_for_dummies_839bccb0:
@@ -742,7 +742,7 @@ translate spanish event_renpy_for_dummies_e75da6e1:
 translate spanish event_renpy_for_dummies_011c2ba6:
 
     # extend 1fllpo " This book is trash anyway."
-    extend 1fllpo " Este libro es basura de todos modos."
+    extend 1fllpo " Total, este libro es basura."
 
 # game/scriptevents.rpy:1165
 translate spanish event_renpy_for_dummies_71332dec:
@@ -832,7 +832,7 @@ translate spanish event_reading_a_la_mode_1b9c604e:
 translate spanish event_reading_a_la_mode_3ea2f16e:
 
     # n 1nsrss "I was just catching up on some reading time..."
-    n 1nsrss "Estaba poniéndome al día con la lectura..."
+    n 1nsrss "Estaba aprovechando para leer un rato..."
 
 # game/scriptevents.rpy:1223
 translate spanish event_reading_a_la_mode_f04290f1:
@@ -850,7 +850,7 @@ translate spanish event_reading_a_la_mode_5e226e2b:
 translate spanish event_reading_a_la_mode_ce1862c9:
 
     # extend 1fchsm " I'm just gonna mark my place real quick,{w=0.2} one sec..."
-    extend 1fchsm " Voy a marcar la página un momento,{w=0.2} espera..."
+    extend 1fchsm " Voy a marcar por dónde voy,{w=0.2} un segundo..."
 
 # game/scriptevents.rpy:1237
 translate spanish event_reading_a_la_mode_81b7b303:
@@ -940,7 +940,7 @@ translate spanish event_drinking_strawberry_milkshake_85772e31:
 translate spanish event_drinking_strawberry_milkshake_c05a800a:
 
     # n 4flrpo "At least let me finish up here real quick..."
-    n 4flrpo "Al menos déjame que me termine esto un momento..."
+    n 4flrpo "Al menos déjame acabarme esto, un momento..."
 
 # game/scriptevents.rpy:1304
 translate spanish event_drinking_strawberry_milkshake_a6ba7b62:
@@ -1000,7 +1000,7 @@ translate spanish event_step_by_step_manga_61df0e18:
 translate spanish event_step_by_step_manga_898c98f5:
 
     # n "I feel like I'm gonna vomit rainbows or something!"
-    n "¡Siento que voy a vomitar arcoíris o algo así!"
+    n "¡Creo que voy a vomitar arcoíris o algo!"
 
 # game/scriptevents.rpy:1340
 translate spanish event_step_by_step_manga_f8141ca6:
@@ -1012,13 +1012,13 @@ translate spanish event_step_by_step_manga_f8141ca6:
 translate spanish event_step_by_step_manga_fb1aa1e1:
 
     # n "A-{w=0.3}alright,{w=0.2} enough drooling over the art!{w=1.5}{nw}"
-    n "V-{w=0.3}Vale,{w=0.2} ¡basta de babear con el dibujo! {w=1.5}{nw}"
+    n "V-{w=0.3}Vale,{w=0.2} ¡deja de babear por el dibujo! {w=1.5}{nw}"
 
 # game/scriptevents.rpy:1342
 translate spanish event_step_by_step_manga_03e6b335:
 
     # extend " You got this thing for a reason,{w=0.2} Natsuki..."
-    extend " te compraste esto por una razón,{w=0.2} Natsuki..."
+    extend " Te compraste esto por una razón,{w=0.2} Natsuki..."
 
 # game/scriptevents.rpy:1343
 translate spanish event_step_by_step_manga_baa266de:
@@ -1030,7 +1030,7 @@ translate spanish event_step_by_step_manga_baa266de:
 translate spanish event_step_by_step_manga_532da102:
 
     # n "Improve my daily confidence,{w=0.3} huh?{w=1.5}{nw}"
-    n "Mejorar mi confianza día a día,{w=0.3} ¿eh? {w=1.5}{nw}"
+    n "Ganar confianza día a día,{w=0.3} ¿eh? {w=1.5}{nw}"
 
 # game/scriptevents.rpy:1345
 translate spanish event_step_by_step_manga_d2f386d5:
@@ -1054,7 +1054,7 @@ translate spanish event_step_by_step_manga_c822f713:
 translate spanish event_step_by_step_manga_c30dbda6:
 
     # extend 1fbkwrf " D-{w=0.3}do you really have to barge in like that {i}every{/i} time?"
-    extend 1fbkwrf " ¿D-{w=0.3}De verdad tienes que entrar así siempre?"
+    extend 1fbkwrf " ¿D-{w=0.3}De verdad tienes que irrumpir así siempre?"
 
 # game/scriptevents.rpy:1368
 translate spanish event_step_by_step_manga_0f50cdf5:
@@ -1120,7 +1120,7 @@ translate spanish event_step_by_step_manga_0e5f1fe5:
 translate spanish event_step_by_step_manga_bd9e938d:
 
     # n 1fcsunf "Nnnnnn-!"
-    n 1fcsunf "¡Ññññññ...!"
+    n 1fcsunf "¡Nnnnnn-!"
 
 # game/scriptevents.rpy:1379
 translate spanish event_step_by_step_manga_e8e32de6:
@@ -1132,7 +1132,7 @@ translate spanish event_step_by_step_manga_e8e32de6:
 translate spanish event_step_by_step_manga_92db2f1e:
 
     # extend 1fllemlsbl " That's all it is!"
-    extend 1fllemlsbl " ¡Eso es todo!"
+    extend 1fllemlsbl " ¡Y ya está!"
 
 # game/scriptevents.rpy:1381
 translate spanish event_step_by_step_manga_dca0cb47:
@@ -1192,7 +1192,7 @@ translate spanish event_step_by_step_manga_38d82d51:
 translate spanish event_step_by_step_manga_f47e96a2:
 
     # n 1fcsajl "Never forget that."
-    n 1fcsajl "No lo olvides nunca."
+    n 1fcsajl "Nunca lo olvides."
 
 # game/scriptevents.rpy:1402
 translate spanish event_step_by_step_manga_0023cc85:
@@ -1234,7 +1234,7 @@ translate spanish event_eyewear_problems_02564096:
 translate spanish event_eyewear_problems_21462545:
 
     # extend " I {i}know{/i} I left them here!"
-    extend " ¡sé que las dejé aquí!"
+    extend " ¡Sé que las dejé aquí!"
 
 # game/scriptevents.rpy:1454
 translate spanish event_eyewear_problems_64f87247:
@@ -1252,7 +1252,7 @@ translate spanish event_eyewear_problems_71063f03:
 translate spanish event_eyewear_problems_804584a9:
 
     # extend " It's not like anyone's even {i}here{/i} to mess around with my things any more!"
-    extend " ¡si ya no hay nadie aquí para trastear con mis cosas!"
+    extend " ¡Si ya no hay nadie aquí para trastear con mis cosas!"
 
 # game/scriptevents.rpy:1466
 translate spanish event_eyewear_problems_07fa103e:
@@ -1264,7 +1264,7 @@ translate spanish event_eyewear_problems_07fa103e:
 translate spanish event_eyewear_problems_126c83f8:
 
     # extend " I {i}knew{/i} I shouldn't have let Sayori borrow my desk for all the club stuff..."
-    extend " sabía que no debería haberle dejado mi pupitre a Sayori para las cosas del club..."
+    extend " sabía que no debería haberle dejado mi pupitre a Sayori para los trastos del club..."
 
 # game/scriptevents.rpy:1468
 translate spanish event_eyewear_problems_027c0974:
@@ -1276,7 +1276,7 @@ translate spanish event_eyewear_problems_027c0974:
 translate spanish event_eyewear_problems_1c5441e6:
 
     # n "And are these...{w=1} {i}candy wrappers{/i}?!"
-    n "¿Y esto son... {w=1} envoltorios de caramelos?"
+    n "¿Y estos son... {w=1} envoltorios de caramelos?"
 
 # game/scriptevents.rpy:1475
 translate spanish event_eyewear_problems_0582133e:
@@ -1294,7 +1294,7 @@ translate spanish event_eyewear_problems_87b37efd:
 translate spanish event_eyewear_problems_b05bb9f7:
 
     # extend " {b}trash{/b}{w=0.33}{nw}"
-    extend " {b}cubo{/b}{w=0.33}{nw}"
+    extend " ¡{b}cubo{/b}{w=0.33}{nw}"
 
 # game/scriptevents.rpy:1478
 translate spanish event_eyewear_problems_b36c31ae:
@@ -1324,7 +1324,7 @@ translate spanish event_eyewear_problems_033cc264:
 translate spanish event_eyewear_problems_0f10fb32:
 
     # n "I can...{w=0.5} just about...{w=0.5} reach the back...!"
-    n "Puedo...{w=0.5} casi...{w=0.5} llegar al fondo...!"
+    n "Ya casi...{w=0.5} casi...{w=0.5} llego al fondo...!"
 
 # game/scriptevents.rpy:1502
 translate spanish event_eyewear_problems_1b0682ed:
@@ -1402,7 +1402,7 @@ translate spanish event_eyewear_problems_d752b04a:
 translate spanish event_eyewear_problems_155b077a:
 
     # extend 2fsqsglsbr " didn't {i}you{/i} pick a fine time to show up."
-    extend 2fsqsglsbr " has elegido un buen momento para aparecer."
+    extend 2fsqsglsbr " menudo momento has elegido para aparecer."
 
 # game/scriptevents.rpy:1532
 translate spanish event_eyewear_problems_bdc6b6d9:
@@ -1414,7 +1414,7 @@ translate spanish event_eyewear_problems_bdc6b6d9:
 translate spanish event_eyewear_problems_eb6e6898:
 
     # n 2tsqsslsbr "...So,{w=0.3} [player]?{w=1}{nw}"
-    n 2tsqsslsbr "Entonces... {w=0.3} ¿[player]?{w=1}{nw}"
+    n 2tsqsslsbr "Bueno... {w=0.3} ¿[player]?{w=1}{nw}"
 
 # game/scriptevents.rpy:1534
 translate spanish event_eyewear_problems_15e89b0f:
@@ -1456,7 +1456,7 @@ translate spanish event_eyewear_problems_19a89210:
 translate spanish event_eyewear_problems_2549e6db:
 
     # n 2nchgnleme "Nope!{w=0.5}{nw}"
-    n 2nchgnleme "¡Nop!{w=0.5}{nw}"
+    n 2nchgnleme "¡No!{w=0.5}{nw}"
 
 # game/scriptevents.rpy:1542
 translate spanish event_eyewear_problems_6c0e86ea:
@@ -1510,7 +1510,7 @@ translate spanish event_eyewear_problems_3052760a:
 translate spanish event_eyewear_problems_8061a8bc:
 
     # n 4fcsanf "Nnnnn...!"
-    n 4fcsanf "¡Ñññññ...!"
+    n 4fcsanf "¡Nnnnn-!"
 
 # game/scriptevents.rpy:1562
 translate spanish event_eyewear_problems_5ad42e16:
@@ -1552,7 +1552,7 @@ translate spanish event_eyewear_problems_43412de4:
 translate spanish event_eyewear_problems_0443fc6e:
 
     # n 2fcsgslsbr "I know,{w=0.33} okay?!"
-    n 2fcsgslsbr "¡Lo sé,{w=0.33} ¿vale?!"
+    n 2fcsgslsbr "Lo sé,{w=0.33} ¡¿vale?!"
 
 # game/scriptevents.rpy:1575
 translate spanish event_eyewear_problems_886b0c31:
@@ -1564,13 +1564,13 @@ translate spanish event_eyewear_problems_886b0c31:
 translate spanish event_eyewear_problems_fca6cd7c:
 
     # n 2fslsrl "They {i}never{/i} have."
-    n 2fslsrl "Nunca lo han hecho."
+    n 2fslsrl "Nunca me han quedado bien."
 
 # game/scriptevents.rpy:1577
 translate spanish event_eyewear_problems_e6cd4053:
 
     # n 1ksrbol "And to think I wasted all that time trying to find them,{w=0.2} too..."
-    n 1ksrbol "Y pensar que he perdido todo el tiempo buscándolas..."
+    n 1ksrbol "Y pensar que he perdido todo ese tiempo buscándolas..."
 
 # game/scriptevents.rpy:1578
 translate spanish event_eyewear_problems_e6aae417:
@@ -1588,13 +1588,13 @@ translate spanish event_eyewear_problems_ec6a53c3:
 translate spanish event_eyewear_problems_1f3e62da:
 
     # n 4kllpul "...You really think so,{w=0.75}{nw}"
-    n 4kllpul "¿De verdad lo crees?{w=0.75}{nw}"
+    n 4kllpul "¿De verdad lo crees,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1586
 translate spanish event_eyewear_problems_24e68f2f:
 
     # extend 4knmpul " [player]?"
-    extend 4knmpul " ¿[player]?"
+    extend 4knmpul " [player]?"
 
 # game/scriptevents.rpy:1587
 translate spanish event_eyewear_problems_42555909:
@@ -1612,13 +1612,13 @@ translate spanish event_eyewear_problems_d9b82e62:
 translate spanish event_eyewear_problems_eb0ed5a3:
 
     # n 1fsldvlsbr "...Then I guess that at least wasn't a {i}total{/i} waste of time."
-    n 1fsldvlsbr "Supongo que entonces no ha sido una pérdida de tiempo total."
+    n 1fsldvlsbr "Supongo que no ha sido perder el tiempo del todo, entonces."
 
 # game/scriptevents.rpy:1590
 translate spanish event_eyewear_problems_88c1baeb:
 
     # n 2fcsajlsbr "Not that I {i}don't{/i} think I look good in them too,{w=0.5}{nw}"
-    n 2fcsajlsbr "No es que yo no crea que me quedan bien también,{w=0.5}{nw}"
+    n 2fcsajlsbr "No es que a mí no me parezca que me quedan bien,{w=0.5}{nw}"
 
 # game/scriptevents.rpy:1591
 translate spanish event_eyewear_problems_01adb951:
@@ -1642,7 +1642,7 @@ translate spanish event_eyewear_problems_75a5b257:
 translate spanish event_eyewear_problems_96b58caa:
 
     # extend 2flrpolsbl " I {i}did{/i} pick them,{w=0.2} a-{w=0.2}after all."
-    extend 2flrpolsbl " al fin y al cabo las elegí yo."
+    extend 2flrpolsbl " Al fin y al cabo las elegí yo."
 
 # game/scriptevents.rpy:1597
 translate spanish event_eyewear_problems_e524ee77:
@@ -1660,7 +1660,7 @@ translate spanish event_eyewear_problems_87c9aefb:
 translate spanish event_eyewear_problems_df43a9b4:
 
     # extend 4fllgslsbl " duh!"
-    extend 4fllgslsbl " ¡obvio!"
+    extend 4fllgslsbl " ¡pues claro!"
 
 # game/scriptevents.rpy:1602
 translate spanish event_eyewear_problems_1b079780:
@@ -1678,7 +1678,7 @@ translate spanish event_eyewear_problems_0604d4d5:
 translate spanish event_eyewear_problems_d315eb4c:
 
     # extend 2fllemlsbr " You didn't seriously think I'd pick something that {i}wouldn't{/i} show off my sense of style,{w=0.75}{nw}"
-    extend 2fllemlsbr " no pensarías de verdad que iba a elegir algo que no resaltara mi estilo,{w=0.75}{nw}"
+    extend 2fllemlsbr " no pensarías en serio que iba a elegir algo que no resaltara mi estilo,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1605
 translate spanish event_eyewear_problems_6761da47:
@@ -1738,7 +1738,7 @@ translate spanish event_eyewear_problems_a60c8d73:
 translate spanish event_eyewear_problems_ab7c2f3e:
 
     # n 2fnmwrl "And as if you acting like a jerk {i}isn't{/i}?"
-    n 2fnmwrl "¿Y como si que tú te comportes como un idiota no lo fuera?"
+    n 2fnmwrl "¿Y comportarte así de idiota no lo es?"
 
 # game/scriptevents.rpy:1621
 translate spanish event_eyewear_problems_5ac02487:
@@ -1762,7 +1762,7 @@ translate spanish event_eyewear_problems_925e14bf:
 translate spanish event_eyewear_problems_e250efa2:
 
     # extend 2fsqemlsbr " The silent act {i}definitely{/i} isn't helping,"
-    extend 2fsqemlsbr " Hacerte el mudo no ayuda para nada,"
+    extend 2fsqemlsbr " Quedarte callad[end_letter_gender] no ayuda para nada,"
 
 # game/scriptevents.rpy:1627
 translate spanish event_eyewear_problems_1d08b876:
@@ -1780,7 +1780,7 @@ translate spanish event_eyewear_problems_51846bee:
 translate spanish event_eyewear_problems_74a26fd7:
 
     # extend 2fllsll " At least I know where they are now,"
-    extend 2fllsll " al menos ahora sé dónde están,"
+    extend 2fllsll " Al menos ahora sé dónde están,"
 
 # game/scriptevents.rpy:1631
 translate spanish event_eyewear_problems_30712fe6:
@@ -1846,7 +1846,7 @@ translate spanish event_eyewear_problems_ed1e54fd:
 translate spanish event_eyewear_problems_86f9f511:
 
     # n 3fslsslsbr "I think that's about enough of that{w=0.75}{nw}"
-    n 3fslsslsbr "creo que ya hay suficiente de ese{w=0.75}{nw}"
+    n 3fslsslsbr "Creo que ya basta de ese{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1656
 translate spanish event_eyewear_problems_e7b67e39:
@@ -1936,7 +1936,7 @@ translate spanish event_wintendo_twitch_battery_dead_09e9b37e:
 translate spanish event_wintendo_twitch_battery_dead_ee1fceb5:
 
     # n "Get out of my way!{w=0.75}{nw}"
-    n "¡Quitad de en medio!{w=0.75}{nw}"
+    n "¡Apartaos de en medio!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1707
 translate spanish event_wintendo_twitch_battery_dead_0853fa91:
@@ -2134,7 +2134,7 @@ translate spanish event_wintendo_twitch_battery_dead_02e66346:
 translate spanish event_wintendo_twitch_battery_dead_d536f9cf:
 
     # extend 1flrdvlsbr " I'm almost done anyway."
-    extend 1flrdvlsbr " Ya casi he terminado de todos modos."
+    extend 1flrdvlsbr " Total, ya casi he terminado."
 
 # game/scriptevents.rpy:1761
 translate spanish event_wintendo_twitch_battery_dead_f4fd1a44:
@@ -2218,13 +2218,13 @@ translate spanish event_wintendo_twitch_battery_dead_6f6b82bb:
 translate spanish event_wintendo_twitch_battery_dead_80ce817c:
 
     # n 2fdteml "This stays between us."
-    n 2fdteml "Que esto quede entre nosotros."
+    n 2fdteml "Que esto quede entre nosotr[end_letter_gender]s."
 
 # game/scriptevents.rpy:1786
 translate spanish event_wintendo_twitch_battery_dead_a6ff697b:
 
     # n 2fsqfrlsbl "Got it?"
-    n 2fsqfrlsbl "¿Entendido?"
+    n 2fsqfrlsbl "¿Entendid[end_letter_gender]?"
 
 # game/scriptevents.rpy:1787
 translate spanish event_wintendo_twitch_battery_dead_3cbadf30:
@@ -2242,7 +2242,7 @@ translate spanish event_wintendo_twitch_battery_dead_b14e2a45:
 translate spanish event_wintendo_twitch_battery_dead_5241d613:
 
     # extend 2tsqsllsbl " What's new,{w=0.2} [player]?"
-    extend 2tsqsllsbl " ¿qué hay de nuevo,{w=0.2} [player]?"
+    extend 2tsqsllsbl " ¿Qué hay de nuevo,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:1809
 translate spanish event_wintendo_twitch_game_over_bb2cf764:
@@ -2374,7 +2374,7 @@ translate spanish event_wintendo_twitch_game_over_371c2388:
 translate spanish event_wintendo_twitch_game_over_9579a12f:
 
     # n 1fcsemsbl "Are.{w=0.75}{nw}"
-    n 1fcsemsbl "¿Me.{w=0.75}{nw}"
+    n 1fcsemsbl "¡¿Me.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1866
 translate spanish event_wintendo_twitch_game_over_ee9b611f:
@@ -2404,7 +2404,7 @@ translate spanish event_wintendo_twitch_game_over_80bd96f2:
 translate spanish event_wintendo_twitch_game_over_aa51df3c:
 
     # n 1fcswrlsbr "Y-{w=0.2}you totally threw off my groove!{w=0.75}{nw}"
-    n 1fcswrlsbr "¡M-{w=0.2}Me has cortado el ritmo totalmente!{w=0.75}{nw}"
+    n 1fcswrlsbr "¡M-{w=0.2}Me has cortado el ritmo por completo!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1872
 translate spanish event_wintendo_twitch_game_over_75a994e2:
@@ -2464,7 +2464,7 @@ translate spanish event_wintendo_twitch_game_over_f94c9c4a:
 translate spanish event_wintendo_twitch_game_over_ed1b7a49:
 
     # n 1ccspol "A-{w=0.2}as if I'd seriously let some minor setback annoy me {i}that{/i} much."
-    n 1ccspol "C-{w=0.2}Como si fuera a dejar que un pequeño contratiempo me molestara tanto."
+    n 1ccspol "C-{w=0.2}Como si fuera a dejar que un contratiempo de nada me molestara tanto."
 
 # game/scriptevents.rpy:1892
 translate spanish event_wintendo_twitch_game_over_fa65eb22:
@@ -2482,13 +2482,13 @@ translate spanish event_wintendo_twitch_game_over_ac3adf30:
 translate spanish event_wintendo_twitch_game_over_15bf0379:
 
     # extend 2nsqtrl " Hope you're buckled up."
-    extend 2nsqtrl " Espero que tengas el cinturón abrochado."
+    extend 2nsqtrl " Prepárate bien."
 
 # game/scriptevents.rpy:1895
 translate spanish event_wintendo_twitch_game_over_7bb7f1a6:
 
     # n 2nsrpol "...'Cause now you owe me {i}twice{/i} as much fun today to make up for that."
-    n 2nsrpol "Porque ahora me debes el doble de diversión hoy para compensar eso."
+    n 2nsrpol "Porque ahora, para compensarlo, me debes el doble de diversión hoy."
 
 # game/scriptevents.rpy:1896
 translate spanish event_wintendo_twitch_game_over_5de94f3f:
@@ -2506,7 +2506,7 @@ translate spanish event_wintendo_twitch_game_over_a3947a8d:
 translate spanish event_wintendo_twitch_game_over_f9ab9c28:
 
     # extend 3fcspolesi " Get to it then,{w=0.2} [player]!{w=0.75}{nw}"
-    extend 3fcspolesi " ¡Ponte a ello entonces,{w=0.2} [player]!{w=0.75}{nw}"
+    extend 3fcspolesi " ¡Pues ponte a ello,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1899
 translate spanish event_wintendo_twitch_game_over_4257c13a:
@@ -2542,7 +2542,7 @@ translate spanish event_warm_package_e700ad8d:
 translate spanish event_warm_package_486e9ad2:
 
     # n "It's always freezing here when it does that!{w=1} I don't even {i}have{/i} a radiator to turn on!"
-    n "¡Siempre hace un frío que pela aquí cuando pasa eso!{w=1} ¡Ni siquiera tengo radiador para encender!"
+    n "¡Siempre hace un frío que pela aquí cuando pasa eso!{w=1} ¡Ni siquiera tengo un radiador que encender!"
 
 # game/scriptevents.rpy:1930
 translate spanish event_warm_package_9ddd1f08:
@@ -2578,7 +2578,7 @@ translate spanish event_warm_package_a8557d5c:
 translate spanish event_warm_package_ab5a6157:
 
     # n "How is this not enough?{w=1} I'm {i}still{/i} freezing my butt off!"
-    n "¿Cómo no es suficiente?{w=1} ¡Todavía me estoy congelando!"
+    n "¿Cómo no es suficiente?{w=1} ¡Me estoy congelando el culo todavía!"
 
 # game/scriptevents.rpy:1949
 translate spanish event_warm_package_f45ef72e:
@@ -2590,7 +2590,7 @@ translate spanish event_warm_package_f45ef72e:
 translate spanish event_warm_package_5b484f63:
 
     # n "You'd think the {i}star{/i} of the debate club would have at least {i}tried{/i} to talk our way into a warm clubroom."
-    n "Uno pensaría que la estrella del club de debate habría intentado al menos conseguirnos una sala calentita."
+    n "Con lo estrella que es del club de debate, al menos podría haber intentado conseguirnos una sala calentita."
 
 # game/scriptevents.rpy:1951
 translate spanish event_warm_package_13df17b9:
@@ -2614,7 +2614,7 @@ translate spanish event_warm_package_8775bcbe:
 translate spanish event_warm_package_0624b33b:
 
     # n "...Wait.{w=1} How did {i}you{/i} survive being in a classroom with Sayori around...?"
-    n "Espera.{w=1} ¿Cómo has sobrevivido tú a estar en un aula con Sayori...?"
+    n "Espera.{w=1} ¿Cómo has sobrevivido tú en un aula con Sayori...?"
 
 # game/scriptevents.rpy:1959
 translate spanish event_warm_package_bb2cf764_2:
@@ -2650,7 +2650,7 @@ translate spanish event_warm_package_b2cb6dc9:
 translate spanish event_warm_package_c53cc1c6:
 
     # n "As if being stuck here wasn't enough of a cold shoulder..."
-    n "Como si estar atrapada aquí no fuera ya bastante desplante..."
+    n "Como si estar atrapada aquí no fuera ya desplante suficiente..."
 
 # game/scriptevents.rpy:1968
 translate spanish event_warm_package_5db0124c:
@@ -2662,7 +2662,7 @@ translate spanish event_warm_package_5db0124c:
 translate spanish event_warm_package_856ac192:
 
     # n "Forget frostbite!{w=0.3} I'm getting frost-{w=0.5}{i}butt{/i}!{w=1} I am {i}so{/i} done with this..."
-    n "¡Olvida la congelación!{w=0.3} ¡Se me está congelando el culo!{w=1} Estoy harta de esto..."
+    n "¡Qué congelación ni qué narices!{w=0.3} ¡Se me está congelando el culo!{w=1} Estoy harta de esto..."
 
 # game/scriptevents.rpy:1970
 translate spanish event_warm_package_bb2cf764_4:
@@ -2692,13 +2692,13 @@ translate spanish event_warm_package_66dc045d:
 translate spanish event_warm_package_f9960d43:
 
     # n "Look at all this junk!{w=0.75} Sheesh..."
-    n "¡Mira toda esta basura!{w=0.75} Madre mía..."
+    n "¡Mira todos estos trastos!{w=0.75} Madre mía..."
 
 # game/scriptevents.rpy:1982
 translate spanish event_warm_package_42f0cf0c:
 
     # n "...No wonder all my stuff kept getting lost in here."
-    n "No me extraña que se me perdieran las cosas aquí."
+    n "No me extraña que se me estuvieran perdiendo las cosas aquí."
 
 # game/scriptevents.rpy:1984
 translate spanish event_warm_package_bb2cf764_5:
@@ -2740,7 +2740,7 @@ translate spanish event_warm_package_64b7b69d:
 translate spanish event_warm_package_9e621c33:
 
     # n "...Eh?{w=0.75} What do we have here...?"
-    n "¿Eh?{w=0.75} ¿Qué tenemos aquí...?"
+    n "¿Eh?{w=0.75} ¿Qué hay aquí...?"
 
 # game/scriptevents.rpy:2001
 translate spanish event_warm_package_a7dce4fa_2:
@@ -2770,7 +2770,7 @@ translate spanish event_warm_package_6ae31a33:
 translate spanish event_warm_package_35759540:
 
     # n "Aha!{w=0.75} There we go.{w=1} Come to mama..."
-    n "¡Ajá!{w=0.75} Ahí está.{w=1} Ven con mami..."
+    n "¡Ajá!{w=0.75} Ahí está.{w=1} Ven aquí..."
 
 # game/scriptevents.rpy:2010
 translate spanish event_warm_package_bb2cf764_7:
@@ -2782,19 +2782,19 @@ translate spanish event_warm_package_bb2cf764_7:
 translate spanish event_warm_package_7ba45386:
 
     # n "Ugh...{w=0.75} I {i}seriously{/i} cannot believe my luck sometimes."
-    n "Buf... {w=0.75} A veces de verdad que no me creo mi suerte."
+    n "Buf... {w=0.75} A veces no me creo la suerte que tengo."
 
 # game/scriptevents.rpy:2012
 translate spanish event_warm_package_d9b30c8d:
 
     # n "Out of all the places I could have been stuck inside for {i}literally forever...{/i}"
-    n "De todos los sitios en los que podría haberme quedado atrapada literalmente para siempre..."
+    n "De todos los sitios donde podría haberme quedado atrapada para siempre..."
 
 # game/scriptevents.rpy:2013
 translate spanish event_warm_package_50b894f5:
 
     # n "Did it {i}really{/i} have to be the one classroom {i}without{/i} central heating?!"
-    n "¡¿Tenía que ser de verdad en la única aula sin calefacción central?!"
+    n "¡¿Tenía que ser justo la única aula sin calefacción central?!"
 
 # game/scriptevents.rpy:2014
 translate spanish event_warm_package_b66f2b23:
@@ -2824,7 +2824,7 @@ translate spanish event_warm_package_2392651e:
 translate spanish event_warm_package_dc398487:
 
     # n "Man,{w=0.2} I honestly forgot just how much junk is back here..."
-    n "Madre mía,{w=0.2} se me había olvidado cuánta basura hay aquí detrás..."
+    n "Madre mía,{w=0.2} se me había olvidado cuántos trastos hay aquí detrás..."
 
 # game/scriptevents.rpy:2030
 translate spanish event_warm_package_625785cc:
@@ -2854,7 +2854,7 @@ translate spanish event_warm_package_bb2cf764_9:
 translate spanish event_warm_package_5fe57f04:
 
     # n "...{b}Definitely{/b}{w=0.25} Yuri's."
-    n "{b}Definitivamente{/b}{w=0.25} de Yuri."
+    n "{b}Seguro{/b}{w=0.25} que de Yuri."
 
 # game/scriptevents.rpy:2043
 translate spanish event_warm_package_bb2cf764_10:
@@ -2866,7 +2866,7 @@ translate spanish event_warm_package_bb2cf764_10:
 translate spanish event_warm_package_8698cb8f:
 
     # n "Aha!{w=0.2} I knew it!{w=1} Take {i}that{/i},{w=0.2} academy uniform guidelines!"
-    n "¡Ajá!{w=0.2} ¡Lo sabía!{w=1} ¡Toma esa,{w=0.2} normativa de uniforme de la academia!"
+    n "¡Ajá!{w=0.2} ¡Lo sabía!{w=1} ¡Toma esa,{w=0.2} normas del uniforme de la academia!"
 
 # game/scriptevents.rpy:2048
 translate spanish event_warm_package_78704b15:
@@ -2956,7 +2956,7 @@ translate spanish event_warm_package_99ff40f4:
 translate spanish event_warm_package_847835d4:
 
     # n 4nchts "Is that a hint of {i}jealousy{/i} I spy there,{w=0.2} [player]?{w=1}{nw}"
-    n 4nchts "¿Es eso un poco de envidia lo que veo,{w=0.2} [player]?{w=1}{nw}"
+    n 4nchts "¿Eso que veo es un poco de envidia,{w=0.2} [player]?{w=1}{nw}"
 
 # game/scriptevents.rpy:2082
 translate spanish event_warm_package_830cc8ba:
@@ -2968,13 +2968,13 @@ translate spanish event_warm_package_830cc8ba:
 translate spanish event_warm_package_735b21a8:
 
     # n 2uchgn "Well,{w=0.2} can't say I blame you!"
-    n 2uchgn "Bueno,{w=0.2} ¡no puedo culparte!"
+    n 2uchgn "Bueno,{w=0.2} ¡no te culpo!"
 
 # game/scriptevents.rpy:2084
 translate spanish event_warm_package_aaf3a9f3:
 
     # n 2fllbg "I mean...{w=0.5}{nw}"
-    n 2fllbg "Quiero decir... {w=0.5}{nw}"
+    n 2fllbg "O sea... {w=0.5}{nw}"
 
 # game/scriptevents.rpy:2085
 translate spanish event_warm_package_b8e7d001:
@@ -3064,13 +3064,13 @@ translate spanish event_warm_package_c9bd04d6:
 translate spanish event_warm_package_746a1fa1:
 
     # extend 4fsqss " as much as I'm sure you'd {i}love{/i} to share this with me,{w=0.2} [player]..."
-    extend 4fsqss " por mucho que estoy segura de que te encantaría compartir esto conmigo,{w=0.2} [player]..."
+    extend 4fsqss " aunque sé que te encantaría compartir esto conmigo,{w=0.2} [player]..."
 
 # game/scriptevents.rpy:2101
 translate spanish event_warm_package_619e81f0:
 
     # n 1fcscaesi "There's some things I just can't allow.{w=0.75}{nw}"
-    n 1fcscaesi "hay cosas que simplemente no puedo permitir.{w=0.75}{nw}"
+    n 1fcscaesi "Hay cosas que no puedo permitir.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2102
 translate spanish event_warm_package_c176c15e:
@@ -3112,7 +3112,7 @@ translate spanish event_warm_package_524612a8:
 translate spanish event_warm_package_89beae6a:
 
     # extend 2fcstr " it isn't exactly hard to stay nice and toasty if you know what you're doing..."
-    extend 2fcstr " no es precisamente difícil mantenerse calentit[end_letter_gender] si sabes lo que haces..."
+    extend 2fcstr " no es tan difícil mantenerse calentit[end_letter_gender] si sabes lo que haces..."
 
 # game/scriptevents.rpy:2109
 translate spanish event_warm_package_436a7bf6:
@@ -3136,7 +3136,7 @@ translate spanish event_warm_package_ca4e27eb:
 translate spanish event_warm_package_4bafb1be:
 
     # extend 2fcspoesi " and your clothing is your armor!"
-    extend 2fcspoesi " ¡y tu ropa es tu armadura!"
+    extend 2fcspoesi " ¡y la ropa, tu armadura!"
 
 # game/scriptevents.rpy:2114
 translate spanish event_warm_package_ef9b0e70:
@@ -3148,19 +3148,19 @@ translate spanish event_warm_package_ef9b0e70:
 translate spanish event_warm_package_7a14b54a:
 
     # extend 2nsrss " You probably knew that much already."
-    extend 2nsrss " Seguramente eso ya lo sabías."
+    extend 2nsrss " Eso ya lo sabías, seguro."
 
 # game/scriptevents.rpy:2116
 translate spanish event_warm_package_c00e9df4:
 
     # n 1fnmgs "But that doesn't mean you should just throw on {i}anything{/i} you can find!"
-    n 1fnmgs "¡Pero eso no significa que debas ponerte cualquier cosa que encuentres!"
+    n 1fnmgs "¡Pero no vale ponerse cualquier cosa que pilles!"
 
 # game/scriptevents.rpy:2117
 translate spanish event_warm_package_268f139b:
 
     # n 4fcspo "You really gotta {i}think{/i} about what exactly you're putting on -{w=1}{nw}"
-    n 4fcspo "Tienes que pensar bien qué es exactamente lo que te pones... {w=1}{nw}"
+    n 4fcspo "Tienes que pensar bien qué te pones... {w=1}{nw}"
 
 # game/scriptevents.rpy:2118
 translate spanish event_warm_package_399091a9:
@@ -3172,7 +3172,7 @@ translate spanish event_warm_package_399091a9:
 translate spanish event_warm_package_56b60b20:
 
     # n 2fslaj "If your clothes aren't breathable,{w=0.75}{nw}"
-    n 2fslaj "Si tu ropa no transpira,{w=0.75}{nw}"
+    n 2fslaj "Si la ropa no transpira,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2120
 translate spanish event_warm_package_e6722dea:
@@ -3196,37 +3196,37 @@ translate spanish event_warm_package_5f7383a2:
 translate spanish event_warm_package_8def712b:
 
     # n 2fcsaj "So pick your layers{w=0.75}{nw}"
-    n 2fcsaj "Así que elige tus capas{w=0.75}{nw}"
+    n 2fcsaj "Así que elige las capas{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2124
 translate spanish event_warm_package_8a286963:
 
     # extend 2fslpu " -{w=0.5} and how many of them -{w=0.5}{nw}"
-    extend 2fslpu " -{w=0.5} y cuántas te pones -{w=0.5}{nw}"
+    extend 2fslpu " ...{w=0.5} y cuántas te pones...{w=0.5}{nw}"
 
 # game/scriptevents.rpy:2125
 translate spanish event_warm_package_fa7f284a:
 
     # extend 2fchsm " wisely!"
-    extend 2fchsm " ¡sabiamente!"
+    extend 2fchsm " ¡con cabeza!"
 
 # game/scriptevents.rpy:2127
 translate spanish event_warm_package_d52b1aa6:
 
     # n 2fcsgs "Next up: ditch the tight clothes!"
-    n 2fcsgs "Siguiente: ¡olvídate de la ropa ajustada!"
+    n 2fcsgs "Siguiente: ¡Olvídate de la ropa ajustada!"
 
 # game/scriptevents.rpy:2128
 translate spanish event_warm_package_20e5cd4f:
 
     # n 1nsqem "You {i}really{/i} want stuff that gives you at least some kind of gap between your skin and the fabric."
-    n 1nsqem "De verdad que necesitas cosas que dejen algo de espacio entre tu piel y la tela."
+    n 1nsqem "Necesitas prendas que dejen algo de hueco entre la piel y la tela."
 
 # game/scriptevents.rpy:2129
 translate spanish event_warm_package_c4920576:
 
     # n 1ullaj "That way,{w=0.2} all the heat from your body stays trapped around you -{w=0.75}{nw}"
-    n 1ullaj "Así,{w=0.2} todo el calor de tu cuerpo se queda atrapado a tu alrededor... {w=0.75}{nw}"
+    n 1ullaj "Así,{w=0.2} el calor del cuerpo se queda atrapado a tu alrededor... {w=0.75}{nw}"
 
 # game/scriptevents.rpy:2130
 translate spanish event_warm_package_c4d17ced:
@@ -3244,7 +3244,7 @@ translate spanish event_warm_package_524c00d0:
 translate spanish event_warm_package_0541a684:
 
     # extend 1fsqsl " then all that warmth goes straight from your body,{w=0.2} into the cloth..."
-    extend 1fsqsl " todo ese calor pasa directamente de tu cuerpo{w=0.2} a la tela..."
+    extend 1fsqsl " ese calor pasa del cuerpo{w=0.2} a la tela..."
 
 # game/scriptevents.rpy:2133
 translate spanish event_warm_package_e37d9d93:
@@ -3262,7 +3262,7 @@ translate spanish event_warm_package_e3ad865e:
 translate spanish event_warm_package_a8b2d865:
 
     # n 4fslss "Besides,{w=0.2} unless you're a professional cyclist or something,{w=1}{nw}"
-    n 4fslss "Además,{w=0.2} a menos que te dediques al ciclismo profesional o algo así,{w=1}{nw}"
+    n 4fslss "Además,{w=0.2} a menos que seas ciclista profesional o algo así,{w=1}{nw}"
 
 # game/scriptevents.rpy:2136
 translate spanish event_warm_package_eba076cc:
@@ -3292,7 +3292,7 @@ translate spanish event_warm_package_cd37a567:
 translate spanish event_warm_package_5ef06a6e:
 
     # extend 1nllaj " right,{w=0.2} and most of all?"
-    extend 1nllaj " cierto,{w=0.2} ¿y sobre todo?"
+    extend 1nllaj " cierto,{w=0.2} y lo más importante."
 
 # game/scriptevents.rpy:2142
 translate spanish event_warm_package_6b388ec2:
@@ -3304,7 +3304,7 @@ translate spanish event_warm_package_6b388ec2:
 translate spanish event_warm_package_8ca4e7db:
 
     # n 2nsqaj "...Just don't be a dork about going outside,{w=0.2} alright?"
-    n 2nsqaj "No hagas el tonto al salir fuera,{w=0.2} ¿vale?"
+    n 2nsqaj "No seas idiota al salir,{w=0.2} ¿vale?"
 
 # game/scriptevents.rpy:2144
 translate spanish event_warm_package_b17a6cf2:
@@ -3340,7 +3340,7 @@ translate spanish event_warm_package_c31d3442:
 translate spanish event_warm_package_81278399:
 
     # extend 1ksqpo " Warm up {i}properly{/i} if you've spent ages in crappy weather,{w=0.5}{nw}"
-    extend 1ksqpo " entra en calor como es debido si has pasado mucho tiempo con mal tiempo,{w=0.5}{nw}"
+    extend 1ksqpo " Entra en calor como es debido si has estado mucho rato a la intemperie,{w=0.5}{nw}"
 
 # game/scriptevents.rpy:2150
 translate spanish event_warm_package_09650631:
@@ -3364,7 +3364,7 @@ translate spanish event_warm_package_5ee0a2f8:
 translate spanish event_warm_package_e03265d6:
 
     # n 1nsldvleafsbl "Some quality time with your favorite girl..."
-    n 1nsldvleafsbl "Tiempo de calidad con tu chica favorita..."
+    n 1nsldvleafsbl "Un buen rato con tu chica favorita..."
 
 # game/scriptevents.rpy:2157
 translate spanish event_warm_package_ce1cecae:
@@ -3382,7 +3382,7 @@ translate spanish event_warm_package_5ee0a2f8_1:
 translate spanish event_warm_package_ba5a9d49:
 
     # n 1fsrdvl "S-{w=0.2}some quality time with a certain someone..."
-    n 1fsrdvl "A-{w=0.2}Algo de tiempo de calidad con cierta persona..."
+    n 1fsrdvl "U-{w=0.2}Un buen rato con cierta persona..."
 
 # game/scriptevents.rpy:2162
 translate spanish event_warm_package_70e849e2:
@@ -3400,7 +3400,7 @@ translate spanish event_warm_package_0ec44210:
 translate spanish event_warm_package_0b6712b8:
 
     # extend 4unmaj " you'd be surprised how much a little baking can turn up the heat!"
-    extend 4unmaj " ¡te sorprendería cuánto puede calentar el ambiente hornear un poco!"
+    extend 4unmaj " ¡no veas cómo calienta el ambiente hornear un poco!"
 
 # game/scriptevents.rpy:2167
 translate spanish event_warm_package_51fb8334:
@@ -3472,13 +3472,13 @@ translate spanish event_warm_package_11ba2c7c:
 translate spanish event_warm_package_5bf4ff0a:
 
     # n 3fsqsm "Now that's out of the way,{w=0.2} [player]..."
-    n 3fsqsm "Ahora que eso está resuelto,{w=0.2} [player]..."
+    n 3fsqsm "Bueno, zanjado eso,{w=0.2} [player]..."
 
 # game/scriptevents.rpy:2193
 translate spanish event_warm_package_e02b07c3:
 
     # n 3usqbg "...How about {i}you{/i} warm up that conversational muscle of yours?{w=1}{nw}"
-    n 3usqbg "¿Qué tal si calientas tú un poco ese músculo de la conversación?{w=1}{nw}"
+    n 3usqbg "¿Qué tal si ejercitas tú un poco la conversación?{w=1}{nw}"
 
 # game/scriptevents.rpy:2194
 translate spanish event_warm_package_f6a1a526:
@@ -3514,7 +3514,7 @@ translate spanish event_sanjo_9af57a08:
 translate spanish event_sanjo_db7c3ece:
 
     # n "Would it actually have {i}killed them{/i} to keep some board games here or what?"
-    n "¿Es que les habría matado tener algún juego de mesa por aquí o qué?"
+    n "¿Tan difícil era dejar algún juego de mesa por aquí o qué?"
 
 # game/scriptevents.rpy:2218
 translate spanish event_sanjo_9ddd1f08:
@@ -3616,7 +3616,7 @@ translate spanish event_sanjo_ea8b48ab:
 translate spanish event_sanjo_16ecba37:
 
     # n "Almost makes me wanna hurl."
-    n "Casi me hace vomitar."
+    n "Casi vomito."
 
 # game/scriptevents.rpy:2260
 translate spanish event_sanjo_bb2cf764_5:
@@ -3652,13 +3652,13 @@ translate spanish event_sanjo_fa276ff6:
 translate spanish event_sanjo_27baccc5:
 
     # n "...And what kind of inconsiderate jerk just left you {i}there{/i}?"
-    n "¿Y qué clase de idiota desconsiderado te dejó ahí?"
+    n "¿Y qué idiota desconsiderado te dejó ahí?"
 
 # game/scriptevents.rpy:2270
 translate spanish event_sanjo_d5a9ffb3:
 
     # n "Ack!{w=0.5} My finger!{w=0.75} P-{w=0.2}pricked it..."
-    n "¡Ay!{w=0.5} ¡Mi dedo!{w=0.75} M-{w=0.2}Me he pinchado..."
+    n "¡Ay!{w=0.5} ¡El dedo!{w=0.75} M-{w=0.2}Me he pinchado..."
 
 # game/scriptevents.rpy:2273
 translate spanish event_sanjo_32873e66:
@@ -3676,7 +3676,7 @@ translate spanish event_sanjo_bb2cf764_7:
 translate spanish event_sanjo_e43c44be:
 
     # n "Alright.{w=0.75} I guess I better get you all fixed up..."
-    n "Vale.{w=0.75} Supongo que será mejor que te arregle un poco..."
+    n "Vale.{w=0.75} Supongo que mejor te dejo como nuevo..."
 
 # game/scriptevents.rpy:2294
 translate spanish event_sanjo_67a6eb78:
@@ -3694,7 +3694,7 @@ translate spanish event_sanjo_a72201f5:
 translate spanish event_sanjo_8d01ef0d:
 
     # n 2tsqbo "...?{w=0.75}{nw}"
-    n 2tsqbo "...? {w=0.75}{nw}"
+    n 2tsqbo "¿...? {w=0.75}{nw}"
 
 # game/scriptevents.rpy:2298
 translate spanish event_sanjo_e8a148e6:
@@ -3718,7 +3718,7 @@ translate spanish event_sanjo_ae915c09:
 translate spanish event_sanjo_33a42622:
 
     # n 4fsqemlsbl "Did you seriously just wait outside the room for all that time?!{w=0.75}{nw}"
-    n 4fsqemlsbl "¡¿De verdad has estado esperando fuera de la habitación todo este rato?!{w=0.75}{nw}"
+    n 4fsqemlsbl "¡¿De verdad has estado esperando fuera del aula todo este rato?!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2302
 translate spanish event_sanjo_658eaf17:
@@ -3754,7 +3754,7 @@ translate spanish event_sanjo_7476c2a3:
 translate spanish event_sanjo_828d87a4:
 
     # n 4ccsemsbl "A-{w=0.2}and anyway,{w=0.2} [player].{w=0.75}{nw}"
-    n 4ccsemsbl "Y-{w=0.2}Y de todas formas,{w=0.2} [player].{w=0.75}{nw}"
+    n 4ccsemsbl "Y-{w=0.2}Y en fin,{w=0.2} [player].{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2308
 translate spanish event_sanjo_9ec6dc4f:
@@ -3790,7 +3790,7 @@ translate spanish event_sanjo_832113e2:
 translate spanish event_sanjo_f3ad7c9a:
 
     # n 3ccsajlsbr "A little notice would have been nice.{w=1}{nw}"
-    n 3ccsajlsbr "Avisar un poco habría estado bien.{w=1}{nw}"
+    n 3ccsajlsbr "Un aviso habría estado bien.{w=1}{nw}"
 
 # game/scriptevents.rpy:2316
 translate spanish event_sanjo_eeaa69ac:
@@ -3802,13 +3802,13 @@ translate spanish event_sanjo_eeaa69ac:
 translate spanish event_sanjo_cdb57f7d:
 
     # n 3ccstr "Talk about inconsiderate.{w=0.75}{nw}"
-    n 3ccstr "Hablando de desconsiderados.{w=0.75}{nw}"
+    n 3ccstr "Menud[end_letter_gender] desconsiderad[end_letter_gender].{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2320
 translate spanish event_sanjo_36703538:
 
     # extend 3csrca " You could at least give me some kinda notice or something next time."
-    extend 3csrca " Podrías avisarme de alguna manera la próxima vez."
+    extend 3csrca " Podrías avisarme la próxima vez, ¿no?"
 
 # game/scriptevents.rpy:2322
 translate spanish event_sanjo_c198f7fc:
@@ -3844,7 +3844,7 @@ translate spanish event_sanjo_3759c845:
 translate spanish event_sanjo_04d40431:
 
     # n "If you've got something you gotta ask then just say it already,{w=0.2} [player]." nointeract
-    n "Si tienes algo que preguntar dilo ya,{w=0.2} [player]." nointeract
+    n "Si tienes algo que preguntar, dilo ya,{w=0.2} [player]." nointeract
 
 # game/scriptevents.rpy:2333
 translate spanish event_sanjo_67cd32a8:
@@ -3862,7 +3862,7 @@ translate spanish event_sanjo_8fc49760:
 translate spanish event_sanjo_675cb4a2:
 
     # n 4fllem "And just what exactly is {i}that{/i} supposed to mean?{w=0.75}{nw}"
-    n 4fllem "¿Y qué se supone que significa eso exactamente?{w=0.75}{nw}"
+    n 4fllem "¿Y qué quieres decir con eso?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2336
 translate spanish event_sanjo_8693f996:
@@ -3874,7 +3874,7 @@ translate spanish event_sanjo_8693f996:
 translate spanish event_sanjo_f5135248:
 
     # n 3fcsgs "You trying to say he needs an {i}excuse{/i} to be here or something?{w=0.75}{nw}"
-    n 3fcsgs "¿Me estás intentando decir que necesita una excusa para estar aquí o qué?{w=0.75}{nw}"
+    n 3fcsgs "¿Estás diciendo que necesita una excusa para estar aquí o qué?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2338
 translate spanish event_sanjo_1792a079:
@@ -3886,7 +3886,7 @@ translate spanish event_sanjo_1792a079:
 translate spanish event_sanjo_f0628fdb:
 
     # n 1csrbo "Talk about rolling out the red carpet."
-    n 1csrbo "Hablando de recibir con los brazos abiertos."
+    n 1csrbo "Menuda bienvenida."
 
 # game/scriptevents.rpy:2340
 translate spanish event_sanjo_af744705:
@@ -3928,7 +3928,7 @@ translate spanish event_sanjo_06dd781e:
 translate spanish event_sanjo_0072da58:
 
     # n 4fsqfl "...A-{w=0.2}and what exactly {i}is{/i} that,{w=0.5}{nw}"
-    n 4fsqfl "¿Y-{w=0.2}Y qué es exactamente eso,{w=0.5}{nw}"
+    n 4fsqfl "¿Y-{w=0.2}Y qué es eso,{w=0.5}{nw}"
 
 # game/scriptevents.rpy:2349
 translate spanish event_sanjo_55949b6f:

@@ -10,7 +10,7 @@ translate spanish outfits_wear_outfit_22069291:
 translate spanish outfits_wear_outfit_62d429f5:
 
     # extend 1fchbg " I don't {i}have{/i} any other outfits,{w=0.2} dummy!"
-    extend 1fchbg " ¡Que no tengo más ropa, tont[end_letter_gender]!{w=0.2}"
+    extend 1fchbg " ¡Que no tengo más ropa,{w=0.2} tont[end_letter_gender]!"
 
 # game/outfits.rpy:2300
 translate spanish outfits_wear_outfit_78bbb04c:
@@ -22,7 +22,7 @@ translate spanish outfits_wear_outfit_78bbb04c:
 translate spanish outfits_wear_outfit_5b05d35f:
 
     # extend 3tnmfl " What's {i}that{/i} you're holding?"
-    extend 3tnmfl " ¿Qué es eso que tienes ahí?"
+    extend 3tnmfl " ¿Qué es eso que tienes en la mano?"
 
 # game/outfits.rpy:2302
 translate spanish outfits_wear_outfit_4dd43194:
@@ -64,7 +64,7 @@ translate spanish outfits_wear_outfit_b72a7296:
 translate spanish outfits_wear_outfit_ec046abb:
 
     # extend 4unmbo " You want me to try on another outfit?"
-    extend 4unmbo " ¿Quieres que me ponga otra ropa?"
+    extend 4unmbo " ¿Quieres que me pruebe otro conjunto?"
 
 # game/outfits.rpy:2323
 translate spanish outfits_wear_outfit_3978ee82:
@@ -94,7 +94,7 @@ translate spanish outfits_wear_outfit_3d904c7e:
 translate spanish outfits_wear_outfit_71dc8364:
 
     # n 4unmaj "Sure,{w=0.2} I can do that."
-    n 4unmaj "Claro,{w=0.2} puedo hacerlo."
+    n 4unmaj "Claro,{w=0.2} sin problema."
 
 # game/outfits.rpy:2333
 translate spanish outfits_wear_outfit_1f9d7bf7:
@@ -106,7 +106,7 @@ translate spanish outfits_wear_outfit_1f9d7bf7:
 translate spanish outfits_wear_outfit_9fb8fb96:
 
     # extend 7unmbo " did you have something in mind,{w=0.2} or?"
-    extend 7unmbo " ¿tenías algo en mente,{w=0.2} o...?"
+    extend 7unmbo " ¿Tenías algo en mente,{w=0.2} o...?"
 
 # game/outfits.rpy:2360
 translate spanish outfits_wear_outfit_e4423a38:
@@ -124,7 +124,7 @@ translate spanish outfits_wear_outfit_07a60ad6:
 translate spanish outfits_wear_outfit_396cc518:
 
     # extend 4fsgbg " Do your eyes need checking or something?"
-    extend 4fsgbg " ¿Necesitas que te revisen la vista o algo?"
+    extend 4fsgbg " ¿Es que necesitas gafas o algo?"
 
 # game/outfits.rpy:2364
 translate spanish outfits_wear_outfit_559de43c:
@@ -214,7 +214,7 @@ translate spanish outfits_wear_outfit_fe537120:
 translate spanish outfits_wear_outfit_e1a54507:
 
     # n 2clrsssbl "Just give me a second here.{w=0.75}{nw}"
-    n 2clrsssbl "Solo dame un momento.{w=0.75}{nw}"
+    n 2clrsssbl "Dame un momento.{w=0.75}{nw}"
 
 # game/outfits.rpy:2395
 translate spanish outfits_wear_outfit_08d4ec09:
@@ -250,7 +250,7 @@ translate spanish outfits_wear_outfit_8bb2a28e:
 translate spanish outfits_wear_outfit_cea51566:
 
     # n 4fcsbglsbr "H-{w=0.2}how do I look,{w=0.2} [player]?{w=0.75}{nw}"
-    n 4fcsbglsbr "¿Q-{w=0.2}Qué tal me veo,{w=0.2} [player]?{w=0.75}{nw}"
+    n 4fcsbglsbr "¿Q-{w=0.2}Qué tal estoy,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/outfits.rpy:2421
 translate spanish outfits_wear_outfit_4d25bb10:
@@ -268,7 +268,7 @@ translate spanish outfits_wear_outfit_4764e034:
 translate spanish outfits_wear_outfit_9235fbd5:
 
     # extend 2fchgn " we're good to go!"
-    extend 2fchgn " ¡ya estamos listos!"
+    extend 2fchgn " ¡ya estamos list[end_letter_gender]s!"
 
 # game/outfits.rpy:2432
 translate spanish outfits_wear_outfit_2daa2fff:
@@ -298,7 +298,7 @@ translate spanish outfits_wear_outfit_c59271e9:
 translate spanish outfits_wear_outfit_4666e68a:
 
     # extend 4fchbg " This'll do.{w=0.75}{nw}"
-    extend 4fchbg " Esto servirá.{w=0.75}{nw}"
+    extend 4fchbg " Esto vale.{w=0.75}{nw}"
 
 # game/outfits.rpy:2437
 translate spanish outfits_wear_outfit_3d56810e:
@@ -310,7 +310,7 @@ translate spanish outfits_wear_outfit_3d56810e:
 translate spanish outfits_wear_outfit_5384ee87:
 
     # n 1nchbg "All done!"
-    n 1nchbg "¡Listo!"
+    n 1nchbg "¡Ya está!"
 
 # game/outfits.rpy:2456
 translate spanish outfits_wear_outfit_4372607f:
@@ -340,7 +340,7 @@ translate spanish outfits_reload_607e8fd2:
 translate spanish outfits_reload_67217005:
 
     # extend 2tnmbo " {i}New items{/i}?"
-    extend 2tnmbo " ¿Objetos nuevos?"
+    extend 2tnmbo " ¿Ropa nueva?"
 
 # game/outfits.rpy:2482
 translate spanish outfits_reload_0c64c63d:
@@ -400,13 +400,13 @@ translate spanish outfits_reload_df98a8d4:
 translate spanish outfits_reload_130ebfcb:
 
     # extend 4tsqpu " Why do you ask,{w=0.2} anyway?"
-    extend 4tsqpu " ¿Por qué lo preguntas,{w=0.2} de todas formas?"
+    extend 4tsqpu " ¿Por qué lo preguntas,{w=0.2} por cierto?"
 
 # game/outfits.rpy:2498
 translate spanish outfits_reload_ba6b9505:
 
     # n 3cllfll "Y-{w=0.2}you better not be trying to gift bomb me or something."
-    n 3cllfll "M-{w=0.2}Más te vale no estar intentando bombardearme con regalos o algo así."
+    n 3cllfll "M-{w=0.2}Más te vale no estar intentando llenarme de regalos o algo así."
 
 # game/outfits.rpy:2502
 translate spanish outfits_reload_93f7eca9:
@@ -430,7 +430,7 @@ translate spanish outfits_reload_027fbba6:
 translate spanish outfits_reload_009cf29e:
 
     # extend 5csrcalsbl " E-{w=0.2}especially with bunches of fancy stuff."
-    extend 5csrcalsbl " E-{w=0.2}Especialmente con un montón de cosas lujosas."
+    extend 5csrcalsbl " y m-{w=0.2}menos con un montón de cosas lujosas."
 
 # game/outfits.rpy:2510
 translate spanish outfits_reload_99e6c41a:
@@ -448,7 +448,7 @@ translate spanish outfits_suggest_outfit_78bbb04c:
 translate spanish outfits_suggest_outfit_5b05d35f:
 
     # extend 3tnmfl " What's {i}that{/i} you're holding?"
-    extend 3tnmfl " ¿Qué es eso que tienes ahí?"
+    extend 3tnmfl " ¿Qué es eso que tienes en la mano?"
 
 # game/outfits.rpy:2521
 translate spanish outfits_suggest_outfit_4dd43194:
@@ -466,13 +466,13 @@ translate spanish outfits_suggest_outfit_f266b770:
 translate spanish outfits_suggest_outfit_d493767c:
 
     # extend 4fchbg " Yeah,{w=0.2} I'll take a suggestion!{w=0.75}{nw}"
-    extend 4fchbg " Sí,{w=0.2} ¡acepto sugerencias!{w=0.75}{nw}"
+    extend 4fchbg " Sí,{w=0.2} ¡acepto una sugerencia!{w=0.75}{nw}"
 
 # game/outfits.rpy:2529
 translate spanish outfits_suggest_outfit_5a8ea68e:
 
     # extend 7unmss " What're you thinking,{w=0.2} [player]?"
-    extend 7unmss " ¿En qué estás pensando,{w=0.2} [player]?"
+    extend 7unmss " ¿Qué tienes en mente,{w=0.2} [player]?"
 
 # game/outfits.rpy:2546
 translate spanish outfits_remove_outfit_78bbb04c:
@@ -502,7 +502,7 @@ translate spanish outfits_remove_outfit_18d5c5dd:
 translate spanish outfits_remove_outfit_e3f9b91e:
 
     # extend 1fchbg " I don't {i}have{/i} any outfit ideas from you to forget about,{w=0.2} [chosen_tease]!"
-    extend 1fchbg " ¡Que no tengo ninguna idea de ropa tuya que olvidar,{w=0.2} [chosen_tease]!"
+    extend 1fchbg " ¡Que no tengo ninguna idea de conjunto tuya que olvidar,{w=0.2} [chosen_tease]!"
 
 # game/outfits.rpy:2568
 translate spanish outfits_remove_outfit_62701a92:
@@ -514,7 +514,7 @@ translate spanish outfits_remove_outfit_62701a92:
 translate spanish outfits_remove_outfit_79992e5a:
 
     # extend 1nllpu " I guess I can do that."
-    extend 1nllpu " Supongo que puedo hacerlo."
+    extend 1nllpu " Supongo que sí."
 
 # game/outfits.rpy:2570
 translate spanish outfits_remove_outfit_4efc1f21:
@@ -526,7 +526,7 @@ translate spanish outfits_remove_outfit_4efc1f21:
 translate spanish outfits_remove_outfit_6d9f8d2e:
 
     # extend 1fsrpol " I'm keeping the ones I came up with."
-    extend 1fsrpol " me quedo con los que se me ocurrieron a mí."
+    extend 1fsrpol " me quedo con los que se me ocurrieron."
 
 # game/outfits.rpy:2592
 translate spanish outfits_remove_outfit_00e5e94f:
@@ -556,7 +556,7 @@ translate spanish outfits_remove_outfit_f8d27b3d:
 translate spanish outfits_remove_outfit_839f2157:
 
     # extend 7fslss " seeing as I'm not wearing {i}that{/i} again any time soon..."
-    extend 7fslss " visto que no voy a ponerme eso en un buen tiempo..."
+    extend 7fslss " como no voy a volver a ponérmelo en una temporada..."
 
 # game/outfits.rpy:2604
 translate spanish outfits_remove_outfit_c818f7aa:
@@ -574,7 +574,7 @@ translate spanish outfits_remove_outfit_ccb8c1cb:
 translate spanish outfits_remove_outfit_9e05c59f:
 
     # extend 1ncsbg " Just give me a second here...{w=1}{nw}"
-    extend 1ncsbg " Solo dame un segundo...{w=1}{nw}"
+    extend 1ncsbg " Dame un segundo...{w=1}{nw}"
 
 # game/outfits.rpy:2615
 translate spanish outfits_remove_outfit_5bc64b81:
@@ -610,7 +610,7 @@ translate spanish outfits_remove_outfit_788fae61:
 translate spanish outfits_remove_outfit_f86c0f8e:
 
     # extend 2kdrsssbr " can't forget about that outfit for some reason.{w=0.75}{nw}"
-    extend 2kdrsssbr " no puedo olvidar ese conjunto por alguna razón.{w=0.75}{nw}"
+    extend 2kdrsssbr " no puedo olvidar ese conjunto, no sé por qué.{w=0.75}{nw}"
 
 # game/outfits.rpy:2623
 translate spanish outfits_remove_outfit_e513f653:
@@ -646,7 +646,7 @@ translate spanish outfits_remove_outfit_646d4ffc:
 translate spanish outfits_remove_outfit_296990a0:
 
     # extend 1nchgn " Well,{w=0.2} suits me!"
-    extend 1nchgn " Bueno,{w=0.2} ¡por mí bien!"
+    extend 1nchgn " Bueno,{w=0.2} ¡me viene bien!"
 
 # game/outfits.rpy:2835
 translate spanish outfits_create_quit_ed4ca5de:
@@ -664,7 +664,7 @@ translate spanish outfits_create_quit_9531f10b:
 translate spanish outfits_create_quit_bfcbf397:
 
     # n "You're sure you don't want me to try more stuff on?" nointeract
-    n "¿Segur[end_letter_gender] de que no quieres que me pruebe más cosas?" nointeract
+    n "¿Segur[end_letter_gender] que no quieres que me pruebe más cosas?" nointeract
 
 # game/outfits.rpy:2844
 translate spanish outfits_create_quit_9cfc29f8:
@@ -676,7 +676,7 @@ translate spanish outfits_create_quit_9cfc29f8:
 translate spanish outfits_create_quit_1ccc0a73:
 
     # extend 7tsqsm " What else have you got?"
-    extend 7tsqsm " ¿Qué más tienes?"
+    extend 7tsqsm " ¿Qué más hay?"
 
 # game/outfits.rpy:2851
 translate spanish outfits_create_quit_4372607f:
@@ -694,7 +694,7 @@ translate spanish outfits_create_quit_87b1f763:
 translate spanish outfits_create_quit_8345034a:
 
     # n 2nsrpol "I was bored of changing anyway."
-    n 2nsrpol "De todas formas ya me aburría de cambiarme."
+    n 2nsrpol "Total, ya me estaba aburriendo de cambiarme."
 
 # game/outfits.rpy:2863
 translate spanish outfits_create_quit_209893e0:
@@ -706,7 +706,7 @@ translate spanish outfits_create_quit_209893e0:
 translate spanish outfits_create_quit_0ec17a11:
 
     # extend 3tnmpo " you don't want me to change after all?"
-    extend 3tnmpo " ¿no quieres que me cambie al final?"
+    extend 3tnmpo " ¿Al final no quieres que me cambie?"
 
 # game/outfits.rpy:2865
 translate spanish outfits_create_quit_c4c8cde2:
@@ -748,13 +748,13 @@ translate spanish outfits_create_save_7aeb3a8c:
 translate spanish outfits_create_save_4cccae30:
 
     # n 1ullaj "So..."
-    n 1ullaj "Así que..."
+    n 1ullaj "Bueno..."
 
 # game/outfits.rpy:2879
 translate spanish outfits_create_save_768059c4:
 
     # n "All finished,{w=0.2} [player]?" nointeract
-    n "¿Todo listo,{w=0.2} [player]?" nointeract
+    n "¿Ya has terminado,{w=0.2} [player]?" nointeract
 
 # game/outfits.rpy:2882
 translate spanish outfits_create_save_21453d9e:
@@ -778,7 +778,7 @@ translate spanish outfits_create_save_336dddcf:
 translate spanish outfits_create_save_517f0d87:
 
     # extend 1fchbg " Any outfit worth remembering has a {i}name{/i}!"
-    extend 1fchbg " ¡Cualquier conjunto que valga la pena recordar tiene un nombre!"
+    extend 1fchbg " ¡Todo conjunto que merezca la pena recordar tiene que tener nombre!"
 
 # game/outfits.rpy:2909
 translate spanish outfits_create_save_aab96439:
@@ -796,7 +796,7 @@ translate spanish outfits_create_save_f154fc62:
 translate spanish outfits_create_save_a1fa9cba:
 
     # n 2fsqbg "You trying to give me the silent treatment now or something?"
-    n 2fsqbg "¿Intentas ignorarme ahora o algo así?"
+    n 2fsqbg "¿Me estás haciendo el vacío o qué?"
 
 # game/outfits.rpy:2913
 translate spanish outfits_create_save_b14b09be:
@@ -820,13 +820,13 @@ translate spanish outfits_create_save_80446736:
 translate spanish outfits_create_save_fcdc0c93:
 
     # n 3cslbosbr "We both know I gotta call it {i}something{/i}."
-    n 3cslbosbr "Ambos sabemos que tengo que llamarlo de alguna forma."
+    n 3cslbosbr "Amb[end_letter_gender]s sabemos que tengo que ponerle un nombre."
 
 # game/outfits.rpy:2925
 translate spanish outfits_create_save_06f17c30:
 
     # n 2csqtrsbr "...Quit messing around,{w=0.2} [player]."
-    n 2csqtrsbr "Deja de hacer el tonto,{w=0.2} [player]."
+    n 2csqtrsbr "Deja de tontear,{w=0.2} [player]."
 
 # game/outfits.rpy:2934
 translate spanish outfits_create_save_d77cfcd7:
@@ -838,7 +838,7 @@ translate spanish outfits_create_save_d77cfcd7:
 translate spanish outfits_create_save_4e7f14f7:
 
     # n 2tsqsssbl "...Is that some kind of robot name or something?"
-    n 2tsqsssbl "¿Es algún tipo de nombre de robot o algo así?"
+    n 2tsqsssbl "¿Eso es un nombre de robot o qué?"
 
 # game/outfits.rpy:2936
 translate spanish outfits_create_save_903e92c0:
@@ -904,7 +904,7 @@ translate spanish outfits_create_save_d9501ddc:
 translate spanish outfits_create_save_5d453dec:
 
     # extend 4fllsr " Quit being a jerk."
-    extend 4fllsr " Deja de ser un capullo."
+    extend 4fllsr " Deja de ser tan capull[end_letter_gender]."
 
 # game/outfits.rpy:2974
 translate spanish outfits_create_save_67235224:
@@ -970,7 +970,7 @@ translate spanish outfits_create_save_dfa3afbd:
 translate spanish outfits_create_save_6aad1bb3:
 
     # n 4fcsem "We're done here,{w=0.2} [player]."
-    n 4fcsem "Aquí hemos terminado,{w=0.2} [player]."
+    n 4fcsem "Hemos terminado,{w=0.2} [player]."
 
 # game/outfits.rpy:2998
 translate spanish outfits_create_save_026df38b:
@@ -1018,7 +1018,7 @@ translate spanish outfits_create_save_b3d7ab3b:
 translate spanish outfits_create_save_14ff81e2:
 
     # extend 7ccsbgesm " You could at least {i}try{/i} to be original,{w=0.2} you know."
-    extend 7ccsbgesm " Podrías intentar ser un poco original,{w=0.2} ¿sabes?"
+    extend 7ccsbgesm " Podrías intentar ser original,{w=0.2} digo yo."
 
 # game/outfits.rpy:3023
 translate spanish outfits_create_save_ccc915b9:
@@ -1102,13 +1102,13 @@ translate spanish outfits_create_save_08926c2f:
 translate spanish outfits_create_save_31162636:
 
     # extend 1ncsss " Just gonna make a quick mental note here...{w=1.5}{nw}"
-    extend 1ncsss " Voy a hacer una notita mental rápida...{w=1.5}{nw}"
+    extend 1ncsss " Voy a apuntármelo mentalmente un momento...{w=1.5}{nw}"
 
 # game/outfits.rpy:3064
 translate spanish outfits_create_save_da3e191a:
 
     # n 1uchsm "...And done!"
-    n 1uchsm "¡Y listo!"
+    n 1uchsm "¡Y ya está!"
 
 # game/outfits.rpy:3065
 translate spanish outfits_create_save_b3ce49d7:
@@ -1150,7 +1150,7 @@ translate spanish outfits_create_save_788fae61:
 translate spanish outfits_create_save_ef2f1ca0:
 
     # extend 2kdrsssbr " can't make a note of that outfit for some reason.{w=0.75}{nw}"
-    extend 2kdrsssbr " no puedo tomar nota de ese conjunto por alguna razón.{w=0.75}{nw}"
+    extend 2kdrsssbr " no puedo apuntarme ese conjunto, no sé por qué.{w=0.75}{nw}"
 
 # game/outfits.rpy:3077
 translate spanish outfits_create_save_e513f653:
@@ -1186,7 +1186,7 @@ translate spanish outfits_create_save_be2c624f:
 translate spanish outfits_create_save_7b813fe0:
 
     # n 1nchgneme "Less note taking for me!"
-    n 1nchgneme "¡Menos cosas que apuntar para mí!"
+    n 1nchgneme "¡Una cosa menos que apuntarme!"
 
 # game/outfits.rpy:3093
 translate spanish outfits_create_save_8091fac8:
@@ -1264,7 +1264,7 @@ translate spanish outfits_auto_change_6f2b1db1:
 translate spanish outfits_auto_change_6a44b191:
 
     # n 1nnmsm "And...{w=0.3} all done.{w=0.75}{nw}"
-    n 1nnmsm "Y...{w=0.3} listo.{w=0.75}{nw}"
+    n 1nnmsm "Y...{w=0.3} ya está.{w=0.75}{nw}"
 
 # game/outfits.rpy:3132
 translate spanish outfits_auto_change_568ca913:
@@ -1300,7 +1300,7 @@ translate spanish new_wearables_outfits_unlocked_5f5009dc:
 translate spanish new_wearables_outfits_unlocked_885507ef:
 
     # extend 2kllpulsbl " y-{w=0.2}you {i}do{/i} know you don't have to get me stuff just so I like you..."
-    extend 2kllpulsbl " y-{w=0.2}ya sabes que no hace falta que me regales cosas solo para gustarme..."
+    extend 2kllpulsbl " y-{w=0.2}ya sabes que no hace falta que me regales cosas solo para caerme bien..."
 
 # game/outfits.rpy:3158
 translate spanish new_wearables_outfits_unlocked_6b2c2276:
@@ -1366,13 +1366,13 @@ translate spanish new_wearables_outfits_unlocked_8fa8c855:
 translate spanish new_wearables_outfits_unlocked_91b34624:
 
     # n 2ksrbofsbl "...Especially tonight,{w=0.3} of all nights..."
-    n 2ksrbofsbl "Especialmente esta noche,{w=0.3} de entre todas las noches..."
+    n 2ksrbofsbl "Y menos esta noche,{w=0.3} precisamente..."
 
 # game/outfits.rpy:3180
 translate spanish new_wearables_outfits_unlocked_d507d735:
 
     # n 4kllajlsbr "A-{w=0.2}and anyway,{w=0.75}{nw}"
-    n 4kllajlsbr "Y-{w=0.2}Y de todas formas,{w=0.75}{nw}"
+    n 4kllajlsbr "Y-{w=0.2}Y encima,{w=0.75}{nw}"
 
 # game/outfits.rpy:3181
 translate spanish new_wearables_outfits_unlocked_5ee1f899:
@@ -1390,7 +1390,7 @@ translate spanish new_wearables_outfits_unlocked_b6a59a3c:
 translate spanish new_wearables_outfits_unlocked_17a41b76:
 
     # n 1uskemlesusbr "I-{w=0.2}it's not that I don't appreciate it!{w=0.5}{nw}"
-    n 1uskemlesusbr "¡N-{w=0.2}No es que no lo aprecie!{w=0.5}{nw}"
+    n 1uskemlesusbr "¡N-{w=0.2}No es que no te lo agradezca!{w=0.5}{nw}"
 
 # game/outfits.rpy:3185
 translate spanish new_wearables_outfits_unlocked_e3c517fb:
@@ -1408,7 +1408,7 @@ translate spanish new_wearables_outfits_unlocked_862d504d:
 translate spanish new_wearables_outfits_unlocked_25341066:
 
     # n 1kllemless "I just..."
-    n 1kllemless "Es solo que..."
+    n 1kllemless "Es que..."
 
 # game/outfits.rpy:3188
 translate spanish new_wearables_outfits_unlocked_27a9a293:
@@ -1462,7 +1462,7 @@ translate spanish new_wearables_outfits_unlocked_c44d773a:
 translate spanish new_wearables_outfits_unlocked_c1a32727:
 
     # extend 2kslpo " But I still kinda feel like a jerk about it..."
-    extend 2kslpo " Pero sigo sintiéndome un poco idiota por ello..."
+    extend 2kslpo " Pero me sigo sintiendo un poco idiota por eso..."
 
 # game/outfits.rpy:3199
 translate spanish new_wearables_outfits_unlocked_ed1d7f9c:
@@ -1480,7 +1480,7 @@ translate spanish new_wearables_outfits_unlocked_5c3d8153:
 translate spanish new_wearables_outfits_unlocked_2e72ff51:
 
     # extend 4knmwrl " D-{w=0.2}did you {i}seriously{/i} just get me all this stuff?!"
-    extend 4knmwrl " ¿D-{w=0.2}De verdad acabas de regalarme todo esto?!"
+    extend 4knmwrl " ¡¿D-{w=0.2}De verdad acabas de regalarme todo esto?!"
 
 # game/outfits.rpy:3202
 translate spanish new_wearables_outfits_unlocked_5a803fa6:
@@ -1492,7 +1492,7 @@ translate spanish new_wearables_outfits_unlocked_5a803fa6:
 translate spanish new_wearables_outfits_unlocked_1a720407:
 
     # n 2fcsanl "Uuuuuuuuu-!"
-    n 2fcsanl "¡Eyyy!"
+    n 2fcsanl "¡Uuuuh!"
 
 # game/outfits.rpy:3204
 translate spanish new_wearables_outfits_unlocked_f793c37f:
@@ -1504,7 +1504,7 @@ translate spanish new_wearables_outfits_unlocked_f793c37f:
 translate spanish new_wearables_outfits_unlocked_b1586eee:
 
     # n 1uskwrlesh "E-{w=0.2}especially today!{w=1}{nw}"
-    n 1uskwrlesh "¡E-{w=0.2}Especialmente hoy!{w=1}{nw}"
+    n 1uskwrlesh "¡Y-{w=0.2}Y hoy menos!{w=1}{nw}"
 
 # game/outfits.rpy:3208
 translate spanish new_wearables_outfits_unlocked_aa4f8bbb:
@@ -1528,7 +1528,7 @@ translate spanish new_wearables_outfits_unlocked_0492e882:
 translate spanish new_wearables_outfits_unlocked_d81c07d3:
 
     # n 2csrcalsbl "You don't have to shower me with stuff just to make a point..."
-    n 2csrcalsbl "No hace falta que me llenes de cosas solo para dejarlo claro..."
+    n 2csrcalsbl "No tienes que llenarme de cosas para demostrar nada..."
 
 # game/outfits.rpy:3217
 translate spanish new_wearables_outfits_unlocked_34e598bd:
@@ -1552,13 +1552,13 @@ translate spanish new_wearables_outfits_unlocked_f896cb0b:
 translate spanish new_wearables_outfits_unlocked_aaac23d0:
 
     # extend 1fllemf " I-{w=0.2}I mean..."
-    extend 1fllemf " Q-{w=0.2}Quiero decir..."
+    extend 1fllemf " E-{w=0.2}Es que..."
 
 # game/outfits.rpy:3223
 translate spanish new_wearables_outfits_unlocked_f5460322:
 
     # n 4knmgsf "Y-{w=0.2}you couldn't have at {i}least{/i} waited for tomorrow?!{w=1}{nw}"
-    n 4knmgsf "¡¿N-{w=0.2}No podrías haber esperado a mañana al menos?!{w=1}{nw}"
+    n 4knmgsf "¡¿N-{w=0.2}No podías haber esperado al menos a mañana?!{w=1}{nw}"
 
 # game/outfits.rpy:3224
 translate spanish new_wearables_outfits_unlocked_b7f1efa3:
@@ -1600,7 +1600,7 @@ translate spanish new_wearables_outfits_unlocked_a94c9ed2:
 translate spanish new_wearables_outfits_unlocked_7161c0a1:
 
     # extend 1flrsrf " and now I look like a total {i}jerk{/i} for not even having anything to give back...{w=1}{nw}"
-    extend 1flrsrf " y ahora parezco una completa idiota por no tener nada para ti...{w=1}{nw}"
+    extend 1flrsrf " y ahora quedo como una idiota por no tener nada que darte...{w=1}{nw}"
 
 # game/outfits.rpy:3236
 translate spanish new_wearables_outfits_unlocked_2ed035e5:
@@ -1624,7 +1624,7 @@ translate spanish new_wearables_outfits_unlocked_832a40f3:
 translate spanish new_wearables_outfits_unlocked_10d0000d:
 
     # extend 2fslpolsbr " J-{w=0.2}just a quick look..."
-    extend 2fslpolsbr " S-{w=0.2}Solo un vistazo rápido..."
+    extend 2fslpolsbr " U-{w=0.2}Un vistazo rápido y ya..."
 
 # game/outfits.rpy:3242
 translate spanish new_wearables_outfits_unlocked_6fcaf2c1:
@@ -1690,13 +1690,13 @@ translate spanish new_wearables_outfits_unlocked_767ffa18:
 translate spanish new_wearables_outfits_unlocked_04f6550e:
 
     # extend 4kbkwrfesd " It isn't even Christmas yeeeet!"
-    extend 4kbkwrfesd " ¡Si ni siquiera es Navidad aúuuun!"
+    extend 4kbkwrfesd " ¡Si ni siquiera es Navidad aúuun!"
 
 # game/outfits.rpy:3263
 translate spanish new_wearables_outfits_unlocked_5c8e99d5:
 
     # n 1fcsemfsbl "I-{w=0.2}I mean,{w=0.75}{nw}"
-    n 1fcsemfsbl "Q-{w=0.2}Quiero decir...{w=0.75}{nw}"
+    n 1fcsemfsbl "E-{w=0.2}Es que...{w=0.75}{nw}"
 
 # game/outfits.rpy:3264
 translate spanish new_wearables_outfits_unlocked_8e122c9e:
@@ -1732,7 +1732,7 @@ translate spanish new_wearables_outfits_unlocked_475afdf9:
 translate spanish new_wearables_outfits_unlocked_cb8526d5:
 
     # n 1flremlsbl "I-{w=0.2}I'll have you know I'm a {i}lot{/i} deeper than that!"
-    n 1flremlsbl "¡Q-{w=0.2}Que sepas que soy mucho más profunda que eso!"
+    n 1flremlsbl "¡Q-{w=0.2}Que sepas que no soy tan superficial!"
 
 # game/outfits.rpy:3271
 translate spanish new_wearables_outfits_unlocked_3935de50:
@@ -1750,7 +1750,7 @@ translate spanish new_wearables_outfits_unlocked_ed0e4a3c:
 translate spanish new_wearables_outfits_unlocked_0e73d096:
 
     # n 1ksrcalsbl "You {i}know{/i} I can't exactly give anything {i}back{/i},{w=0.1} either..."
-    n 1ksrcalsbl "Sabes que tampoco puedo devolverte nada exactamente...{w=0.1}"
+    n 1ksrcalsbl "Sabes que tampoco puedo darte nada a cambio,{w=0.1} ¿eh?"
 
 # game/outfits.rpy:3274
 translate spanish new_wearables_outfits_unlocked_a32644d3:
@@ -1924,7 +1924,7 @@ translate spanish new_wearables_outfits_unlocked_e7324a1d:
 translate spanish new_wearables_outfits_unlocked_c138b13c:
 
     # extend 1fllsslsbr " I gotta admit.{w=1}{nw}"
-    extend 1fllsslsbr " Tengo que admitirlo.{w=1}{nw}"
+    extend 1fllsslsbr " Lo admito.{w=1}{nw}"
 
 # game/outfits.rpy:3330
 translate spanish new_wearables_outfits_unlocked_b8cd2542:
@@ -1942,13 +1942,13 @@ translate spanish new_wearables_outfits_unlocked_2f02444e:
 translate spanish new_wearables_outfits_unlocked_7cd3cdfb:
 
     # n 1nllajl "I {i}guess{/i} it might be worth a try..."
-    n 1nllajl "Supongo que podría valer la pena intentarlo..."
+    n 1nllajl "Igual merece la pena probarlo..."
 
 # game/outfits.rpy:3335
 translate spanish new_wearables_outfits_unlocked_8c00883b:
 
     # n 4fsqsslsbr "I wonder who'd like {i}that{/i},{w=0.1} though?{w=0.5}{nw}"
-    n 4fsqsslsbr "Aunque me pregunto a quién le gustaría eso,{w=0.1} ¿no?{w=0.5}{nw}"
+    n 4fsqsslsbr "A saber a quién le gustaría eso,{w=0.1} ¿eh?{w=0.5}{nw}"
 
 # game/outfits.rpy:3336
 translate spanish new_wearables_outfits_unlocked_8365a719:
@@ -1984,13 +1984,13 @@ translate spanish new_wearables_outfits_unlocked_88679bbe:
 translate spanish new_wearables_outfits_unlocked_f0ba5ff9:
 
     # extend 3knmpol " why are you trying to spoil me so much?"
-    extend 3knmpol " ¿por qué intentas mimarme tanto?"
+    extend 3knmpol " ¿Por qué intentas mimarme tanto?"
 
 # game/outfits.rpy:3350
 translate spanish new_wearables_outfits_unlocked_eae43a98:
 
     # n 3fllpol "You know I hate being showered in flashy stuff..."
-    n 3fllpol "Sabes que odio que me lluevan cosas llamativas..."
+    n 3fllpol "Sabes que odio que me llenes de cosas llamativas..."
 
 # game/outfits.rpy:3351
 translate spanish new_wearables_outfits_unlocked_0dd1da17:
@@ -2002,7 +2002,7 @@ translate spanish new_wearables_outfits_unlocked_0dd1da17:
 translate spanish new_wearables_outfits_unlocked_4a6b0a5d:
 
     # n 1ksqsrlsbl "...Especially things like this [unlock.display_name].{w=0.75}{nw}"
-    n 1ksqsrlsbl "Especialmente cosas como este [unlock.display_name].{w=0.75}{nw}"
+    n 1ksqsrlsbl "Y menos cosas como este [unlock.display_name].{w=0.75}{nw}"
 
 # game/outfits.rpy:3353
 translate spanish new_wearables_outfits_unlocked_0a2d7537:
@@ -2026,7 +2026,7 @@ translate spanish new_wearables_outfits_unlocked_0e9a4c02:
 translate spanish new_wearables_outfits_unlocked_18377936:
 
     # extend 2ksrpol " just going to keep that too."
-    extend 2ksrpol " simplemente me lo voy a quedar."
+    extend 2ksrpol " también me lo voy a quedar."
 
 # game/outfits.rpy:3357
 translate spanish new_wearables_outfits_unlocked_e0905551:
@@ -2128,13 +2128,13 @@ translate spanish new_wearables_outfits_unlocked_46ba74db:
 translate spanish new_wearables_outfits_unlocked_9fa04236:
 
     # extend 4fnmpulsbl " I-{w=0.2}I mean."
-    extend 4fnmpulsbl " Q-{w=0.2}Quiero decir."
+    extend 4fnmpulsbl " D-{w=0.2}Digo."
 
 # game/outfits.rpy:3379
 translate spanish new_wearables_outfits_unlocked_ae488212:
 
     # n 1kslpulsbl "It's...{w=1}{nw}"
-    n 1kslpulsbl "Es que me...{w=1}{nw}"
+    n 1kslpulsbl "Es que...{w=1}{nw}"
 
 # game/outfits.rpy:3380
 translate spanish new_wearables_outfits_unlocked_260b5cf0:
@@ -2194,13 +2194,13 @@ translate spanish new_wearables_outfits_unlocked_3c9d171d:
 translate spanish new_wearables_outfits_unlocked_d2943438:
 
     # n 1fcsunlsbr "I...{w=0.75}{nw}"
-    n 1fcsunlsbr "Lo...{w=0.75}{nw}"
+    n 1fcsunlsbr "Te lo...{w=0.75}{nw}"
 
 # game/outfits.rpy:3392
 translate spanish new_wearables_outfits_unlocked_bf6daa71:
 
     # extend 4ksrunfsbl " really appreciate it."
-    extend 4ksrunfsbl " aprecio de verdad."
+    extend 4ksrunfsbl " agradezco de verdad."
 
 # game/outfits.rpy:3396
 translate spanish new_wearables_outfits_unlocked_6feed70d:
@@ -2212,7 +2212,7 @@ translate spanish new_wearables_outfits_unlocked_6feed70d:
 translate spanish new_wearables_outfits_unlocked_5a5c2b2c:
 
     # n 4fdwanfess "Nnnnnnn-!"
-    n 4fdwanfess "¡Venga ya!"
+    n 4fdwanfess "¡Nnnn!"
 
 # game/outfits.rpy:3398
 translate spanish new_wearables_outfits_unlocked_6ffc375d:
@@ -2266,7 +2266,7 @@ translate spanish new_wearables_outfits_unlocked_894849b4:
 translate spanish new_wearables_outfits_unlocked_e514291a:
 
     # n 1fcseml "I-{w=0.2}I'm glad to see you have {i}some{/i} taste after all to have found this."
-    n 1fcseml "M-{w=0.2}Me alegra ver que al final tienes algo de gusto por haber encontrado esto."
+    n 1fcseml "M-{w=0.2}Me alegra ver que tienes algo de gusto, al final, para haber encontrado esto."
 
 # game/outfits.rpy:3409
 translate spanish new_wearables_outfits_unlocked_b7d28ae7:
@@ -2308,7 +2308,7 @@ translate spanish new_wearables_outfits_unlocked_e480193c:
 translate spanish new_wearables_outfits_unlocked_99321807:
 
     # extend 4fslssl " Let's see what's next..."
-    extend 4fslssl " Veamos qué es lo siguiente..."
+    extend 4fslssl " A ver qué viene ahora..."
 
 # game/outfits.rpy:3424
 translate spanish new_wearables_outfits_unlocked_7454d9c7:
@@ -2320,7 +2320,7 @@ translate spanish new_wearables_outfits_unlocked_7454d9c7:
 translate spanish new_wearables_outfits_unlocked_e1e06591:
 
     # extend 1ksremlesd " there's {i}still{/i} more?!"
-    extend 1ksremlesd " ¡¿todavía hay más?!"
+    extend 1ksremlesd " ¡¿Todavía hay más?!"
 
 # game/outfits.rpy:3426
 translate spanish new_wearables_outfits_unlocked_fe80fa7f:
@@ -2344,7 +2344,7 @@ translate spanish new_wearables_outfits_unlocked_b494c5d9:
 translate spanish new_wearables_outfits_unlocked_268f42c9:
 
     # n 1fcsssl "Finally ran out of things to throw at me,{w=0.5}{nw}"
-    n 1fcsssl "Por fin se te han acabado las cosas que tirarme,{w=0.5}{nw}"
+    n 1fcsssl "Por fin se te han acabado los regalos que tirarme,{w=0.5}{nw}"
 
 # game/outfits.rpy:3434
 translate spanish new_wearables_outfits_unlocked_c3b32dac:
@@ -2368,7 +2368,7 @@ translate spanish new_wearables_outfits_unlocked_2ea6580c:
 translate spanish new_wearables_outfits_unlocked_cc04a805:
 
     # extend 1ksqsrlsbl " really wish you didn't do that,{w=0.1} you know."
-    extend 1ksqsrlsbl " ojalá no hubieras hecho eso,{w=0.1} ¿sabes?"
+    extend 1ksqsrlsbl " ojalá no hubieras hecho eso,{w=0.1} de verdad."
 
 # game/outfits.rpy:3438
 translate spanish new_wearables_outfits_unlocked_905bf91c:
@@ -2440,7 +2440,7 @@ translate spanish new_wearables_outfits_unlocked_52d1f608:
 translate spanish new_wearables_outfits_unlocked_0235bd1f:
 
     # n 4fnmtrl "You really need to stop giving away so much stuff,{w=0.1} [player].{w=1}{nw}"
-    n 4fnmtrl "Tienes que dejar de regalar tantas cosas,{w=0.1} [player].{w=1}{nw}"
+    n 4fnmtrl "Tienes que dejar de regalarme tantas cosas,{w=0.1} [player].{w=1}{nw}"
 
 # game/outfits.rpy:3466
 translate spanish new_wearables_outfits_unlocked_a81c12d1:
@@ -2452,7 +2452,7 @@ translate spanish new_wearables_outfits_unlocked_a81c12d1:
 translate spanish new_wearables_outfits_unlocked_f176ca4d:
 
     # n 1fslunlsbl "Especially when I can't do anything nice back..."
-    n 1fslunlsbl "Especialmente cuando no puedo hacer nada bonito a cambio..."
+    n 1fslunlsbl "Y menos cuando yo no puedo darte nada bonito a cambio..."
 
 # game/outfits.rpy:3468
 translate spanish new_wearables_outfits_unlocked_e95734cf:
@@ -2500,7 +2500,7 @@ translate spanish new_wearables_outfits_unlocked_49b99641:
 translate spanish new_wearables_outfits_unlocked_ea454692:
 
     # extend 2flrtrl " is that all of it?{w=0.5}{nw}"
-    extend 2flrtrl " ¿ya está todo?{w=0.5}{nw}"
+    extend 2flrtrl " ¿Ya está todo?{w=0.5}{nw}"
 
 # game/outfits.rpy:3485
 translate spanish new_wearables_outfits_unlocked_fe126c0d:
@@ -2524,7 +2524,7 @@ translate spanish new_wearables_outfits_unlocked_a749a61f:
 translate spanish new_wearables_outfits_unlocked_743cc210:
 
     # extend 4nsqajlsbl " suppose I better go put all this away now."
-    extend 4nsqajlsbl " supongo que será mejor que vaya a guardar todo esto."
+    extend 4nsqajlsbl " supongo que debería ir guardando todo esto."
 
 # game/outfits.rpy:3489
 translate spanish new_wearables_outfits_unlocked_ad437b86:
@@ -2560,7 +2560,7 @@ translate spanish new_wearables_outfits_unlocked_c40d72d8:
 translate spanish new_wearables_outfits_unlocked_f979f5a8:
 
     # extend 1ksrcafsbr " really appreciate the stuff you got me."
-    extend 1ksrcafsbr " aprecio de verdad lo que me has regalado."
+    extend 1ksrcafsbr " te agradezco de verdad lo que me has regalado."
 
 # game/outfits.rpy:3495
 translate spanish new_wearables_outfits_unlocked_d9c3832a:
@@ -2752,7 +2752,7 @@ translate spanish strings:
 
     # game/outfits.rpy:1510
     old "Double white hairbands"
-    new "Doble diadema blanca"
+    new "Dos diademas blancas"
 
     # game/outfits.rpy:1516
     old "Fried egg hairpin"
@@ -2804,7 +2804,7 @@ translate spanish strings:
 
     # game/outfits.rpy:1590
     old "Nya! sweater"
-    new "Jersey Nya!"
+    new "Jersey ¡Nya!"
 
     # game/outfits.rpy:1596
     old "Pastel goth overalls"
@@ -2852,7 +2852,7 @@ translate spanish strings:
 
     # game/outfits.rpy:1662
     old "Cozy cardigan"
-    new "Cárdigan cómodo"
+    new "Cárdigan acogedor"
 
     # game/outfits.rpy:1668
     old "Bunny pajamas"
@@ -3060,7 +3060,7 @@ translate spanish strings:
 
     # game/outfits.rpy:2021
     old "Nya! sweater getup"
-    new "Conjunto jersey Nya!"
+    new "Conjunto de jersey ¡Nya!"
 
     # game/outfits.rpy:2034
     old "Formal dress"
@@ -3080,7 +3080,7 @@ translate spanish strings:
 
     # game/outfits.rpy:2093
     old "Cozy cardigan outfit"
-    new "Conjunto de cárdigan cómodo"
+    new "Conjunto de cárdigan acogedor"
 
     # game/outfits.rpy:2103
     old "Pastel goth getup"
@@ -3096,7 +3096,7 @@ translate spanish strings:
 
     # game/outfits.rpy:2132
     old "Chocolate plaid collection"
-    new "Colección cuadros chocolate"
+    new "Colección de cuadros chocolate"
 
     # game/outfits.rpy:2142
     old "Office outfit"
@@ -3188,7 +3188,7 @@ translate spanish strings:
 
     # game/outfits.rpy:2818
     old "Copy which outfit?"
-    new "¿Copiar qué conjunto?"
+    new "¿Qué conjunto quieres copiar?"
 
     # game/outfits.rpy:2839
     old "Yes, I'm not done yet."
@@ -3264,11 +3264,11 @@ translate spanish strings:
 
     # game/outfits.rpy:1011
     old "One or more outfits failed to load; please check log for more information."
-    new "No se han podido cargar uno o más conjuntos; revisa el 'log' para más información."
+    new "No se han podido cargar uno o más conjuntos; consulta el log para más información."
 
     # game/outfits.rpy:1043
     old "One or more wearables failed to load; please check log for more information."
-    new "No se han podido cargar una o más conjuntos; revisa el 'log' para más información."
+    new "No se han podido cargar una o más prendas; consulta el log para más información."
 
     # game/outfits.rpy:1186
     old "Outfit saved!"
@@ -3276,11 +3276,11 @@ translate spanish strings:
 
     # game/outfits.rpy:1190
     old "Outfit save failed; check log for more information."
-    new "No se ha podido guardar el conjunto; revisa el 'log' para más información."
+    new "No se ha podido guardar el conjunto; consulta el log para más información."
 
     # game/outfits.rpy:1203
     old "Delete outfit failed; check log for more information."
-    new "No se ha podido borrar el conjunto; revisa el 'log' para más información."
+    new "No se ha podido borrar el conjunto; consulta el log para más información."
 
     # game/outfits.rpy:1222
     old "Outfit deleted!"
