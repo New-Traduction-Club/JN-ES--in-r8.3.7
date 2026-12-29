@@ -28,7 +28,7 @@ translate spanish strings:
 
     # game/screens.rpy:48
     old "E"
-    nEw "e"
+    new "E"
 
     # game/screens.rpy:50
     old "Fullscreen"
