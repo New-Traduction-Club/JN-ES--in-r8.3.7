@@ -196,7 +196,7 @@ translate spanish apology_bad_nickname_358dace5:
 translate spanish apology_bad_nickname_fa9020dc:
 
     # n 4fnman "Why would you even {i}think{/i} about doing that in the first place?"
-    n 4fnman "¿Por qué se te pasaría por la cabeza hacer eso para empezar?"
+    n 4fnman "¿por qué se te pasaría por la cabeza hacer eso para empezar?"
 
 # game/scriptapologies.rpy:124
 translate spanish apology_bad_nickname_77bc2020:
@@ -262,7 +262,7 @@ translate spanish apology_bad_nickname_c7b62c46:
 translate spanish apology_bad_nickname_a8b8f4f4:
 
     # n 4fsqful "...Or that you think a simple apology makes all that a-{w=0.2}okay."
-    n 4fsqful "O que creas que con una disculpa ya está todo arreglado."
+    n 4fsqful "o que creas que con una disculpa ya está todo arreglado."
 
 # game/scriptapologies.rpy:139
 translate spanish apology_bad_nickname_62fad7a6:
@@ -304,7 +304,7 @@ translate spanish apology_bad_nickname_f6392970:
 translate spanish apology_bad_nickname_e84331ec:
 
     # n 1fsqem "Did you seriously think apologizing {i}now{/i} would change anything?"
-    n 1fsqem "¿En serio pensabas que disculparte ahora cambiaría algo?"
+    n 1fsqem "En serio, ¿pensabas que disculparte ahora cambiaría algo?"
 
 # game/scriptapologies.rpy:150
 translate spanish apology_bad_nickname_edeb8ab4:
@@ -760,7 +760,7 @@ translate spanish apology_generic_53de64f8:
 translate spanish apology_generic_24c90059:
 
     # extend 3fwlbg " now do your best!{w=0.75}{nw}"
-    extend 3fwlbg " ¡así que esfuérzate al máximo!{w=0.75}{nw}"
+    extend 3fwlbg " así que ¡esfuérzate al máximo!{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:294
 translate spanish apology_generic_c10344fb:
@@ -1216,7 +1216,7 @@ translate spanish apology_prolonged_leave_f4189aba:
 translate spanish apology_prolonged_leave_449bee9f:
 
     # n 4knmbol "Right?"
-    n 4knmbol "¿No?"
+    n 4knmbol "¿no?"
 
 # game/scriptapologies.rpy:419
 translate spanish apology_prolonged_leave_8b76c59c:
@@ -1528,7 +1528,7 @@ translate spanish apology_rude_af1470b6:
 translate spanish apology_rude_29954bbf:
 
     # n 3knmfl "Do you seriously think people are gonna {i}like{/i} you if you act that way?"
-    n 3knmfl "¿En serio crees que vas a caerle bien a la gente si actúas así?"
+    n 3knmfl "En serio, ¿crees que vas a caerle bien a la gente si actúas así?"
 
 # game/scriptapologies.rpy:501
 translate spanish apology_rude_034c131d:
@@ -1774,7 +1774,7 @@ translate spanish apology_sudden_leave_a2edec9e:
 translate spanish apology_sudden_leave_31aac426:
 
     # n 2ksqsll "Just let me know when you're heading off."
-    n 2ksqsll "Solo avísame cuando te vayas a ir."
+    n 2ksqsll "solo avísame cuando te vayas a ir."
 
 # game/scriptapologies.rpy:568
 translate spanish apology_sudden_leave_f07cf49e:
@@ -2020,7 +2020,7 @@ translate spanish apology_unhealthy_677f491d:
 translate spanish apology_unhealthy_e389e6f9:
 
     # n 1knmsll "I do really care about you,{w=0.2} you know."
-    n 1knmsll "De verdad que me importas,{w=0.2} ¿sabes?"
+    n 1knmsll "de verdad que me importas,{w=0.2} ¿sabes?"
 
 # game/scriptapologies.rpy:639
 translate spanish apology_unhealthy_6f4301a9:
@@ -2110,7 +2110,7 @@ translate spanish apology_unhealthy_4d4f8848:
 translate spanish apology_unhealthy_8d114172:
 
     # n 4knmaj "But you gotta take better care of yourself!"
-    n 4knmaj "¡Pero tienes que cuidarte mejor!"
+    n 4knmaj "Pero ¡tienes que cuidarte mejor!"
 
 # game/scriptapologies.rpy:663
 translate spanish apology_unhealthy_bb7d98ce:
@@ -2218,7 +2218,7 @@ translate spanish apology_unhealthy_a3bfb2cc:
 translate spanish apology_unhealthy_c124078c:
 
     # n 2fsqan "...Then what does that say about me?"
-    n 2fsqan "¿Y eso qué dice de mí?"
+    n 2fsqan "¿y eso qué dice de mí?"
 
 # game/scriptapologies.rpy:685
 translate spanish apology_unhealthy_b023a3ec:
@@ -2302,7 +2302,7 @@ translate spanish apology_scare_49e746ef:
 translate spanish apology_scare_460f7344:
 
     # n 4ksqbol "...No more surprises like that,{w=0.2} okay?"
-    n 4ksqbol "No más sorpresas así,{w=0.2} ¿vale?"
+    n 4ksqbol "no más sorpresas así,{w=0.2} ¿vale?"
 
 # game/scriptapologies.rpy:721
 translate spanish apology_scare_77bf2544:
@@ -2632,7 +2632,7 @@ translate spanish apology_bad_player_name_f5fb3e5c:
 translate spanish apology_bad_player_name_fecb89c8:
 
     # n 4fsqfu "Did it {i}seriously{/i} take you this long to admit you were wrong to say that?"
-    n 4fsqfu "¿En serio te ha costado tanto admitir que te equivocaste al decir eso?"
+    n 4fsqfu "En serio, ¿te ha costado tanto admitir que te equivocaste al decir eso?"
 
 # game/scriptapologies.rpy:816
 translate spanish apology_bad_player_name_9daa96a8:
@@ -2818,7 +2818,7 @@ translate spanish apology_bad_player_name_3319704b:
 translate spanish apology_bad_player_name_3f19927c:
 
     # n 3fsqcalesi "...And you're going to accept the consequences."
-    n 3fsqcalesi "Y tú vas a aceptar las consecuencias."
+    n 3fsqcalesi "y tú vas a aceptar las consecuencias."
 
 # game/scriptapologies.rpy:853
 translate spanish apology_bad_player_name_5620f6ec:
@@ -2938,7 +2938,7 @@ translate spanish apology_bad_player_name_f2a7b3e6:
 translate spanish apology_bad_player_name_edf2467f:
 
     # extend 2fllscltsc " then you can tell me why I {b}should{/b}!"
-    extend 2fllscltsc " ¡entonces dime por qué {b}debería{/b} hacerlo yo!"
+    extend 2fllscltsc " entonces, ¡dime por qué {b}debería{/b} hacerlo yo!"
 
 # game/scriptapologies.rpy:883
 translate spanish apology_bad_player_name_d0a88155:

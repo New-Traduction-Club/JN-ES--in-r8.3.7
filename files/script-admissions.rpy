@@ -310,7 +310,7 @@ translate spanish admission_angry_5ad07505:
 translate spanish admission_angry_c9e6ddac:
 
     # n 2fcsbgsbr "A little exercise never hurt anyone either!{w=0.75}{nw}"
-    n 2fcsbgsbr "¡Un poco de ejercicio nunca le ha hecho daño a nadie!{w=0.75}{nw}"
+    n 2fcsbgsbr "¡un poco de ejercicio nunca le ha hecho daño a nadie!{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:136
 translate spanish admission_angry_41990e8b:
@@ -682,7 +682,7 @@ translate spanish admission_anxious_62a3d8f5:
 translate spanish admission_anxious_17a87e49:
 
     # n 2fsqbglsbl "With someone like {i}me{/i} backing you up?{w=0.75}{nw}"
-    n 2fsqbglsbl "¿Con alguien como yo de tu parte?{w=0.75}{nw}"
+    n 2fsqbglsbl "¿con alguien como yo de tu parte?{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:234
 translate spanish admission_anxious_733c88ce:
@@ -742,7 +742,7 @@ translate spanish admission_ashamed_e229972c:
 translate spanish admission_ashamed_c837c139:
 
     # extend 4fchgn " but I'm not giving up on you {i}that{/i} easily!"
-    extend 4fchgn " ¡pero no me voy a rendir contigo tan fácilmente!"
+    extend 4fchgn " pero, ¡no me voy a rendir contigo tan fácilmente!"
 
 # game/scriptadmissions.rpy:262
 translate spanish admission_ashamed_b8a75295:
@@ -844,7 +844,7 @@ translate spanish admission_ashamed_4373970b:
 translate spanish admission_ashamed_2f9cdad5:
 
     # extend 2fcsgsl " I-{w=0.2}I'm sure you didn't mean it!"
-    extend 2fcsgsl " ¡E-{w=0.2}Estoy segura de que no fue adrede!"
+    extend 2fcsgsl " ¡e-{w=0.2}estoy segura de que no fue adrede!"
 
 # game/scriptadmissions.rpy:292
 translate spanish admission_ashamed_5d56b53d:
@@ -922,7 +922,7 @@ translate spanish admission_ashamed_32879941:
 translate spanish admission_ashamed_d58eef31:
 
     # n 2uchgn "...So I guess we gotta do things the hard way!"
-    n 2uchgn "¡Así que supongo que habrá que hacerlo por las malas!"
+    n 2uchgn "Así que, ¡supongo que habrá que hacerlo por las malas!"
 
 # game/scriptadmissions.rpy:313
 translate spanish admission_ashamed_33990fe3:
@@ -1018,7 +1018,7 @@ translate spanish admission_bored_e9f30e8f:
 translate spanish admission_bored_72ca418b:
 
     # n 3fcsbg "Then why not check out what everyone else is doing for a change?"
-    n 3fcsbg "Pues mira qué están haciendo los demás, para variar."
+    n 3fcsbg "pues mira qué están haciendo los demás, para variar."
 
 # game/scriptadmissions.rpy:352
 translate spanish admission_bored_7f31f6ad:
@@ -1048,7 +1048,7 @@ translate spanish admission_bored_dc3941f2:
 translate spanish admission_bored_6ca33a84:
 
     # n 4fchgn "...So get up off your butt already and find out!{w=0.75}{nw}"
-    n 4fchgn "¡Así que levanta el culo de una vez y averígualo!{w=0.75}{nw}"
+    n 4fchgn "Así que, ¡levanta el culo de una vez y averígualo!{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:357
 translate spanish admission_bored_c59aa33c:
@@ -1066,7 +1066,7 @@ translate spanish admission_bored_e341fde4:
 translate spanish admission_bored_0a2d17fb:
 
     # n 2tsqsmesm "Pick up that game or book you were {i}totally{/i} gonna check out at some point...?"
-    n 2tsqsmesm "¿Y ese juego o libro que ibas a mirarte algún día...?"
+    n 2tsqsmesm "¿y ese juego o libro que ibas a mirarte algún día...?"
 
 # game/scriptadmissions.rpy:360
 translate spanish admission_bored_02fb931f:
@@ -1114,7 +1114,7 @@ translate spanish admission_bored_e18ed56d:
 translate spanish admission_bored_3d4be84c:
 
     # n 4fwlsm "Off you go,{w=0.2} [chosen_descriptor]!"
-    n 4fwlsm "¡Venga, en marcha,{w=0.2} [chosen_descriptor]!"
+    n 4fwlsm "Venga, ¡en marcha,{w=0.2} [chosen_descriptor]!"
 
 # game/scriptadmissions.rpy:373
 translate spanish admission_bored_737327f6:
@@ -1468,7 +1468,7 @@ translate spanish admission_bored_f5ed2c02:
 translate spanish admission_bored_674df82e:
 
     # n 4fchbg "Then get up off your butt and do something,{w=0.2} you dork!{w=0.75}{nw}"
-    n 4fchbg "¡Entonces levanta el culo y haz algo,{w=0.2} tont[end_letter_gender]!{w=0.75}{nw}"
+    n 4fchbg "entonces, ¡levanta el culo y haz algo,{w=0.2} tont[end_letter_gender]!{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:463
 translate spanish admission_bored_02ed0883:
@@ -1504,7 +1504,7 @@ translate spanish admission_bored_0aa7337d:
 translate spanish admission_bored_0f556852:
 
     # n 3fchbg "Then I don't know what is!{w=0.75}{nw}"
-    n 3fchbg "¡entonces no sé qué puede serlo!{w=0.75}{nw}"
+    n 3fchbg "entonces, ¡no sé qué puede serlo!{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:469
 translate spanish admission_bored_cdca8253:
@@ -1696,7 +1696,7 @@ translate spanish admission_confident_1876bd19:
 translate spanish admission_confident_817e51c7:
 
     # n 4fchbg "Well,{w=0.2} more power to you!"
-    n 4fchbg "¡Bueno,{w=0.2} bien por ti!"
+    n 4fchbg "Bueno,{w=0.2} ¡bien por ti!"
 
 # game/scriptadmissions.rpy:539
 translate spanish admission_confident_ec3ef8ee:
@@ -1882,7 +1882,7 @@ translate spanish admission_excited_e89cbc8a:
 translate spanish admission_excited_d1cba6d4:
 
     # n 2fcsssedz "Besides seeing yours truly,{w=0.2} {i}obviously{/i}.{w=0.75}{nw}"
-    n 2fcsssedz "Aparte de a mí,{w=0.2} obviamente.{w=0.75}{nw}"
+    n 2fcsssedz "aparte de a mí,{w=0.2} obviamente.{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:590
 translate spanish admission_excited_12f199de:
@@ -2182,7 +2182,7 @@ translate spanish admission_hungry_767ce662:
 translate spanish admission_hungry_9e73d64f:
 
     # n 2fcsaj "Now get off that butt of yours and sort something out already!{w=1}{nw}"
-    n 2fcsaj "¡Así que levanta el culo y busca algo de una vez!{w=1}{nw}"
+    n 2fcsaj "Así que, ¡levanta el culo y busca algo de una vez!{w=1}{nw}"
 
 # game/scriptadmissions.rpy:704
 translate spanish admission_hungry_e1a20dae:
@@ -2356,7 +2356,7 @@ translate spanish admission_hungry_d20359e0:
 translate spanish admission_hungry_16959cde:
 
     # n 2tnmfl "...Then what're you telling {i}me{/i} for?{w=0.75}{nw}"
-    n 2tnmfl "¿Entonces para qué me lo cuentas a mí?{w=0.75}{nw}"
+    n 2tnmfl "Entonces, ¿para qué me lo cuentas a mí?{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:747
 translate spanish admission_hungry_3450d80d:
@@ -2404,7 +2404,7 @@ translate spanish admission_hungry_332b4e99:
 translate spanish admission_hungry_b2986ab3:
 
     # n 1fcsaj "Now go make something already!"
-    n 1fcsaj "¡Venga, ve a prepararte algo ya!"
+    n 1fcsaj "Venga, ¡ve a prepararte algo ya!"
 
 # game/scriptadmissions.rpy:760
 translate spanish admission_hungry_711cc527:
@@ -2452,7 +2452,7 @@ translate spanish admission_hungry_ba91b13e:
 translate spanish admission_hungry_4a8a4b27:
 
     # extend 3fchgnelg " So no garbage for you~!"
-    extend 3fchgnelg " ¡Así que nada de basura para ti!"
+    extend 3fchgnelg " así que, ¡nada de basura para ti!"
 
 # game/scriptadmissions.rpy:793
 translate spanish admission_insecure_9d41a3da:
@@ -2560,7 +2560,7 @@ translate spanish admission_insecure_2b6466da:
 translate spanish admission_insecure_e5f0b9f7:
 
     # n 3fsrcs "When someone like {i}me{/i} has your back?"
-    n 3fsrcs "¿Con alguien como yo cubriéndote las espaldas?"
+    n 3fsrcs "¿con alguien como yo cubriéndote las espaldas?"
 
 # game/scriptadmissions.rpy:816
 translate spanish admission_insecure_000f212c:
@@ -3430,7 +3430,7 @@ translate spanish admission_sad_5a7c754c:
 translate spanish admission_sad_a487b366:
 
     # n 3knmbo "You can at least begin trying to fix how you feel about it."
-    n 3knmbo "Al menos puedes empezar a cambiar cómo te sientes con eso."
+    n 3knmbo "al menos puedes empezar a cambiar cómo te sientes con eso."
 
 # game/scriptadmissions.rpy:1064
 translate spanish admission_sad_b920eeb3:
@@ -3658,7 +3658,7 @@ translate spanish admission_sick_7531c68d:
 translate spanish admission_sick_cd6ea3f0:
 
     # n 1fsrpol "...Don't be a dummy about it.{w=1}{nw}"
-    n 1fsrpol "No seas tont[end_letter_gender] con esto.{w=1}{nw}"
+    n 1fsrpol "no seas tont[end_letter_gender] con esto.{w=1}{nw}"
 
 # game/scriptadmissions.rpy:1135
 translate spanish admission_sick_125a9955:
@@ -3886,7 +3886,7 @@ translate spanish admission_sick_ae63f5b1:
 translate spanish admission_sick_40d9c67d:
 
     # n 4fnmsll "Then the least you can do is try to recover the best you can."
-    n 4fnmsll "Entonces, como mínimo, intenta recuperarte lo mejor que puedas."
+    n 4fnmsll "entonces, como mínimo, intenta recuperarte lo mejor que puedas."
 
 # game/scriptadmissions.rpy:1189
 translate spanish admission_sick_3c8e7846:
@@ -4024,7 +4024,7 @@ translate spanish admission_sick_0ef660ea:
 translate spanish admission_sick_057568c5:
 
     # extend 2tllpueqm " Then maybe it was something you ate?{w=0.75}{nw}"
-    extend 2tllpueqm " ¿Entonces igual fue algo que comiste?{w=0.75}{nw}"
+    extend 2tllpueqm " entonces, ¿igual fue algo que comiste?{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1233
 translate spanish admission_sick_37422bda:
@@ -4156,7 +4156,7 @@ translate spanish admission_sick_eac9a23c:
 translate spanish admission_sick_975d3da0:
 
     # n 1fcssll "I really don't wanna get in the way of you feeling better.{w=0.75}{nw}"
-    n 1fcssll "No quiero ser un estorbo para que te recuperes, de verdad.{w=0.75}{nw}"
+    n 1fcssll "no quiero ser un estorbo para que te recuperes, de verdad.{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1259
 translate spanish admission_sick_96788f82:
@@ -4240,7 +4240,7 @@ translate spanish admission_tired_80064a71:
 translate spanish admission_tired_9df538de:
 
     # n 2fnmfl "...Then what're you doing hanging around here?{w=0.5}{nw}"
-    n 2fnmfl "¿Entonces qué haces todavía por aquí?{w=0.5}{nw}"
+    n 2fnmfl "Entonces, ¿qué haces todavía por aquí?{w=0.5}{nw}"
 
 # game/scriptadmissions.rpy:1301
 translate spanish admission_tired_46928350:
@@ -4270,7 +4270,7 @@ translate spanish admission_tired_e9ba0f75:
 translate spanish admission_tired_9b49fc62:
 
     # extend 4fcsbg " Off you go,{w=0.2} [chosen_descriptor]!{w=0.75}{nw}"
-    extend 4fcsbg " ¡Venga, lárgate,{w=0.2} [chosen_descriptor]!{w=0.75}{nw}"
+    extend 4fcsbg " venga, ¡lárgate,{w=0.2} [chosen_descriptor]!{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1307
 translate spanish admission_tired_65be342b:
@@ -4414,7 +4414,7 @@ translate spanish admission_tired_d57709de:
 translate spanish admission_tired_8936c16e:
 
     # extend 3fchgn " but I'm not making it for you!"
-    extend 3fchgn " ¡pero no te lo voy a preparar yo!"
+    extend 3fchgn " pero, ¡no te lo voy a preparar yo!"
 
 # game/scriptadmissions.rpy:1361
 translate spanish admission_tired_5b56774c:
@@ -4432,7 +4432,7 @@ translate spanish admission_tired_0bd5d0b2:
 translate spanish admission_tired_859b0dd1:
 
     # extend 4fnmpol " Did you {i}seriously{/i} not notice the time?"
-    extend 4fnmpol " ¿En serio no te has dado cuenta de la hora?"
+    extend 4fnmpol " En serio, ¿no te has dado cuenta de la hora?"
 
 # game/scriptadmissions.rpy:1364
 translate spanish admission_tired_fcb8afbe:
@@ -4558,7 +4558,7 @@ translate spanish admission_tired_77648e3d:
 translate spanish admission_tired_9db69d0a:
 
     # extend 4fchgn " But I'd be lying if I said Monika didn't look refreshed after a swig of that stuff!"
-    extend 4fchgn " ¡Pero mentiría si dijera que a Monika no se la ve como nueva después de un trago de eso!"
+    extend 4fchgn " Pero, ¡mentiría si dijera que a Monika no se la ve como nueva después de un trago de eso!"
 
 # game/scriptadmissions.rpy:1405
 translate spanish admission_tired_e5a95fc9:

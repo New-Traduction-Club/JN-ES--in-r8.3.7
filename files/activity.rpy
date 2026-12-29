@@ -388,11 +388,11 @@ translate spanish strings:
 
     # game/activity.rpy:430
     old "W-wait... what kind of app is that, [player]? [confused_emote]"
-    new "E-Espera... ¿Qué aplicación es esa, [player]? [confused_emote]"
+    new "E-Espera... ¿qué aplicación es esa, [player]? [confused_emote]"
 
     # game/activity.rpy:430
     old "Wait a second... is that some kind of recorder?"
-    new "Un segundo... ¿Eso es una grabadora?"
+    new "Un segundo... ¿eso es una grabadora?"
 
     # game/activity.rpy:430
     old "I-I hope you aren't recording me, [player]. [angry_emote]"

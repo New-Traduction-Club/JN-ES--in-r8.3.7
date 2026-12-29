@@ -225,7 +225,7 @@ translate spanish talk_using_computers_healthily_c96c4d34:
 translate spanish talk_using_computers_healthily_997d9065:
 
     # n 7tnmflsbr "Doesn't that mean you're spending a whole bunch of extra time sat around with your computer every day?{w=0.75}{nw}"
-    n 7tnmflsbr "¿No significa eso que pasas un montón de tiempo extra sentad[end_letter_gender] al ordenador cada día?{w=0.75}{nw}"
+    n 7tnmflsbr "¿no significa eso que pasas un montón de tiempo extra sentad[end_letter_gender] al ordenador cada día?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:1104
 translate spanish talk_using_computers_healthily_b9ea1364:
@@ -309,7 +309,7 @@ translate spanish talk_using_computers_healthily_ccfc75d5:
 translate spanish talk_using_computers_healthily_e5e28b93:
 
     # n 2fnmbg "You know what,{w=0.2} [player]?{w=0.75}{nw}"
-    n 2fnmbg "¿Sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
+    n 2fnmbg "¿sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:1145
 translate spanish talk_using_computers_healthily_c5ffa0a6:
@@ -567,7 +567,7 @@ translate spanish talk_using_computers_healthily_6d18985d:
 translate spanish talk_using_computers_healthily_ae75b8af:
 
     # extend 3fcsbg " so you better be giving your eyes a break too!"
-    extend 3fcsbg " ¡Así que más te vale darles un descanso a los ojos!"
+    extend 3fcsbg " Así que, ¡más te vale darles un descanso a los ojos!"
 
 # game/scripttopics.rpy:1200
 translate spanish talk_using_computers_healthily_0d017bdb:
@@ -597,7 +597,7 @@ translate spanish talk_using_computers_healthily_f10ee5c8:
 translate spanish talk_using_computers_healthily_bed33113:
 
     # extend 3fsqbg " So you better be using them!"
-    extend 3fsqbg " ¡Pues más te vale usarlas!"
+    extend 3fsqbg " Pues, ¡más te vale usarlas!"
 
 # game/scripttopics.rpy:1206
 translate spanish talk_using_computers_healthily_3b34152f:
@@ -663,7 +663,7 @@ translate spanish talk_using_computers_healthily_026f7e92:
 translate spanish talk_using_computers_healthily_99c35603:
 
     # n 6fcsbg "...So get off your butt and do some stretches or something!{w=0.75}{nw}"
-    n 6fcsbg "¡Así que levanta el culo y haz estiramientos o algo!{w=0.75}{nw}"
+    n 6fcsbg "Así que, ¡levanta el culo y haz estiramientos o algo!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:1217
 translate spanish talk_using_computers_healthily_678f781c:
@@ -717,7 +717,7 @@ translate spanish talk_using_computers_healthily_61cf651e:
 translate spanish talk_using_computers_healthily_f41dab50:
 
     # extend 3fnmfl " This one's easily the most important,{w=0.2} so listen up!"
-    extend 3fnmfl " Esta es sin duda la más importante,{w=0.2} ¡así que atiende!"
+    extend 3fnmfl " Esta es sin duda la más importante,{w=0.2} así que, ¡atiende!"
 
 # game/scripttopics.rpy:1226
 translate spanish talk_using_computers_healthily_7d5f9de2:
@@ -987,7 +987,7 @@ translate spanish talk_using_computers_healthily_fa6fe157:
 translate spanish talk_using_computers_healthily_f979fe8e:
 
     # n 3fcspo "...But that's gonna be nothing compared to the grade-A earache you're getting if you come crying to me later!"
-    n 3fcspo "¡Pero eso no será nada comparado con la bronca de campeonato que te va a caer si vienes llorándome luego!"
+    n 3fcspo "Pero, ¡eso no será nada comparado con la bronca de campeonato que te va a caer si vienes llorándome luego!"
 
 # game/scripttopics.rpy:1282
 translate spanish talk_using_computers_healthily_0ed1411f:
@@ -1035,7 +1035,7 @@ translate spanish talk_staying_active_cb63707d:
 translate spanish talk_staying_active_f9a4c420:
 
     # n 4fsqss "About that whole{w=0.5}{nw}"
-    n 4fsqss "¿Sobre todo eso de{w=0.5}{nw}"
+    n 4fsqss "¿sobre todo eso de{w=0.5}{nw}"
 
 # game/scripttopics.rpy:1319
 translate spanish talk_staying_active_3b3dc66a:
@@ -1101,7 +1101,7 @@ translate spanish talk_staying_active_69c0c65f:
 translate spanish talk_staying_active_0f861605:
 
     # n 7csqsm "As far as I'm concerned?"
-    n 7csqsm "¿Si me preguntas a mí?"
+    n 7csqsm "¿si me preguntas a mí?"
 
 # game/scripttopics.rpy:1330
 translate spanish talk_staying_active_52430eca:
@@ -1299,7 +1299,7 @@ translate spanish talk_staying_active_e1f6aa80:
 translate spanish talk_staying_active_6b3b4756:
 
     # extend 2cnmss " But at least when I was at school?"
-    extend 2cnmss " ¿Pero al menos cuando yo iba al instituto?"
+    extend 2cnmss " Pero, ¿al menos cuando yo iba al instituto?"
 
 # game/scripttopics.rpy:1373
 translate spanish talk_staying_active_0bf693d3:
@@ -1341,7 +1341,7 @@ translate spanish talk_staying_active_85bf9ab1:
 translate spanish talk_staying_active_d2d6e493:
 
     # extend 7tnmfl " But if we had any kind of special lessons,{w=0.2} or lab class?"
-    extend 7tnmfl " ¿Pero si tocaba alguna clase especial{w=0.2} o laboratorio?"
+    extend 7tnmfl " Pero, ¿si tocaba alguna clase especial{w=0.2} o laboratorio?"
 
 # game/scripttopics.rpy:1381
 translate spanish talk_staying_active_146364d4:
@@ -1431,7 +1431,7 @@ translate spanish talk_staying_active_d689f95c:
 translate spanish talk_staying_active_99e40021:
 
     # extend 2ccsposbr " it isn't like I'm just moaning for the sake of it!"
-    extend 2ccsposbr " ¡No es que me queje por vicio!"
+    extend 2ccsposbr " ¡no es que me queje por vicio!"
 
 # game/scripttopics.rpy:1396
 translate spanish talk_staying_active_76f630b0:
@@ -1497,7 +1497,7 @@ translate spanish talk_staying_active_f7c4304c:
 translate spanish talk_staying_active_a041ba50:
 
     # extend 4tnmbo " what about you though,{w=0.2} [player]?"
-    extend 4tnmbo " ¿Pero y tú qué,{w=0.2} [player]?"
+    extend 4tnmbo " Pero, ¿y tú qué,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:1420
 translate spanish talk_staying_active_0b3111f3:
@@ -1605,7 +1605,7 @@ translate spanish talk_staying_active_548abb38:
 translate spanish talk_staying_active_c9b381cd:
 
     # n 4ccsbglemesbr "B-{w=0.2}better hop to it,{w=0.2} [player]!"
-    n 4ccsbglemesbr "¡P-{w=0.2}Pues ponte a ello,{w=0.2} [player]!"
+    n 4ccsbglemesbr "P-{w=0.2}Pues, ¡ponte a ello,{w=0.2} [player]!"
 
 # game/scripttopics.rpy:1447
 translate spanish talk_staying_active_d221492f:
@@ -1767,7 +1767,7 @@ translate spanish talk_relieving_stress_87041b36:
 translate spanish talk_relieving_stress_47135665:
 
     # n 1fchbg "But do whatever works for you; {w=0.1}we all have our own comfort zones!"
-    n 1fchbg "Pero haz lo que te funcione a ti; {w=0.1}¡tod[end_letter_gender]s tenemos nuestra zona de confort!"
+    n 1fchbg "Pero haz lo que te funcione a ti; {w=0.1}¡Tod[end_letter_gender]s tenemos nuestra zona de confort!"
 
 # game/scripttopics.rpy:1498
 translate spanish talk_relieving_stress_f35da866:
@@ -1947,7 +1947,7 @@ translate spanish talk_careful_spending_4ad7039c:
 translate spanish talk_careful_spending_b7fe0a03:
 
     # n 1fsqsm "Gotta save up all we can for when we can hang out,{w=0.1} right?{w=0.5}{nw}"
-    n 1fsqsm "Hay que ahorrar todo lo que podamos para cuando podamos quedar,{w=0.1} ¿no?{w=0.5}{nw}"
+    n 1fsqsm "hay que ahorrar todo lo que podamos para cuando podamos quedar,{w=0.1} ¿no?{w=0.5}{nw}"
 
 # game/scripttopics.rpy:1549
 translate spanish talk_careful_spending_fbc1fc5d:
@@ -1971,7 +1971,7 @@ translate spanish talk_eating_well_707dbc11:
 translate spanish talk_eating_well_7c21b98f:
 
     # n "Have you eaten today?" nointeract
-    n "¿Has comido hoy?" nointeract
+    n "¿has comido hoy?" nointeract
 
 # game/scripttopics.rpy:1578
 translate spanish talk_eating_well_160bd1cf:
@@ -1983,7 +1983,7 @@ translate spanish talk_eating_well_160bd1cf:
 translate spanish talk_eating_well_9a8165b2:
 
     # extend 3fsqbg " But did you eat {i}well{/i},{w=0.1} [player]?"
-    extend 3fsqbg " ¿Pero has comido bien,{w=0.1} [player]?"
+    extend 3fsqbg " Pero, ¿has comido bien,{w=0.1} [player]?"
 
 # game/scripttopics.rpy:1582
 translate spanish talk_eating_well_50fa992b:
@@ -2109,7 +2109,7 @@ translate spanish talk_eating_well_9eb9b5f2:
 translate spanish talk_eating_well_d34d761f:
 
     # n 3usqss "I gotta get you into good habits by yourself before I'm there to make you."
-    n 3usqss "Tengo que conseguir que cojas buenos hábitos por ti mism[end_letter_gender] antes de que esté yo ahí para obligarte."
+    n 3usqss "tengo que conseguir que cojas buenos hábitos por ti mism[end_letter_gender] antes de que esté yo ahí para obligarte."
 
 # game/scripttopics.rpy:1606
 translate spanish talk_eating_well_56e0e4fd:
@@ -2157,7 +2157,7 @@ translate spanish talk_weather_setup_main_7ccf95d3:
 translate spanish talk_weather_setup_main_ba9261a0:
 
     # n "Where did you wanna start from,{w=0.1} [player]?" nointeract
-    n "¿Por dónde querías empezar,{w=0.1} [player]?" nointeract
+    n "¿por dónde querías empezar,{w=0.1} [player]?" nointeract
 
 # game/scripttopics.rpy:1648
 translate spanish talk_weather_setup_main_cd23da09:
@@ -2325,7 +2325,7 @@ translate spanish talk_weather_setup_main_b28178aa:
 translate spanish talk_weather_setup_main_09ecfbee:
 
     # extend 2fllpo " it's super boring out there!"
-    extend 2fllpo " ¡Es súper aburrido ahí fuera!"
+    extend 2fllpo " ¡es súper aburrido ahí fuera!"
 
 # game/scripttopics.rpy:1714
 translate spanish talk_weather_setup_main_97946c3a:
@@ -2439,7 +2439,7 @@ translate spanish talk_weather_setup_main_781b0ff0:
 translate spanish talk_weather_setup_main_e241a740:
 
     # n 1fchbg "Some actual weather!"
-    n 1fchbg "¡Con tiempo de verdad!"
+    n 1fchbg "¡con tiempo de verdad!"
 
 # game/scripttopics.rpy:1739
 translate spanish talk_weather_setup_main_908eab18:
@@ -2523,7 +2523,7 @@ translate spanish talk_weather_setup_main_febe879b:
 translate spanish talk_weather_setup_main_76ee66e4:
 
     # n "Are you okay if we get started now,{w=0.1} [player]?" nointeract
-    n "¿Te parece bien si empezamos ahora,{w=0.1} [player]?" nointeract
+    n "¿te parece bien si empezamos ahora,{w=0.1} [player]?" nointeract
 
 # game/scripttopics.rpy:1757
 translate spanish talk_weather_setup_main_637818b6:
@@ -2595,7 +2595,7 @@ translate spanish talk_weather_setup_api_key_7ccf95d3:
 translate spanish talk_weather_setup_api_key_9020db59:
 
     # n "Do you have the website open,{w=0.1} [player]?" nointeract
-    n "¿Tienes la web abierta,{w=0.1} [player]?" nointeract
+    n "¿tienes la web abierta,{w=0.1} [player]?" nointeract
 
 # game/scripttopics.rpy:1781
 translate spanish talk_weather_setup_api_key_4c1f94be:
@@ -2739,7 +2739,7 @@ translate spanish talk_weather_setup_api_key_ebe8309b:
 translate spanish talk_weather_setup_api_key_bc08f898:
 
     # n "Did you get an account sorted,{w=0.1} [player]?" nointeract
-    n "¿Has conseguido hacerte una cuenta,{w=0.1} [player]?" nointeract
+    n "¿has conseguido hacerte una cuenta,{w=0.1} [player]?" nointeract
 
 # game/scripttopics.rpy:1815
 translate spanish talk_weather_setup_api_key_826fd85f:
@@ -2823,7 +2823,7 @@ translate spanish talk_weather_setup_api_key_6376e09d:
 translate spanish talk_weather_setup_api_key_fa900d90:
 
     # extend 4fchbg " Then take it away,{w=0.1} [player]!"
-    extend 4fchbg " ¡Pues dale caña,{w=0.1} [player]!"
+    extend 4fchbg " Pues, ¡dale caña,{w=0.1} [player]!"
 
 # game/scripttopics.rpy:1844
 translate spanish talk_weather_setup_api_key_2bb6040d:
@@ -2871,7 +2871,7 @@ translate spanish talk_weather_setup_location_7e502b44:
 translate spanish talk_weather_setup_location_bdcc647d:
 
     # n 4uchss "...Your location,{w=0.1} obviously!"
-    n 4uchss "¡Tu ubicación,{w=0.1} obviamente!"
+    n 4uchss "¡tu ubicación,{w=0.1} obviamente!"
 
 # game/scripttopics.rpy:1866
 translate spanish talk_weather_setup_location_8a9b17a7:
@@ -2895,13 +2895,13 @@ translate spanish talk_weather_setup_location_a201da7c:
 translate spanish talk_weather_setup_location_4e522db0:
 
     # n "How do you wanna tell me, [player]?" nointeract
-    n "¿Cómo quieres decírmelo, [player]?" nointeract
+    n "¿cómo quieres decírmelo, [player]?" nointeract
 
 # game/scripttopics.rpy:1874
 translate spanish talk_weather_setup_location_8113f564:
 
     # n 1fchsm "Sure, I can give it a shot!{w=1}{nw}"
-    n 1fchsm "¡Claro, puedo intentarlo!{w=1}{nw}"
+    n 1fchsm "Claro, ¡puedo intentarlo!{w=1}{nw}"
 
 # game/scripttopics.rpy:1875
 translate spanish talk_weather_setup_location_61bb36b8:
@@ -2955,7 +2955,7 @@ translate spanish talk_weather_setup_location_9aade416:
 translate spanish talk_weather_setup_location_2c104191:
 
     # n 3nwlbg "Now...{w=0.3} wanna see something awesome, [player]?{w=1}{nw}"
-    n 3nwlbg "Ahora...{w=0.3} ¿Quieres ver algo increíble, [player]?{w=1}{nw}"
+    n 3nwlbg "Ahora...{w=0.3} ¿quieres ver algo increíble, [player]?{w=1}{nw}"
 
 # game/scripttopics.rpy:1893
 translate spanish talk_weather_setup_location_87ccefc9:
@@ -3069,7 +3069,7 @@ translate spanish talk_weather_setup_location_9cb4156e:
 translate spanish talk_weather_setup_location_a72309db:
 
     # extend 1flrbg " could you look these coordinates up and tell me if I got it right?"
-    extend 1flrbg " ¿Podrías buscar estas coordenadas y decirme si he acertado?"
+    extend 1flrbg " ¿podrías buscar estas coordenadas y decirme si he acertado?"
 
 # game/scripttopics.rpy:1935
 translate spanish talk_weather_setup_location_d28278e1:
@@ -3195,7 +3195,7 @@ translate spanish talk_weather_setup_manual_coords_dca096e5:
 translate spanish talk_weather_setup_manual_coords_25a9138b:
 
     # n "Which do you live in,{w=0.1} [player]?" nointeract
-    n "¿En cuál vives,{w=0.1} [player]?" nointeract
+    n "¿en cuál vives,{w=0.1} [player]?" nointeract
 
 # game/scripttopics.rpy:1983
 translate spanish talk_weather_setup_manual_coords_47fe3dbd:
@@ -3255,7 +3255,7 @@ translate spanish talk_weather_setup_manual_coords_84e907ff:
 translate spanish talk_weather_setup_manual_coords_1e15db9a:
 
     # n "Would you live in the {b}Eastern half{/b},{w=0.1} or the {b}Western half{/b}?" nointeract
-    n "¿Vivirías en la mitad este,{w=0.1} o en la mitad {b}oeste{/b}?" nointeract
+    n "¿vivirías en la mitad este,{w=0.1} o en la mitad {b}oeste{/b}?" nointeract
 
 # game/scripttopics.rpy:2007
 translate spanish talk_weather_setup_manual_coords_e01d606c:
@@ -3459,7 +3459,7 @@ translate spanish talk_weather_setup_manual_coords_24e4e546:
 translate spanish talk_weather_setup_manual_coords_fb6671e8:
 
     # n 4nnmaj "Your overall latitude would be [player_latitude],{w=0.1} and your overall longitude would be [player_longitude]."
-    n 4nnmaj "La latitud quedaría en [player_latitude],{w=0.1} y la longitud en [player_longitude]."
+    n 4nnmaj "la latitud quedaría en [player_latitude],{w=0.1} y la longitud en [player_longitude]."
 
 # game/scripttopics.rpy:2092
 translate spanish talk_weather_setup_manual_coords_f427c4a8:
@@ -3681,7 +3681,7 @@ translate spanish talk_weather_setup_verify_4c3354a7:
 translate spanish talk_weather_setup_verify_fb045057:
 
     # n "Do you remember?{w=0.3} Like,{w=0.2} at all?" nointeract
-    n "¿Te acuerdas?{w=0.3} En plan,{w=0.2} ¿de algo?" nointeract
+    n "¿te acuerdas?{w=0.3} En plan,{w=0.2} ¿de algo?" nointeract
 
 # game/scripttopics.rpy:2166
 translate spanish talk_weather_setup_verify_cd889154:
@@ -3711,7 +3711,7 @@ translate spanish talk_weather_setup_verify_5514d9b6:
 translate spanish talk_weather_setup_verify_6fabbaf4:
 
     # n 4tnmpueqm "Maybe you just gave me the wrong key...?"
-    n 4tnmpueqm "¿Me has dado mal la clave o qué...?"
+    n 4tnmpueqm "¿me has dado mal la clave o qué...?"
 
 # game/scripttopics.rpy:2171
 translate spanish talk_weather_setup_verify_de086f94:
@@ -3783,7 +3783,7 @@ translate spanish talk_weather_setup_verify_9a86b571:
 translate spanish talk_weather_setup_verify_d2f53b87:
 
     # n 2fsldvsbr "It might take a day or so for your API key to actually {i}activate{/i} so I can use it..."
-    n 2fsldvsbr "Puede que tu clave API tarde un día o así en activarse y que pueda usarla..."
+    n 2fsldvsbr "puede que tu clave API tarde un día o así en activarse y que pueda usarla..."
 
 # game/scripttopics.rpy:2185
 translate spanish talk_weather_setup_verify_9cde051e:
@@ -3861,7 +3861,7 @@ translate spanish talk_favourite_season_6d571e22:
 translate spanish talk_favourite_season_0a8d6ee5:
 
     # n 1fchts "It'd be summer!{w=0.2} Duh!"
-    n 1fchts "¡Sería el verano!{w=0.2} ¡Está claro!"
+    n 1fchts "¡sería el verano!{w=0.2} ¡Está claro!"
 
 # game/scripttopics.rpy:2220
 translate spanish talk_favourite_season_b67575aa:

@@ -274,7 +274,7 @@ translate spanish farewell_option_sleep_1bd2cd9d:
 translate spanish farewell_option_sleep_7209b591:
 
     # extend 2tnmem " It seriously took you {i}that{/i} long to notice the time?!"
-    extend 2tnmem " ¡¿En serio has tardado tanto en darte cuenta de la hora?!"
+    extend 2tnmem " En serio, ¡¿has tardado tanto en darte cuenta de la hora?!"
 
 # game/scriptfarewells.rpy:192
 translate spanish farewell_option_sleep_2a409e74:
@@ -328,7 +328,7 @@ translate spanish farewell_option_sleep_711ce01c:
 translate spanish farewell_option_sleep_a356fa88:
 
     # extend 2fslca " I guess."
-    extend 2fslca " Supongo."
+    extend 2fslca " supongo."
 
 # game/scriptfarewells.rpy:208
 translate spanish farewell_option_sleep_a147b242:
@@ -754,7 +754,7 @@ translate spanish farewell_option_going_out_1005bcb4:
 translate spanish farewell_option_going_out_3526c92c:
 
     # n 2fsqbg "I want my share of treats too!"
-    n 2fsqbg "¡Yo también quiero mi parte de las chuches!"
+    n 2fsqbg "¡yo también quiero mi parte de las chuches!"
 
 # game/scriptfarewells.rpy:314
 translate spanish farewell_option_going_out_3a16f632:
@@ -1126,7 +1126,7 @@ translate spanish farewell_option_work_f9e23ad2:
 translate spanish farewell_option_work_00202e1d:
 
     # n 1uwdaj "A-{w=0.1}and on a weekend,{w=0.1} too?{w=0.5}{nw}"
-    n 1uwdaj "¿Y-{w=0.1}Y en fin de semana,{w=0.1} también?{w=0.5}{nw}"
+    n 1uwdaj "¿y-{w=0.1}y en fin de semana,{w=0.1} también?{w=0.5}{nw}"
 
 # game/scriptfarewells.rpy:419
 translate spanish farewell_option_work_ac93e44c:
@@ -1456,7 +1456,7 @@ translate spanish farewell_option_play_6a52cb88:
 translate spanish farewell_option_play_d9686e91:
 
     # n 2uchgneme "Well,{w=0.1} your loss!{w=0.5}{nw}"
-    n 2uchgneme "¡Bueno,{w=0.1} tú te lo pierdes!{w=0.5}{nw}"
+    n 2uchgneme "Bueno,{w=0.1} ¡tú te lo pierdes!{w=0.5}{nw}"
 
 # game/scriptfarewells.rpy:525
 translate spanish farewell_option_play_341d6950:
@@ -1480,7 +1480,7 @@ translate spanish farewell_option_play_94de910c:
 translate spanish farewell_option_play_571622f0:
 
     # n 2usqct "You sure could use the practice,{w=0.1} huh?{w=0.5}{nw}"
-    n 2usqct "Seguro que te viene bien practicar,{w=0.1} ¿eh?{w=0.5}{nw}"
+    n 2usqct "seguro que te viene bien practicar,{w=0.1} ¿eh?{w=0.5}{nw}"
 
 # game/scriptfarewells.rpy:529
 translate spanish farewell_option_play_e8c38b7a:
@@ -1780,7 +1780,7 @@ translate spanish farewell_option_extended_leave_664fec28:
 translate spanish farewell_option_extended_leave_58789871:
 
     # n "Did you plan on being away long,{w=0.2} or...?" nointeract
-    n "¿Pensabas irte mucho tiempo,{w=0.2} o...?" nointeract
+    n "¿pensabas irte mucho tiempo,{w=0.2} o...?" nointeract
 
 # game/scriptfarewells.rpy:612
 translate spanish farewell_option_extended_leave_6945a0de:
@@ -2302,7 +2302,7 @@ translate spanish farewell_love_do_your_best_004f4516:
 translate spanish farewell_love_do_your_best_318ce1dd:
 
     # n 2flrssfsbr "S-{w=0.2}so you better do your best for me,{w=0.1} [chosen_endearment]!"
-    n 2flrssfsbr "¡A-{w=0.2}Así que más te vale esforzarte por mí,{w=0.1} [chosen_endearment]!"
+    n 2flrssfsbr "A-{w=0.2}Así que, ¡más te vale esforzarte por mí,{w=0.1} [chosen_endearment]!"
 
 # game/scriptfarewells.rpy:797
 translate spanish farewell_love_do_your_best_3de9003a:
@@ -2620,7 +2620,7 @@ translate spanish farewell_affectionate_enamored_was_having_fun_bb5f0824:
 translate spanish farewell_affectionate_enamored_was_having_fun_5dc55cf4:
 
     # n 1fchbll "Well,{w=0.1} if you gotta go,{w=0.1} you gotta go!"
-    n 1fchbll "¡Bueno,{w=0.1} si te tienes que ir,{w=0.1} te tienes que ir!"
+    n 1fchbll "Bueno,{w=0.1} ¡si te tienes que ir,{w=0.1} te tienes que ir!"
 
 # game/scriptfarewells.rpy:946
 translate spanish farewell_affectionate_enamored_was_having_fun_0ef5ecaf:
@@ -3550,7 +3550,7 @@ translate spanish farewell_short_session_ask_af4ebc60:
 translate spanish farewell_short_session_ask_3df41149:
 
     # n "Are you sure you wanna stay?" nointeract
-    n "¿Segur[end_letter_gender] que quieres quedarte?" nointeract
+    n "¿segur[end_letter_gender] que quieres quedarte?" nointeract
 
 # game/scriptfarewells.rpy:1675
 translate spanish farewell_short_session_ask_93de474f:
@@ -3580,7 +3580,7 @@ translate spanish farewell_short_session_ask_ba8dc592:
 translate spanish farewell_short_session_ask_9ca6b023:
 
     # n 4knmssl "Thanks,{w=0.2} [chosen_endearment].{w=0.75}{nw}"
-    n 4knmssl "Gracias,{w=0.2} [chosen_endearment].{w=0.75}{nw}"
+    n 4knmssl "gracias,{w=0.2} [chosen_endearment].{w=0.75}{nw}"
 
 # game/scriptfarewells.rpy:1683
 translate spanish farewell_short_session_ask_967ee25d:
@@ -4318,7 +4318,7 @@ translate spanish farewell_pleading_ask_bdcbeee6:
 translate spanish farewell_pleading_ask_663827bf:
 
     # n 4ksqsll "Just come back soon,{w=0.3} alright?"
-    n 4ksqsll "Vuelve pronto,{w=0.3} ¿vale?"
+    n 4ksqsll "vuelve pronto,{w=0.3} ¿vale?"
 
 # game/scriptfarewells.rpy:1940
 translate spanish farewell_pleading_ask_35b67b3d:
@@ -4372,7 +4372,7 @@ translate spanish farewell_gentle_ask_86577b89:
 translate spanish farewell_gentle_ask_e6c32e06:
 
     # n "You're sure you can't stay even a little longer?" nointeract
-    n "¿Segur[end_letter_gender] que no puedes quedarte ni un poquito más?" nointeract
+    n "¿segur[end_letter_gender] que no puedes quedarte ni un poquito más?" nointeract
 
 # game/scriptfarewells.rpy:1984
 translate spanish farewell_gentle_ask_307713ff:

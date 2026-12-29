@@ -778,7 +778,7 @@ translate spanish idle_math_attempts_dd343cd5:
 translate spanish idle_math_attempts_7253c8b8:
 
     # n 2fcsajlsbr "Y-{w=0.2}you {i}seriously{/i} need to learn how to speak up!{w=0.75}{nw}"
-    n 2fcsajlsbr "¡E-{w=0.2}En serio tienes que aprender a avisar!{w=0.75}{nw}"
+    n 2fcsajlsbr "E-{w=0.2}En serio, ¡tienes que aprender a avisar!{w=0.75}{nw}"
 
 # game/scriptidles.rpy:671
 translate spanish idle_math_attempts_956ff0c1:

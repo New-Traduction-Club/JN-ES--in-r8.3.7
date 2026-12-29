@@ -10,7 +10,7 @@ translate spanish joke_clock_eating_f8e24eb8:
 translate spanish joke_clock_eating_ee8b2e38:
 
     # n 1fsqbg "Have {i}you{/i} ever tried eating a clock?"
-    n 1fsqbg "¿Alguna vez has intentado comerte un reloj?"
+    n 1fsqbg "¿alguna vez has intentado comerte un reloj?"
 
 # game/scriptjokes.rpy:689
 translate spanish joke_clock_eating_9a0f1990:
@@ -52,7 +52,7 @@ translate spanish joke_anime_animated_b7fb3004:
 translate spanish joke_anime_animated_d354c81d:
 
     # n 1unmbo "You know how some people get really into their anime?{w=1}{nw}"
-    n 1unmbo "¿Sabes esa gente que vive por y para el anime?{w=1}{nw}"
+    n 1unmbo "¿sabes esa gente que vive por y para el anime?{w=1}{nw}"
 
 # game/scriptjokes.rpy:700
 translate spanish joke_anime_animated_66e2bd35:
@@ -70,7 +70,7 @@ translate spanish joke_anime_animated_d4b34688:
 translate spanish joke_anime_animated_29975a2e:
 
     # n 1tsqss "Would that make them...{w=1.25}{nw}"
-    n 1tsqss "¿Dirías que están muy...{w=1.25}{nw}"
+    n 1tsqss "¿dirías que están muy...{w=1.25}{nw}"
 
 # game/scriptjokes.rpy:703
 translate spanish joke_anime_animated_590db1a0:
@@ -154,7 +154,7 @@ translate spanish joke_blind_fish_c70d8b42:
 translate spanish joke_blind_fish_6666b1bb:
 
     # n 1tsqsl "What do you call a fish without eyes?"
-    n 1tsqsl "¿Qué hace un pez perezoso?"
+    n 1tsqsl "¿qué hace un pez perezoso?"
 
 # game/scriptjokes.rpy:729
 translate spanish joke_blind_fish_d9765246:
@@ -196,7 +196,7 @@ translate spanish joke_skeleton_music_d1143737:
 translate spanish joke_skeleton_music_72a6ac38:
 
     # n 1tsqsssbr "What's a skeleton's favorite instrument?"
-    n 1tsqsssbr "¿Cuál es el instrumento favorito de un esqueleto?"
+    n 1tsqsssbr "¿cuál es el instrumento favorito de un esqueleto?"
 
 # game/scriptjokes.rpy:740
 translate spanish joke_skeleton_music_a1e6983b:
@@ -292,7 +292,7 @@ translate spanish joke_tractor_trailer_6e2d87bf:
 translate spanish joke_tractor_trailer_c632a687:
 
     # n 1fchbg "...But I at least saw the {i}trailer{/i}!"
-    n 1fchbg "¡Pero al menos vi el tráiler!"
+    n 1fchbg "Pero, ¡al menos vi el tráiler!"
 
 # game/scriptjokes.rpy:772
 translate spanish joke_tentacle_tickles_a3b95060:
@@ -508,7 +508,7 @@ translate spanish joke_baking_baseball_e974824f:
 translate spanish joke_baking_baseball_34a50cb4:
 
     # n 1fsqss "...So what do baking and baseball both have in common?"
-    n 1fsqss "¿Entonces qué tienen en común un pastel y el béisbol?"
+    n 1fsqss "Entonces, ¿qué tienen en común un pastel y el béisbol?"
 
 # game/scriptjokes.rpy:832
 translate spanish joke_baking_baseball_d9765246:
@@ -580,7 +580,7 @@ translate spanish joke_distrust_atoms_0e195765:
 translate spanish joke_distrust_atoms_a9a4b97f:
 
     # n 1fnmbo "I never liked studying physics.{w=0.75}{nw}"
-    n 1fnmbo "Nunca me gustó estudiar física.{w=0.75}{nw}"
+    n 1fnmbo "nunca me gustó estudiar física.{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:852
 translate spanish joke_distrust_atoms_ba287cf4:
@@ -820,7 +820,7 @@ translate spanish joke_wrapped_up_quickly_d3738746:
 translate spanish joke_wrapped_up_quickly_3b9ea4a6:
 
     # n 1fsqbg "They sure...{w=1}{nw}"
-    n 1fsqbg "Tuvieron que...{w=1}{nw}"
+    n 1fsqbg "tuvieron que...{w=1}{nw}"
 
 # game/scriptjokes.rpy:916
 translate spanish joke_wrapped_up_quickly_1a2205fc:
@@ -844,7 +844,7 @@ translate spanish joke_carpentry_nailed_it_708d0a34:
 translate spanish joke_carpentry_nailed_it_63087704:
 
     # n 1tnmbo "I never really got into carpentry much."
-    n 1tnmbo "Nunca me ha ido mucho la carpintería."
+    n 1tnmbo "nunca me ha ido mucho la carpintería."
 
 # game/scriptjokes.rpy:924
 translate spanish joke_carpentry_nailed_it_7a969c32:
@@ -1012,7 +1012,7 @@ translate spanish joke_rabbit_lottery_0be3fd98:
 translate spanish joke_rabbit_lottery_b324c9f9:
 
     # n 1fchbg "But it makes perfect sense when you think about it!{w=1}{nw}"
-    n 1fchbg "¡Pero tiene sentido si lo piensas!{w=1}{nw}"
+    n 1fchbg "Pero, ¡tiene sentido si lo piensas!{w=1}{nw}"
 
 # game/scriptjokes.rpy:972
 translate spanish joke_rabbit_lottery_bd890613:
@@ -1024,7 +1024,7 @@ translate spanish joke_rabbit_lottery_bd890613:
 translate spanish joke_rabbit_lottery_8495b84c:
 
     # n 1fsqss "...How else do they join the{w=0.5}{nw}"
-    n 1fsqss "¿Si no, cómo iban a hacerse...{w=0.5}{nw}"
+    n 1fsqss "¿si no, cómo iban a hacerse...{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:974
 translate spanish joke_rabbit_lottery_c6fc509e:
@@ -1114,7 +1114,7 @@ translate spanish joke_con_crete_920b6b02:
 translate spanish joke_con_crete_de141833:
 
     # n 1fllfl "They got stuck with{w=0.5}{nw}"
-    n 1fllfl "¡Que todo era una...{w=0.5}{nw}"
+    n 1fllfl "¡que todo era una...{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:997
 translate spanish joke_con_crete_4d1bd8df:
@@ -1180,7 +1180,7 @@ translate spanish joke_bigger_ball_708d0a34:
 translate spanish joke_bigger_ball_bc092fec:
 
     # n 1nslsssbl "I ended up visiting the school nurse the last time I played sports."
-    n 1nslsssbl "La última vez que hice deporte acabé en la enfermería."
+    n 1nslsssbl "la última vez que hice deporte acabé en la enfermería."
 
 # game/scriptjokes.rpy:1016
 translate spanish joke_bigger_ball_5ed19fbf:
@@ -1402,7 +1402,7 @@ translate spanish joke_scarecrow_award_3e228309:
 translate spanish joke_scarecrow_award_467f47c2:
 
     # n 1fsqfl "It was {i}outstanding{/i}{w=0.75}{nw}"
-    n 1fsqfl "¡Destacaba{w=0.75}{nw}"
+    n 1fsqfl "¡destacaba{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1095
 translate spanish joke_scarecrow_award_8b7153f2:
@@ -1420,7 +1420,7 @@ translate spanish joke_sundae_school_008b61f4:
 translate spanish joke_sundae_school_97384d8f:
 
     # n 1tnmbo "I've been thinking about school a bunch lately."
-    n 1tnmbo "Últimamente he estado pensando mucho en las clases."
+    n 1tnmbo "últimamente he estado pensando mucho en las clases."
 
 # game/scriptjokes.rpy:1102
 translate spanish joke_sundae_school_ef60398c:
@@ -1444,7 +1444,7 @@ translate spanish joke_sundae_school_6cbeb60f:
 translate spanish joke_sundae_school_14ed944b:
 
     # n 1fcsan "But the schedule meant going in on a {i}weekend{/i}!{w=0.5}{nw}"
-    n 1fcsan "¡Pero había que ir el finde!{w=0.5}{nw}"
+    n 1fcsan "Pero, ¡había que ir el finde!{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1106
 translate spanish joke_sundae_school_bc4bff5f:
@@ -1570,7 +1570,7 @@ translate spanish joke_know_the_drill_b4e4335e:
 translate spanish joke_know_the_drill_11b20367:
 
     # n 1nsqsl "I always used to get annoyed at people doing construction work.{w=0.75}{nw}"
-    n 1nsqsl "Antes me ponía de los nervios que hubiera obras cerca.{w=0.75}{nw}"
+    n 1nsqsl "antes me ponía de los nervios que hubiera obras cerca.{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1139
 translate spanish joke_know_the_drill_a112b9da:
@@ -1588,13 +1588,13 @@ translate spanish joke_know_the_drill_08bca2bc:
 translate spanish joke_know_the_drill_99ca59ab:
 
     # extend 1fcsbo " I get they have a job to do.{w=0.75}{nw}"
-    extend 1fcsbo " Entiendo que tengan que trabajar.{w=0.75}{nw}"
+    extend 1fcsbo " entiendo que tengan que trabajar.{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1142
 translate spanish joke_know_the_drill_16ca2a66:
 
     # extend 1fsran " But do they seriously have to start so {i}early{/i}?!{w=0.75}{nw}"
-    extend 1fsran " ¡¿Pero hace falta que empiecen tan temprano?!{w=0.75}{nw}"
+    extend 1fsran " Pero, ¡¿hace falta que empiecen tan temprano?!{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1143
 translate spanish joke_know_the_drill_979a9259:
@@ -1990,7 +1990,7 @@ translate spanish joke_developers_committed_8c86e8a3:
 translate spanish joke_developers_committed_b480c5ac:
 
     # extend 1tlraj " I've always wondered."
-    extend 1tlraj " Siempre me lo he preguntado."
+    extend 1tlraj " siempre me lo he preguntado."
 
 # game/scriptjokes.rpy:1241
 translate spanish joke_developers_committed_bcd749ae:
@@ -2038,7 +2038,7 @@ translate spanish joke_developers_committed_f9f1d83f:
 translate spanish joke_developers_committed_d36834cb:
 
     # n 1nchgn "...They always seem to be pretty {i}committed{/i} already!"
-    n 1nchgn "¡Parece que siempre se están declarando!"
+    n 1nchgn "¡parece que siempre se están declarando!"
 
 # game/scriptjokes.rpy:1253
 translate spanish joke_shelved_plans_10b86542:
@@ -2728,7 +2728,7 @@ translate spanish joke_ex_press_delivery_0f5af775:
 translate spanish joke_ex_press_delivery_8bb3233f:
 
     # extend 1fsgem " So everyone just had to pack up and find new jobs immediately!{w=0.75}{nw}"
-    extend 1fsgem " ¡Así que todo el mundo tuvo que buscar trabajo nuevo de inmediato!{w=0.75}{nw}"
+    extend 1fsgem " Así que, ¡todo el mundo tuvo que buscar trabajo nuevo de inmediato!{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1416
 translate spanish joke_ex_press_delivery_48038e35:
@@ -3394,7 +3394,7 @@ translate spanish joke_sea_urchins_e7503a50:
 translate spanish joke_sea_urchins_efd9b049:
 
     # n 1csqem "Do I seriously have to read {i}this{/i} one out to you?{w=0.75}{nw}"
-    n 1csqem "¿En serio tengo que leerte esto?{w=0.75}{nw}"
+    n 1csqem "En serio, ¿tengo que leerte esto?{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1579
 translate spanish joke_sea_urchins_7981f476:
@@ -3442,7 +3442,7 @@ translate spanish joke_airforce_wings_8ff82d74:
 translate spanish joke_airforce_wings_f330b8c0:
 
     # extend 1tsgfl " Did you hear about the air force that began using birds to fly special missions?"
-    extend 1tsgfl " ¿Te has enterado de que la fuerza aérea ha empezado a usar pájaros para misiones especiales?"
+    extend 1tsgfl " ¿te has enterado de que la fuerza aérea ha empezado a usar pájaros para misiones especiales?"
 
 # game/scriptjokes.rpy:1591
 translate spanish joke_airforce_wings_53291f42:
@@ -3808,7 +3808,7 @@ translate spanish joke_sting_operation_87b1e0dd:
 translate spanish joke_sting_operation_0993e346:
 
     # extend 1cllbo " I gotta admit.{w=0.75}{nw}"
-    extend 1cllbo " Tengo que admitirlo.{w=0.75}{nw}"
+    extend 1cllbo " tengo que admitirlo.{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:1671
 translate spanish joke_sting_operation_25f8a8c5:
@@ -3856,7 +3856,7 @@ translate spanish joke_sculptors_steak_marbled_b730e231:
 translate spanish joke_sculptors_steak_marbled_7a152a36:
 
     # n 1fsgss "How do sculptors prefer their steaks?"
-    n 1fsgss "¿Cómo le gusta la carne a un escultor?"
+    n 1fsgss "¿cómo le gusta la carne a un escultor?"
 
 # game/scriptjokes.rpy:1683
 translate spanish joke_sculptors_steak_marbled_185a55be:

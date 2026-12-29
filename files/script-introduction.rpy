@@ -322,7 +322,7 @@ translate spanish introduction_collecting_thoughts_bb057751:
 translate spanish introduction_collecting_thoughts_aa712652:
 
     # extend 1kskem " I-{w=0.3}I was...{w=0.3}{nw}"
-    extend 1kskem " Y-{w=0.3}Yo estaba...{w=0.3}{nw}"
+    extend 1kskem " y-{w=0.3}yo estaba...{w=0.3}{nw}"
 
 # game/scriptintroduction.rpy:274
 translate spanish introduction_collecting_thoughts_9f120524:
@@ -472,7 +472,7 @@ translate spanish introduction_collecting_thoughts_e46d8801:
 translate spanish introduction_collecting_thoughts_0361eb1f:
 
     # n 1kwmpu "...You said you were [player]...{w=1} right?"
-    n 1kwmpu "Dijiste que eras [player]...{w=1} ¿verdad?"
+    n 1kwmpu "dijiste que eras [player]...{w=1} ¿verdad?"
 
 # game/scriptintroduction.rpy:315
 translate spanish introduction_collecting_thoughts_136a3001:
@@ -550,7 +550,7 @@ translate spanish introduction_collecting_thoughts_39fac840:
 translate spanish introduction_collecting_thoughts_aa76f15e:
 
     # extend 4kplsr " I don't think I can be alone right now.{w=1} I...{w=1} I just need to think."
-    extend 4kplsr " No creo que pueda estar sola ahora mismo.{w=1} Yo...{w=1} solo necesito pensar."
+    extend 4kplsr " no creo que pueda estar sola ahora mismo.{w=1} Yo...{w=1} solo necesito pensar."
 
 # game/scriptintroduction.rpy:333
 translate spanish introduction_collecting_thoughts_50de7b35:
@@ -604,7 +604,7 @@ translate spanish introduction_calmed_down_11f7570e:
 translate spanish introduction_calmed_down_235434be:
 
     # n 1kplun "T-{w=0.3}this is all coming on {i}super{/i} strongly right now."
-    n 1kplun "T-{w=0.3}Todo esto me está superando ahora mismo."
+    n 1kplun "t-{w=0.3}todo esto me está superando ahora mismo."
 
 # game/scriptintroduction.rpy:353
 translate spanish introduction_calmed_down_eece52f1:
@@ -772,7 +772,7 @@ translate spanish introduction_calmed_down_04676e59:
 translate spanish introduction_calmed_down_0e942771:
 
     # n 1kplsf "How do you wake up from a dream you've been having your {i}whole life{/i}?"
-    n 1kplsf "¿Cómo despiertas de un sueño que llevas teniendo toda la vida?"
+    n 1kplsf "¿cómo despiertas de un sueño que llevas teniendo toda la vida?"
 
 # game/scriptintroduction.rpy:388
 translate spanish introduction_calmed_down_c841b704:
@@ -874,7 +874,7 @@ translate spanish introduction_acceptance_d2a9427f:
 translate spanish introduction_acceptance_3813904f:
 
     # extend 2knmsl " I...{w=1} really am stuck here,{w=0.3} aren't I?"
-    extend 2knmsl " Estoy...{w=1} atrapada aquí de verdad,{w=0.3} ¿no?"
+    extend 2knmsl " estoy...{w=1} atrapada aquí de verdad,{w=0.3} ¿no?"
 
 # game/scriptintroduction.rpy:416
 translate spanish introduction_acceptance_077fbc70:

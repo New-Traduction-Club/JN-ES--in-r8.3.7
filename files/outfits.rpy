@@ -106,7 +106,7 @@ translate spanish outfits_wear_outfit_1f9d7bf7:
 translate spanish outfits_wear_outfit_9fb8fb96:
 
     # extend 7unmbo " did you have something in mind,{w=0.2} or?"
-    extend 7unmbo " ¿Tenías algo en mente,{w=0.2} o...?"
+    extend 7unmbo " ¿tenías algo en mente,{w=0.2} o...?"
 
 # game/outfits.rpy:2360
 translate spanish outfits_wear_outfit_e4423a38:
@@ -562,7 +562,7 @@ translate spanish outfits_remove_outfit_839f2157:
 translate spanish outfits_remove_outfit_c818f7aa:
 
     # n 7fchgn "Guess I should probably change,{w=0.2} huh?"
-    n 7fchgn "Supongo que debería cambiarme,{w=0.2} ¿no?"
+    n 7fchgn "supongo que debería cambiarme,{w=0.2} ¿no?"
 
 # game/outfits.rpy:2611
 translate spanish outfits_remove_outfit_ccb8c1cb:
@@ -706,7 +706,7 @@ translate spanish outfits_create_quit_209893e0:
 translate spanish outfits_create_quit_0ec17a11:
 
     # extend 3tnmpo " you don't want me to change after all?"
-    extend 3tnmpo " ¿Al final no quieres que me cambie?"
+    extend 3tnmpo " ¿al final no quieres que me cambie?"
 
 # game/outfits.rpy:2865
 translate spanish outfits_create_quit_c4c8cde2:
@@ -754,7 +754,7 @@ translate spanish outfits_create_save_4cccae30:
 translate spanish outfits_create_save_768059c4:
 
     # n "All finished,{w=0.2} [player]?" nointeract
-    n "¿Ya has terminado,{w=0.2} [player]?" nointeract
+    n "¿ya has terminado,{w=0.2} [player]?" nointeract
 
 # game/outfits.rpy:2882
 translate spanish outfits_create_save_21453d9e:
@@ -1558,7 +1558,7 @@ translate spanish new_wearables_outfits_unlocked_aaac23d0:
 translate spanish new_wearables_outfits_unlocked_f5460322:
 
     # n 4knmgsf "Y-{w=0.2}you couldn't have at {i}least{/i} waited for tomorrow?!{w=1}{nw}"
-    n 4knmgsf "¡¿N-{w=0.2}No podías haber esperado al menos a mañana?!{w=1}{nw}"
+    n 4knmgsf "¡¿n-{w=0.2}no podías haber esperado al menos a mañana?!{w=1}{nw}"
 
 # game/outfits.rpy:3224
 translate spanish new_wearables_outfits_unlocked_b7f1efa3:
@@ -2068,7 +2068,7 @@ translate spanish new_wearables_outfits_unlocked_1f69f662:
 translate spanish new_wearables_outfits_unlocked_90553d62:
 
     # n 1knmpulsbr "It's...{w=0.5} really nice.{w=0.75}{nw}"
-    n 1knmpulsbr "Es...{w=0.5} muy bonito.{w=0.75}{nw}"
+    n 1knmpulsbr "es...{w=0.5} muy bonito.{w=0.75}{nw}"
 
 # game/outfits.rpy:3366
 translate spanish new_wearables_outfits_unlocked_e66485e6:
@@ -2584,7 +2584,7 @@ translate spanish new_wearables_outfits_unlocked_9a632dd4:
 translate spanish new_wearables_outfits_unlocked_ef8a1224:
 
     # n 4tnmsslsbl "Where were we?{w=1}{nw}"
-    n 4tnmsslsbl "¿Por dónde íbamos?{w=1}{nw}"
+    n 4tnmsslsbl "¿por dónde íbamos?{w=1}{nw}"
 
 # game/outfits.rpy:3515
 translate spanish new_wearables_outfits_unlocked_902ba329:

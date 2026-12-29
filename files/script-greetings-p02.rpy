@@ -8,7 +8,7 @@ translate spanish greeting_affectionate_enamored_crawling_back_4438596f:
 translate spanish greeting_affectionate_enamored_crawling_back_c1919040:
 
     # n 6fcssmlesm "As {i}if{/i} you could resist crawling back to someone as awesome as me!"
-    n 6fcssmlesm "¡Como si pudieras resistirte a volver arrastrándote hacia alguien tan increíble como yo!"
+    n 6fcssmlesm "¡como si pudieras resistirte a volver arrastrándote hacia alguien tan increíble como yo!"
 
 # game/scriptgreetings.rpy:1363
 translate spanish greeting_affectionate_enamored_crawling_back_94d36f4e:
@@ -944,7 +944,7 @@ translate spanish greeting_broken_minus_enough_on_my_mind_8aa28dfe:
 translate spanish greeting_broken_minus_leave_me_be_a1165444:
 
     # n 1fcsfultsa "I'm so {w=0.2}{i}sick{/i}{w=0.2} of this."
-    n 1fcsfultsa "Estoy {w=0.2}harta{w=0.2} de esto."
+    n 1fcsfultsa "estoy {w=0.2}harta{w=0.2} de esto."
 
 # game/scriptgreetings.rpy:2008
 translate spanish greeting_broken_minus_leave_me_be_433b4dbb:
@@ -1064,7 +1064,7 @@ translate spanish greeting_feeling_better_sick_3e501d21:
 translate spanish greeting_feeling_better_sick_5071bdcb:
 
     # n 2unmajsbr "How're you holding up?"
-    n 2unmajsbr "¿Cómo lo llevas?"
+    n 2unmajsbr "¿cómo lo llevas?"
 
 # game/scriptgreetings.rpy:2115
 translate spanish greeting_feeling_better_sick_9f2cb5a7:
@@ -1166,7 +1166,7 @@ translate spanish greeting_feeling_better_sick_25fe5f9a:
 translate spanish greeting_feeling_better_sick_ba52f8e1:
 
     # n 6fchgnl "'Cause you've got a whole bunch of time to make all up to me!{w=0.75}{nw}"
-    n 6fchgnl "¡Porque me debes un montón de tiempo!{w=0.75}{nw}"
+    n 6fchgnl "¡porque me debes un montón de tiempo!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2136
 translate spanish greeting_feeling_better_sick_79a61a42:
@@ -1286,7 +1286,7 @@ translate spanish greeting_feeling_better_sick_84bf62f6:
 translate spanish greeting_feeling_better_sick_41c385e7:
 
     # n 4fcsbg "You aren't worming your way out of making it up to me that easily!{w=0.75}{nw}"
-    n 4fcsbg "¡No te vas a librar de compensármelo tan fácilmente!{w=0.75}{nw}"
+    n 4fcsbg "¡no te vas a librar de compensármelo tan fácilmente!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2167
 translate spanish greeting_feeling_better_sick_b0a99294_1:
@@ -1412,7 +1412,7 @@ translate spanish greeting_feeling_better_sick_b39e50a5:
 translate spanish greeting_feeling_better_sick_08e670e7:
 
     # n 4knmcal "Right?"
-    n 4knmcal "¿Verdad?"
+    n 4knmcal "¿verdad?"
 
 # game/scriptgreetings.rpy:2196
 translate spanish greeting_feeling_better_sick_3e77e9c9:
@@ -1520,7 +1520,7 @@ translate spanish greeting_feeling_better_sick_d1afcedf:
 translate spanish greeting_feeling_better_sick_b384eca4:
 
     # n 2fnmwrl "Then why did you feel the need to drag yourself back just to be here, [player]?!{w=0.75}{nw}"
-    n 2fnmwrl "¡¿Entonces por qué te has arrastrado hasta aquí solo para estar conmigo, [player]?!{w=0.75}{nw}"
+    n 2fnmwrl "entonces, ¡¿por qué te has arrastrado hasta aquí solo para estar conmigo, [player]?!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2225
 translate spanish greeting_feeling_better_sick_97a2deed:
@@ -1652,7 +1652,7 @@ translate spanish greeting_feeling_better_sick_c8cd78c5:
 translate spanish greeting_feeling_better_sick_f6a5c44a:
 
     # n 3ccswrlsbl "But it can't be at your own expense!{w=0.75}{nw}"
-    n 3ccswrlsbl "¡Pero no puede ser a tu costa!{w=0.75}{nw}"
+    n 3ccswrlsbl "Pero, ¡no puede ser a tu costa!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2252
 translate spanish greeting_feeling_better_sick_20a833ae:
@@ -1700,7 +1700,7 @@ translate spanish greeting_feeling_better_sick_8458c40c:
 translate spanish greeting_feeling_better_sick_61213c6b:
 
     # n 2knmwrsbl "Then why would you drag yourself all the way back here,{w=0.5}{nw}"
-    n 2knmwrsbl "¡¿Por qué te arrastras hasta aquí,{w=0.5}{nw}"
+    n 2knmwrsbl "¡¿por qué te arrastras hasta aquí,{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:2263
 translate spanish greeting_feeling_better_sick_e0b60c23:
@@ -1766,7 +1766,7 @@ translate spanish greeting_feeling_better_sick_31dbb15f:
 translate spanish greeting_feeling_better_sick_ab099ed0:
 
     # n 4ccsaj "Don't...{w=1}{nw}"
-    n 4ccsaj "No...{w=1}{nw}"
+    n 4ccsaj "no...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:2279
 translate spanish greeting_feeling_better_sick_39b75613:
@@ -1904,7 +1904,7 @@ translate spanish greeting_feeling_better_tired_98f6d1fb:
 translate spanish greeting_feeling_better_tired_ed7e4088:
 
     # n 2fchsmledz "It's time for some more fun with yours truly!"
-    n 2fchsmledz "¡Hora de pasarlo bien un rato más con una servidora!"
+    n 2fchsmledz "¡hora de pasarlo bien un rato más con una servidora!"
 
 # game/scriptgreetings.rpy:2339
 translate spanish greeting_feeling_better_tired_b6b6be2d:
@@ -2000,7 +2000,7 @@ translate spanish greeting_sudden_leave_89309947:
 translate spanish greeting_sudden_leave_88aeb7ae:
 
     # n 1knmsll "...Try to remember to say goodbye properly next time.{w=0.5}{nw}"
-    n 1knmsll "Intenta acordarte de despedirte en condiciones la próxima vez.{w=0.5}{nw}"
+    n 1knmsll "intenta acordarte de despedirte en condiciones la próxima vez.{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:2387
 translate spanish greeting_sudden_leave_905fae0f:
@@ -2150,7 +2150,7 @@ translate spanish greeting_prolonged_leave_b3bd5b7e:
 translate spanish greeting_prolonged_leave_f269dc71:
 
     # n 4klrsflsbl "...Don't just suddenly disappear for so long."
-    n 4klrsflsbl "No desaparezcas así, de repente y durante tanto tiempo."
+    n 4klrsflsbl "no desaparezcas así, de repente y durante tanto tiempo."
 
 # game/scriptgreetings.rpy:2442
 translate spanish greeting_prolonged_leave_11e583a9:
@@ -2408,7 +2408,7 @@ translate spanish greeting_morning_starshine_a5f07a0b:
 translate spanish greeting_morning_starshine_0ccd1601:
 
     # n 2cdlpul "You...{w=1}{nw}"
-    n 2cdlpul "De verdad...{w=1}{nw}"
+    n 2cdlpul "de verdad...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:2540
 translate spanish greeting_morning_starshine_a0f337a5:
@@ -2492,7 +2492,7 @@ translate spanish greeting_morning_lazy_78ee8fc1:
 translate spanish greeting_morning_lazy_738218b9:
 
     # extend 4fchgn " I swear you're lazier than Sayori sometimes!"
-    extend 4fchgn " ¡Te juro que a veces eres más vag[end_letter_gender] que Sayori!"
+    extend 4fchgn " ¡te juro que a veces eres más vag[end_letter_gender] que Sayori!"
 
 # game/scriptgreetings.rpy:2594
 translate spanish greeting_morning_lazy_198b62f9:
@@ -2642,7 +2642,7 @@ translate spanish greeting_morning_german_b5cc0db5:
 translate spanish greeting_morning_german_87f77185:
 
     # n 4fsgbg "Well,{w=0.2} better start looking sharp,{w=0.2} [player]!{w=0.75}{nw}"
-    n 4fsgbg "¡Bueno,{w=0.2} mejor que espabiles,{w=0.2} [player]!{w=0.75}{nw}"
+    n 4fsgbg "Bueno,{w=0.2} ¡mejor que espabiles,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2660
 translate spanish greeting_morning_german_2eabb95d:
@@ -2714,7 +2714,7 @@ translate spanish greeting_evening_long_day_0db59f73:
 translate spanish greeting_evening_long_day_b5839e02:
 
     # extend 2fcssm " Well,{w=0.2} you've come to the right place!"
-    extend 2fcssm " ¡Pues{w=0.2} has venido al sitio indicado!"
+    extend 2fcssm " Pues{w=0.2}, ¡has venido al sitio indicado!"
 
 # game/scriptgreetings.rpy:2736
 translate spanish greeting_evening_long_day_8ddb71c9:
@@ -2792,7 +2792,7 @@ translate spanish greeting_night_up_late_60b61b8c:
 translate spanish greeting_night_up_late_6104130c:
 
     # extend 3nchgn " Guess I'm not complaining!"
-    extend 3nchgn " ¡Supongo que no me quejo!"
+    extend 3nchgn " ¡supongo que no me quejo!"
 
 # game/scriptgreetings.rpy:2792
 translate spanish greeting_night_up_late_a2944d5a:
@@ -2900,7 +2900,7 @@ translate spanish greeting_night_what_time_do_you_call_this_cc7b8afb:
 translate spanish greeting_night_what_time_do_you_call_this_dce305d7:
 
     # extend 4nchgn " I swear that {i}never{/i} gets old."
-    extend 4nchgn " Te juro que eso nunca cansa."
+    extend 4nchgn " te juro que eso nunca cansa."
 
 # game/scriptgreetings.rpy:2850
 translate spanish greeting_night_what_time_do_you_call_this_ca541e12:
@@ -3140,7 +3140,7 @@ translate spanish greeting_sanjo_generic_4cccae30:
 translate spanish greeting_sanjo_generic_69c817c9:
 
     # n 3tnmss "What's new,{w=0.2} [player]?"
-    n 3tnmss "¿Qué hay de nuevo,{w=0.2} [player]?"
+    n 3tnmss "¿qué hay de nuevo,{w=0.2} [player]?"
 
 # game/scriptgreetings.rpy:2971
 translate spanish greeting_glasses_eyetest_7b8709c8:
@@ -3236,7 +3236,7 @@ translate spanish greeting_glasses_eyetest_e1cec7f1:
 translate spanish greeting_glasses_eyetest_2f2c0b83:
 
     # extend 3tnmss " What's up with you,{w=0.2} [player]?{w=0.75}{nw}"
-    extend 3tnmss " ¿Qué tal,{w=0.2} [player]?{w=0.75}{nw}"
+    extend 3tnmss " ¿qué tal,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:3000
 translate spanish greeting_glasses_eyetest_d4b66581:
@@ -3278,7 +3278,7 @@ translate spanish greeting_glasses_eyetest_a589b25d:
 translate spanish greeting_glasses_eyetest_ffea0cad:
 
     # extend 3fchsml " Now hurry up and get comfy already!"
-    extend 3fchsml " ¡Venga, date prisa y ponte cómod[end_letter_gender]!"
+    extend 3fchsml " Venga, ¡date prisa y ponte cómod[end_letter_gender]!"
 
 # game/scriptgreetings.rpy:3016
 translate spanish greeting_glasses_eyetest_8cf3c725:
@@ -3386,7 +3386,7 @@ translate spanish greeting_night_browsing_0ef66fe4:
 translate spanish greeting_night_browsing_330fd378:
 
     # n 3fsqss "What did {w=0.2}{i}you{/i}{w=0.2} wanna talk about so badly then,{w=0.5}{nw}"
-    n 3fsqss "¿De qué querías hablar tú con tanta urgencia,{w=0.5}{nw}"
+    n 3fsqss "¿de qué querías hablar tú con tanta urgencia,{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:3066
 translate spanish greeting_night_browsing_8eb0093c:

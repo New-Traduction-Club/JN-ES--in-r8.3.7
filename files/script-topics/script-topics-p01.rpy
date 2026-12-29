@@ -328,7 +328,7 @@ translate spanish talk_did_you_have_pets_c3a86cb2:
 translate spanish talk_did_you_have_pets_6b431c32:
 
     # n 7tnmfl "Where would I even {i}get{/i} one now anyway?{w=0.75}{nw}"
-    n 7tnmfl "¿Y de dónde iba a sacar uno ahora?{w=0.75}{nw}"
+    n 7tnmfl "¿y de dónde iba a sacar uno ahora?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:152
 translate spanish talk_did_you_have_pets_ba3e73eb:
@@ -400,7 +400,7 @@ translate spanish talk_did_you_have_pets_05e1aa3c:
 translate spanish talk_did_you_have_pets_c75b8a37:
 
     # n 4tnmpu "Keeping something {i}else{/i} here?{w=0.75}{nw}"
-    n 4tnmpu "¿Tener algo más aquí metido?{w=0.75}{nw}"
+    n 4tnmpu "¿tener algo más aquí metido?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:171
 translate spanish talk_did_you_have_pets_545ea6fb:
@@ -436,7 +436,7 @@ translate spanish talk_did_you_have_pets_6cf045d5:
 translate spanish talk_did_you_have_pets_118d5a87:
 
     # n 2ccsfl "I-{w=0.2}I know I'm already stuck here.{w=0.75}{nw}"
-    n 2ccsfl "Y-{w=0.2}Yo sé que ya estoy atrapada aquí.{w=0.75}{nw}"
+    n 2ccsfl "y-{w=0.2}yo sé que ya estoy atrapada aquí.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:179
 translate spanish talk_did_you_have_pets_a6858da5:
@@ -538,7 +538,7 @@ translate spanish talk_did_you_have_pets_c90ba1e3:
 translate spanish talk_did_you_have_pets_ad5c8124:
 
     # n 3tnmbo "Why all the talk about pets all of a sudden,{w=0.2} [player]?{w=0.75}{nw}"
-    n 3tnmbo "¿A qué viene hablar de mascotas tan de repente,{w=0.2} [player]?{w=0.75}{nw}"
+    n 3tnmbo "¿a qué viene hablar de mascotas tan de repente,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:203
 translate spanish talk_did_you_have_pets_7f5e1a24:
@@ -658,7 +658,7 @@ translate spanish talk_did_you_have_pets_ba16d339:
 translate spanish talk_did_you_have_pets_5d092bc8:
 
     # n 4fnmem "Seriously -{w=0.5}{nw}"
-    n 4fnmem "En serio...{w=0.5}{nw}"
+    n 4fnmem "en serio...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:241
 translate spanish talk_did_you_have_pets_9541af7f:
@@ -682,7 +682,7 @@ translate spanish talk_did_you_have_pets_e2e98f51:
 translate spanish talk_did_you_have_pets_888c47d8:
 
     # n 3fllwr "It wasn't like the excuses even made any {i}sense{/i} either!{w=0.75}{nw}"
-    n 3fllwr "¡Y eso que las excusas ni siquiera tenían sentido!{w=0.75}{nw}"
+    n 3fllwr "¡y eso que las excusas ni siquiera tenían sentido!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:245
 translate spanish talk_did_you_have_pets_43cc1b9d:
@@ -712,7 +712,7 @@ translate spanish talk_did_you_have_pets_cb1f4e43:
 translate spanish talk_did_you_have_pets_c8ab80cb:
 
     # n 4fcsan "...Even when I already {i}said{/i} I'd take care of all that stuff myself!"
-    n 4fcsan "¡Aunque ya hubiera dicho que me encargaría yo de todo!"
+    n 4fcsan "¡aunque ya hubiera dicho que me encargaría yo de todo!"
 
 # game/scripttopics.rpy:250
 translate spanish talk_did_you_have_pets_481a15de:
@@ -892,7 +892,7 @@ translate spanish talk_did_you_have_pets_c4285488:
 translate spanish talk_did_you_have_pets_dc0a4904:
 
     # n 6fcsbgeme "Something tells me you'd just {i}have{/i} to share it with me,{w=0.2} anyway."
-    n 6fcsbgeme "Algo me dice que no te aguantarías las ganas de contármelo de todas formas."
+    n 6fcsbgeme "algo me dice que no te aguantarías las ganas de contármelo de todas formas."
 
 # game/scripttopics.rpy:332
 translate spanish talk_did_you_have_pets_e7594759:
@@ -1168,7 +1168,7 @@ translate spanish talk_did_you_have_pets_592f1073:
 translate spanish talk_did_you_have_pets_48e419b1:
 
     # n 4tnmsllsbr "Did you wanna talk about something else instead,{w=0.2} or...?"
-    n 4tnmsllsbr "¿Querías que hablásemos de otra cosa,{w=0.2} o...?"
+    n 4tnmsllsbr "¿querías que hablásemos de otra cosa,{w=0.2} o...?"
 
 # game/scripttopics.rpy:407
 translate spanish talk_did_you_have_pets_0dd5b7b9:
@@ -1324,7 +1324,7 @@ translate spanish talk_did_you_have_pets_1091f3ad:
 translate spanish talk_did_you_have_pets_692dbffd:
 
     # n 3ccsbglsbl "Unless you just said that hoping {i}I{/i} like them too,{w=0.2} anyway."
-    n 3ccsbglsbl "A no ser que lo digas solo porque esperas que a mí también me gusten,{w=0.2} claro."
+    n 3ccsbglsbl "a no ser que lo digas solo porque esperas que a mí también me gusten,{w=0.2} claro."
 
 # game/scripttopics.rpy:447
 translate spanish talk_did_you_have_pets_43b8a602:
@@ -1552,7 +1552,7 @@ translate spanish talk_did_you_have_pets_10436cb8:
 translate spanish talk_did_you_have_pets_2e49034c:
 
     # n 2csqpo "Or I really {i}will{/i} have a bone to pick with you."
-    n 2csqpo "O tú y yo vamos a tener cuentas que ajustar."
+    n 2csqpo "o tú y yo vamos a tener cuentas que ajustar."
 
 # game/scripttopics.rpy:503
 translate spanish talk_did_you_have_pets_02996f73:
@@ -1876,7 +1876,7 @@ translate spanish talk_did_you_have_pets_843cdf12:
 translate spanish talk_did_you_have_pets_789cce6d:
 
     # n 4fsqss "...Or you really {i}will{/i} need them to dig you out of it.{w=0.75}{nw}"
-    n 4fsqss "O te vas a meter en un lío del que ni ellos te van a sacar.{w=0.75}{nw}"
+    n 4fsqss "o te vas a meter en un lío del que ni ellos te van a sacar.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:571
 translate spanish talk_did_you_have_pets_a3979d84:
@@ -1912,7 +1912,7 @@ translate spanish talk_did_you_have_pets_54911b08:
 translate spanish talk_did_you_have_pets_e1349444:
 
     # extend 3fchgn " but I love the little sounds they make!{w=0.75}"
-    extend 3fchgn " ¡pero me encantan los soniditos que hacen!{w=0.75}"
+    extend 3fchgn " pero ¡me encantan los soniditos que hacen!{w=0.75}"
 
 # game/scripttopics.rpy:581
 translate spanish talk_did_you_have_pets_e0a675b2:
@@ -2050,7 +2050,7 @@ translate spanish talk_did_you_have_pets_1e10f37c:
 translate spanish talk_did_you_have_pets_3368c4b8:
 
     # n 4nsrpo "...Or you really will find out how much I ham it up.{w=0.75}{nw}"
-    n 4nsrpo "O vas a ver el numerito que te monto.{w=0.75}{nw}"
+    n 4nsrpo "o vas a ver el numerito que te monto.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:608
 translate spanish talk_did_you_have_pets_0c481c57_1:
@@ -2242,7 +2242,7 @@ translate spanish talk_did_you_have_pets_054e7308:
 translate spanish talk_did_you_have_pets_3d659e90:
 
     # n 2fllbg "I guess I'll just try not to let it{w=0.5}{nw}"
-    n 2fllbg "Supongo que intentaré que no me{w=0.5}{nw}"
+    n 2fllbg "supongo que intentaré que no me{w=0.5}{nw}"
 
 # game/scripttopics.rpy:657
 translate spanish talk_did_you_have_pets_cbc20ca8:
@@ -2536,7 +2536,7 @@ translate spanish talk_did_you_have_pets_99edd972:
 translate spanish talk_did_you_have_pets_08889478:
 
     # extend 3unmaj " They're super smart too!{w=0.75}{nw}"
-    extend 3unmaj " ¡Y además son superlistas!{w=0.75}{nw}"
+    extend 3unmaj " Y además, ¡son superlistas!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:718
 translate spanish talk_did_you_have_pets_b3782c4a:
@@ -2560,7 +2560,7 @@ translate spanish talk_did_you_have_pets_2adbbdd7:
 translate spanish talk_did_you_have_pets_dee1ba0e:
 
     # n 2fsqbg "I bet you probably have plenty of {i}tails{/i} to tell by now,{w=0.5}{nw}"
-    n 2fsqbg "Seguro que tienes cola para rato con ellas,{w=0.5}{nw}"
+    n 2fsqbg "seguro que tienes cola para rato con ellas,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:722
 translate spanish talk_did_you_have_pets_f8e79d8b:
@@ -2746,7 +2746,7 @@ translate spanish talk_did_you_have_pets_dc10b7f1:
 translate spanish talk_did_you_have_pets_5448af30:
 
     # n 6fcsgsl "B-{w=0.2}but that's not to say that they {i}can't{/i} be cute,{w=0.1} obviously!{w=0.75}{nw}"
-    n 6fcsgsl "¡P-Pero eso no quiere decir que no puedan ser monas,{w=0.1} obviamente! {w=0.75}{nw}"
+    n 6fcsgsl "P-Pero, ¡eso no quiere decir que no puedan ser monas,{w=0.1} obviamente! {w=0.75}{nw}"
 
 # game/scripttopics.rpy:759
 translate spanish talk_did_you_have_pets_13893694:
@@ -2932,7 +2932,7 @@ translate spanish talk_did_you_have_pets_e1992c1c:
 translate spanish talk_did_you_have_pets_f5306740:
 
     # n 3ccsajl "I {i}have{/i} heard about how demanding they can be.{w=0.75}{nw}"
-    n 3ccsajl "He oído hablar de lo exigentes que pueden ser. {w=0.75}{nw}"
+    n 3ccsajl "he oído hablar de lo exigentes que pueden ser. {w=0.75}{nw}"
 
 # game/scripttopics.rpy:800
 translate spanish talk_did_you_have_pets_d6850124:
@@ -3028,7 +3028,7 @@ translate spanish talk_service_animals_59d448f8:
 translate spanish talk_service_animals_7d4df5e5:
 
     # extend 4unmfl " it's crazy how much work they do!{w=0.75}{nw}"
-    extend 4unmfl " ¡Es una locura la cantidad de trabajo que hacen! {w=0.75}{nw}"
+    extend 4unmfl " ¡es una locura la cantidad de trabajo que hacen! {w=0.75}{nw}"
 
 # game/scripttopics.rpy:844
 translate spanish talk_service_animals_7272173d:
@@ -3094,7 +3094,7 @@ translate spanish talk_service_animals_38364ace:
 translate spanish talk_service_animals_23d32cf5:
 
     # n 7tdlaj "I don't think I ever mentioned it before,{w=0.75}{nw}"
-    n 7tdlaj "Creo que no lo había mencionado antes,{w=0.75}{nw}"
+    n 7tdlaj "creo que no lo había mencionado antes,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:860
 translate spanish talk_service_animals_8f905c1f:
@@ -3226,7 +3226,7 @@ translate spanish talk_service_animals_5ae28def:
 translate spanish talk_service_animals_8e2e36c4:
 
     # n 2fslpu "Not that I expect you to care or anything,{w=0.75}{nw}"
-    n 2fslpu "No es que espere que te importe ni nada de eso,{w=0.75}{nw}"
+    n 2fslpu "no es que espere que te importe ni nada de eso,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:884
 translate spanish talk_service_animals_36dd13fd:
@@ -3358,7 +3358,7 @@ translate spanish talk_service_animals_9b8fdce1:
 translate spanish talk_service_animals_801f28ca:
 
     # n 3unmaj "Even helping out with managing medical conditions or avoiding allergies!"
-    n 3unmaj "¡E incluso ayudan a controlar problemas médicos o a evitar alergias!"
+    n 3unmaj "¡e incluso ayudan a controlar problemas médicos o a evitar alergias!"
 
 # game/scripttopics.rpy:908
 translate spanish talk_service_animals_1ef03c7e:
@@ -3406,7 +3406,7 @@ translate spanish talk_service_animals_4950969c:
 translate spanish talk_service_animals_2a8f4057:
 
     # n 4unmbo "But they're sorta like extra-tame pets for people going through rough times of some kind."
-    n 4unmbo "Pero son como mascotas superdóciles para gente que lo está pasando mal."
+    n 4unmbo "pero son como mascotas superdóciles para gente que lo está pasando mal."
 
 # game/scripttopics.rpy:916
 translate spanish talk_service_animals_aad94b4e:
@@ -3586,7 +3586,7 @@ translate spanish talk_service_animals_677f491d:
 translate spanish talk_service_animals_b3127c91:
 
     # n 4kslfllsbr "It would have been something...{w=1}{nw}"
-    n 4kslfllsbr "Habría sido algo... {w=1}{nw}"
+    n 4kslfllsbr "habría sido algo... {w=1}{nw}"
 
 # game/scripttopics.rpy:950
 translate spanish talk_service_animals_76e297f4:
@@ -3688,7 +3688,7 @@ translate spanish talk_service_animals_5e3fb253:
 translate spanish talk_service_animals_d39fa54f:
 
     # n 4uchgn "But they did let us go up and meet the animals they brought in with them!"
-    n 4uchgn "¡Pero sí que nos dejaron acercarnos a conocer a los animales que habían traído!"
+    n 4uchgn "pero, ¡sí que nos dejaron acercarnos a conocer a los animales que habían traído!"
 
 # game/scripttopics.rpy:972
 translate spanish talk_service_animals_c44b9f9f:
@@ -3946,7 +3946,7 @@ translate spanish talk_service_animals_6a1c6ac8:
 translate spanish talk_service_animals_5cc93350:
 
     # n 4fslsr "I can think of at least {i}one{/i} animal that could use some extra training right now...{w=0.75}{nw}"
-    n 4fslsr "Se me ocurre al menos un animal al que le vendría bien un poco de adiestramiento extra ahora... {w=0.75}{nw}"
+    n 4fslsr "se me ocurre al menos un animal al que le vendría bien un poco de adiestramiento extra ahora... {w=0.75}{nw}"
 
 # game/scripttopics.rpy:1026
 translate spanish talk_service_animals_9b20912e:

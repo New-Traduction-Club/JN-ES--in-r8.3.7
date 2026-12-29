@@ -160,7 +160,7 @@ translate spanish event_caught_reading_manga_16144aa2:
 translate spanish event_caught_reading_manga_82e372c2:
 
     # n 3fchbgsbr "What's new,{w=0.2} [player]?"
-    n 3fchbgsbr "¿Qué te cuentas,{w=0.2} [player]?"
+    n 3fchbgsbr "¿qué te cuentas,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:840
 translate spanish event_caught_writing_poetry_bb2cf764:
@@ -784,7 +784,7 @@ translate spanish event_reading_a_la_mode_dc77a805:
 translate spanish event_reading_a_la_mode_dfce51ce:
 
     # n "It's so {i}{cps=7.5}pretty{/cps}{/i}!"
-    n "¡Es tan {cps=7.5}bonito{/cps}!"
+    n "¡es tan {cps=7.5}bonito{/cps}!"
 
 # game/scriptevents.rpy:1194
 translate spanish event_reading_a_la_mode_09daf323:
@@ -1210,7 +1210,7 @@ translate spanish event_step_by_step_manga_de46954c:
 translate spanish event_step_by_step_manga_6af2ef63:
 
     # n 3tnmsslsbr "What's new,{w=0.2} [player]?"
-    n 3tnmsslsbr "¿Qué hay de nuevo,{w=0.2} [player]?"
+    n 3tnmsslsbr "¿qué hay de nuevo,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:1446
 translate spanish event_eyewear_problems_bb2cf764:
@@ -1528,7 +1528,7 @@ translate spanish event_eyewear_problems_4212f84f:
 translate spanish event_eyewear_problems_c4379110:
 
     # extend 2fsqbglesssbr " What else did you noti-{w=1}{nw}"
-    extend 2fsqbglesssbr " ¿qué más has nota...?{w=1}{nw}"
+    extend 2fsqbglesssbr " ¿Qué más has nota...?{w=1}{nw}"
 
 # game/scriptevents.rpy:1566
 translate spanish event_eyewear_problems_153e476a:
@@ -1870,7 +1870,7 @@ translate spanish event_eyewear_problems_6c5b39c7:
 translate spanish event_eyewear_problems_a04361bc:
 
     # n 2kchsslesd "W-{w=0.2}what's new,{w=0.2} [player]?"
-    n 2kchsslesd "¿Q-{w=0.2}Qué te cuentas,{w=0.2} [player]?"
+    n 2kchsslesd "¿q-{w=0.2}qué te cuentas,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:1679
 translate spanish event_wintendo_twitch_battery_dead_bb2cf764:
@@ -2020,7 +2020,7 @@ translate spanish event_wintendo_twitch_battery_dead_134ae55d:
 translate spanish event_wintendo_twitch_battery_dead_cdc803f3:
 
     # n 1ksqsmsbl "...{w=0.75}{nw}"
-    n 1ksqsmsbl "{w=0.75}{nw}"
+    n 1ksqsmsbl "... {w=0.75}{nw}"
 
 # game/scriptevents.rpy:1742
 translate spanish event_wintendo_twitch_battery_dead_ae8d3ada:
@@ -2062,7 +2062,7 @@ translate spanish event_wintendo_twitch_battery_dead_b067e033:
 translate spanish event_wintendo_twitch_battery_dead_855dd78e:
 
     # extend 1fcsgssbl " but you have no {i}IDEA{/i} how long I was trying to beat that stage!"
-    extend 1fcsgssbl " ¡pero no tienes ni idea de cuánto tiempo llevaba intentando pasarme ese nivel!"
+    extend 1fcsgssbl " pero, ¡no tienes ni idea de cuánto tiempo llevaba intentando pasarme ese nivel!"
 
 # game/scriptevents.rpy:1749
 translate spanish event_wintendo_twitch_battery_dead_14998a02:
@@ -2170,7 +2170,7 @@ translate spanish event_wintendo_twitch_battery_dead_6d0eca92:
 translate spanish event_wintendo_twitch_battery_dead_6c96cb6b:
 
     # n 1fdwwr "I-{w=0.2}I just...{w=0.5}{nw}"
-    n 1fdwwr "¡Y-{w=0.2}Yo la... {w=0.5}{nw}"
+    n 1fdwwr "¡y-{w=0.2}yo la... {w=0.5}{nw}"
 
 # game/scriptevents.rpy:1770
 translate spanish event_wintendo_twitch_battery_dead_b5ff059a:
@@ -2356,7 +2356,7 @@ translate spanish event_wintendo_twitch_game_over_0439e2ea:
 translate spanish event_wintendo_twitch_game_over_d0518c85:
 
     # n 1nskemlsbr "...{w=0.5}{nw}"
-    n 1nskemlsbr "{w=0.5}{nw}"
+    n 1nskemlsbr "... {w=0.5}{nw}"
 
 # game/scriptevents.rpy:1863
 translate spanish event_wintendo_twitch_game_over_61a1e870:
@@ -2506,7 +2506,7 @@ translate spanish event_wintendo_twitch_game_over_a3947a8d:
 translate spanish event_wintendo_twitch_game_over_f9ab9c28:
 
     # extend 3fcspolesi " Get to it then,{w=0.2} [player]!{w=0.75}{nw}"
-    extend 3fcspolesi " ¡Pues ponte a ello,{w=0.2} [player]!{w=0.75}{nw}"
+    extend 3fcspolesi " Pues, ¡ponte a ello,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:1899
 translate spanish event_wintendo_twitch_game_over_4257c13a:
@@ -2656,7 +2656,7 @@ translate spanish event_warm_package_c53cc1c6:
 translate spanish event_warm_package_5db0124c:
 
     # n "Now the {i}weather{/i} is giving me one!{w=1} Literally!"
-    n "¡Ahora el tiempo también me hace el vacío!{w=1} ¡Literalmente!"
+    n "¡ahora el tiempo también me hace el vacío!{w=1} ¡Literalmente!"
 
 # game/scriptevents.rpy:1969
 translate spanish event_warm_package_856ac192:
@@ -3070,7 +3070,7 @@ translate spanish event_warm_package_746a1fa1:
 translate spanish event_warm_package_619e81f0:
 
     # n 1fcscaesi "There's some things I just can't allow.{w=0.75}{nw}"
-    n 1fcscaesi "Hay cosas que no puedo permitir.{w=0.75}{nw}"
+    n 1fcscaesi "hay cosas que no puedo permitir.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2102
 translate spanish event_warm_package_c176c15e:
@@ -3154,7 +3154,7 @@ translate spanish event_warm_package_7a14b54a:
 translate spanish event_warm_package_c00e9df4:
 
     # n 1fnmgs "But that doesn't mean you should just throw on {i}anything{/i} you can find!"
-    n 1fnmgs "¡Pero no vale ponerse cualquier cosa que pilles!"
+    n 1fnmgs "Pero, ¡no vale ponerse cualquier cosa que pilles!"
 
 # game/scriptevents.rpy:2117
 translate spanish event_warm_package_268f139b:
@@ -3250,7 +3250,7 @@ translate spanish event_warm_package_0541a684:
 translate spanish event_warm_package_e37d9d93:
 
     # n 2fllem "...And then the air just snatches it away,{w=0.2} like a professional freeloader!{w=0.75}{nw}"
-    n 2fllem "¡Y entonces el aire te lo roba,{w=0.2} como un gorrón profesional!{w=0.75}{nw}"
+    n 2fllem "Y entonces, ¡el aire te lo roba,{w=0.2} como un gorrón profesional!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2134
 translate spanish event_warm_package_e3ad865e:
@@ -3274,7 +3274,7 @@ translate spanish event_warm_package_eba076cc:
 translate spanish event_warm_package_cdd7ee16:
 
     # n 2fchbg "So keep 'em nice and baggy,{w=0.2} [player]!{w=0.75}{nw}"
-    n 2fchbg "¡Así que lleva ropa holgada,{w=0.2} [player]!{w=0.75}{nw}"
+    n 2fchbg "Así que, ¡lleva ropa holgada,{w=0.2} [player]!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2138
 translate spanish event_warm_package_9a8047b0:
@@ -3334,7 +3334,7 @@ translate spanish event_warm_package_728e0894:
 translate spanish event_warm_package_c31d3442:
 
     # n 4ksqbo "...Just know your limits.{w=0.5}{nw}"
-    n 4ksqbo "Conoce tus límites.{w=0.5}{nw}"
+    n 4ksqbo "conoce tus límites.{w=0.5}{nw}"
 
 # game/scriptevents.rpy:2149
 translate spanish event_warm_package_81278399:
@@ -3478,7 +3478,7 @@ translate spanish event_warm_package_5bf4ff0a:
 translate spanish event_warm_package_e02b07c3:
 
     # n 3usqbg "...How about {i}you{/i} warm up that conversational muscle of yours?{w=1}{nw}"
-    n 3usqbg "¿Y si te pones tú a dar conversación un rato?{w=1}{nw}"
+    n 3usqbg "¿y si te pones tú a dar conversación un rato?{w=1}{nw}"
 
 # game/scriptevents.rpy:2194
 translate spanish event_warm_package_f6a1a526:
@@ -3682,13 +3682,13 @@ translate spanish event_sanjo_e43c44be:
 translate spanish event_sanjo_67a6eb78:
 
     # n 2fcssmeme "...{w=0.75}{nw}"
-    n 2fcssmeme "{w=0.75}{nw}"
+    n 2fcssmeme "... {w=0.75}{nw}"
 
 # game/scriptevents.rpy:2295
 translate spanish event_sanjo_a72201f5:
 
     # n 2ccssm "...{w=0.75}{nw}"
-    n 2ccssm "{w=0.75}{nw}"
+    n 2ccssm "... {w=0.75}{nw}"
 
 # game/scriptevents.rpy:2296
 translate spanish event_sanjo_8d01ef0d:

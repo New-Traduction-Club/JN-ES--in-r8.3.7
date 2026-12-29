@@ -94,7 +94,7 @@ translate spanish music_menu_e0ec8e24:
 translate spanish music_menu_1d84dfbe:
 
     # n "Did you want me to turn the music back up so you can pick something?" nointeract
-    n "¿Quieres que vuelva a subir el volumen para que puedas elegir algo?" nointeract
+    n "¿quieres que vuelva a subir el volumen para que puedas elegir algo?" nointeract
 
 # game/custommusic.rpy:370
 translate spanish music_menu_82ca2505:
@@ -118,13 +118,13 @@ translate spanish music_menu_b388399c:
 translate spanish music_menu_f86174f9:
 
     # extend 2unmaj " what did you wanna listen to?"
-    extend 2unmaj " ¿Qué querías escuchar?"
+    extend 2unmaj " ¿qué querías escuchar?"
 
 # game/custommusic.rpy:379
 translate spanish music_menu_1b0ce3d8:
 
     # n 3fcsbg "The sound of silence it is,{w=0.1} then!{w=0.5}{nw}"
-    n 3fcsbg "¡Pues silencio,{w=0.1} y ya está!{w=0.5}{nw}"
+    n 3fcsbg "Pues ¡silencio,{w=0.1} y ya está!{w=0.5}{nw}"
 
 # game/custommusic.rpy:380
 translate spanish music_menu_849deea0:

@@ -34,7 +34,7 @@ translate spanish headpats_start_14ab970d:
 translate spanish headpats_start_b138b283:
 
     # n 1ksqsllsbr "...Again,{w=0.2} [player]?"
-    n 1ksqsllsbr "¿Otra vez,{w=0.2} [player]?"
+    n 1ksqsllsbr "¿otra vez,{w=0.2} [player]?"
 
 # game/scriptheadpats.rpy:67
 translate spanish headpats_start_59b5a901:
@@ -256,7 +256,7 @@ translate spanish headpats_finished_85f15cab:
 translate spanish headpats_finished_29c87c37:
 
     # n 4knmbolsbr "Keep doing that just a little longer?"
-    n 4knmbolsbr "¿Seguir haciendo eso un poco más?"
+    n 4knmbolsbr "¿seguir haciendo eso un poco más?"
 
 # game/scriptheadpats.rpy:258
 translate spanish headpats_finished_dc43fb58:

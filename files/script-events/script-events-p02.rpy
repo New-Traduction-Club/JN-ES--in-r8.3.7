@@ -159,7 +159,7 @@ translate spanish event_sanjo_e52a3f54:
 translate spanish event_sanjo_c8ffb4ac:
 
     # extend 4csrsssbl " I'm not saying I'm gonna be some professional gardener or anything like that.{w=0.75}{nw}"
-    extend 4csrsssbl " No digo que vaya a ser jardinera profesional ni nada de eso.{w=0.75}{nw}"
+    extend 4csrsssbl " no digo que vaya a ser jardinera profesional ni nada de eso.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2390
 translate spanish event_sanjo_9bbf62f0:
@@ -177,7 +177,7 @@ translate spanish event_sanjo_ff5fe453:
 translate spanish event_sanjo_b08ea395:
 
     # n 6fchbg "Where better to start than a cactus,{w=0.2} right?"
-    n 6fchbg "¿Hay mejor forma de empezar que con un cactus,{w=0.2} no?"
+    n 6fchbg "¿hay mejor forma de empezar que con un cactus,{w=0.2} no?"
 
 # game/scriptevents.rpy:2393
 translate spanish event_sanjo_e3a3fc12:
@@ -423,7 +423,7 @@ translate spanish event_house_of_cards_7b88681e:
 translate spanish event_house_of_cards_44d19f1a:
 
     # extend 4csqemsbl "Is knocking {i}seriously{/i} that hard?"
-    extend 4csqemsbl "¿En serio es tan difícil llamar a la puerta?"
+    extend 4csqemsbl "En serio, ¿es tan difícil llamar a la puerta?"
 
 # game/scriptevents.rpy:2486
 translate spanish event_house_of_cards_57b541f8:
@@ -741,7 +741,7 @@ translate spanish event_house_of_cards_d766d96b:
 translate spanish event_house_of_cards_1921c8e7:
 
     # extend 6fsqbg " But making this up to me is just the hand you've been dealt!"
-    extend 6fsqbg " ¡Pero te ha tocado jugar la carta de compensarme!"
+    extend 6fsqbg " Pero, ¡te ha tocado jugar la carta de compensarme!"
 
 # game/scriptevents.rpy:2567
 translate spanish event_house_of_cards_c51e8928:
@@ -963,7 +963,7 @@ translate spanish event_blackjack_unlock_ffe40c94:
 translate spanish event_blackjack_unlock_1dd6ea77:
 
     # extend 2fcsgslsbr " W-{w=0.2}well,{w=0.2} finally!"
-    extend 2fcsgslsbr " ¡B-{w=0.2}Bueno,{w=0.2} ya era hora!"
+    extend 2fcsgslsbr " B-{w=0.2}Bueno,{w=0.2} ¡ya era hora!"
 
 # game/scriptevents.rpy:2688
 translate spanish event_blackjack_unlock_54c93ff1:
@@ -1125,7 +1125,7 @@ translate spanish event_blackjack_unlock_49ad00ce:
 translate spanish event_blackjack_unlock_35907f89:
 
     # extend 7nllaj " I know we've played a bunch of Snap before,{w=0.2} obviously.{w=0.75}{nw}"
-    extend 7nllaj " Sé que hemos jugado un montón al Snap,{w=0.2} claro.{w=0.75}{nw}"
+    extend 7nllaj " sé que hemos jugado un montón al Snap,{w=0.2} claro.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2717
 translate spanish event_blackjack_unlock_30db7323:
@@ -1353,7 +1353,7 @@ translate spanish event_blackjack_unlock_142cae9d:
 translate spanish event_blackjack_unlock_eb9c0899:
 
     # extend 3fspbg " And it's {i}super{/i} easy to pick up too!"
-    extend 3fspbg " ¡Y encima es superfácil de pillar!"
+    extend 3fspbg " Y encima, ¡es superfácil de pillar!"
 
 # game/scriptevents.rpy:2765
 translate spanish event_blackjack_unlock_ed83d922:
@@ -1383,7 +1383,7 @@ translate spanish event_blackjack_unlock_44016e04:
 translate spanish event_blackjack_unlock_43a8c969:
 
     # extend 3fchgnelg " But at least you'll be having tons of fun while you do!"
-    extend 3fchgnelg " ¡Pero al menos te lo pasarás genial mientras tanto!"
+    extend 3fchgnelg " Pero, ¡al menos te lo pasarás genial mientras tanto!"
 
 # game/scriptevents.rpy:2770
 translate spanish event_blackjack_unlock_aebb9ddc:
@@ -1527,7 +1527,7 @@ translate spanish event_blackjack_unlock_a137e5d6:
 translate spanish event_blackjack_unlock_c25b22e9:
 
     # n 7fchbgl "What's happening,{w=0.2} [chosen_descriptor]?"
-    n 7fchbgl "¿Qué pasa,{w=0.2} [chosen_descriptor]?"
+    n 7fchbgl "¿qué pasa,{w=0.2} [chosen_descriptor]?"
 
 # game/scriptevents.rpy:2845
 translate spanish event_internet_connection_2968f6e8:
@@ -1551,7 +1551,7 @@ translate spanish event_internet_connection_80b4ffca:
 translate spanish event_internet_connection_93135a8b:
 
     # n "'Kay...{w=1} Now where did I pause it last time...?"
-    n "Vale...{w=1} ¿Dónde lo dejé pausado la última vez...?"
+    n "Vale...{w=1} ¿dónde lo dejé pausado la última vez...?"
 
 # game/scriptevents.rpy:2851
 translate spanish event_internet_connection_bb2cf764:
@@ -1683,7 +1683,7 @@ translate spanish event_internet_connection_f8141ca6:
 translate spanish event_internet_connection_5d090b66:
 
     # n "Can you seriously dodge {i}any{/i} slower?"
-    n "¿En serio no puedes esquivar más despacio?"
+    n "En serio, ¿no puedes esquivar más despacio?"
 
 # game/scriptevents.rpy:2902
 translate spanish event_internet_connection_5e65d95f:
@@ -1821,7 +1821,7 @@ translate spanish event_internet_connection_318c328e:
 translate spanish event_internet_connection_f748feb0:
 
     # extend 4fcsanl " but the connection here absolutely {b}blows{/b}!"
-    extend 4fcsanl " ¡pero la conexión aquí es una auténtica {b}mierda{/b}!"
+    extend 4fcsanl " pero, ¡la conexión aquí es una auténtica {b}mierda{/b}!"
 
 # game/scriptevents.rpy:2985
 translate spanish event_internet_connection_2a579924:
@@ -1995,7 +1995,7 @@ translate spanish event_internet_connection_4e9195cc:
 translate spanish event_internet_connection_ee1e3803:
 
     # n 7ccsbgl "A-{w=0.2}at least there's {i}one{/i} connection here I can always rely on,{w=0.2} right?{w=0.75}{nw}"
-    n 7ccsbgl "A-{w=0.2}Al menos hay una conexión aquí con la que siempre puedo contar,{w=0.2} ¿no?{w=0.75}{nw}"
+    n 7ccsbgl "a-{w=0.2}al menos hay una conexión aquí con la que siempre puedo contar,{w=0.2} ¿no?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3034
 translate spanish event_internet_connection_4257c13a:
@@ -2025,7 +2025,7 @@ translate spanish event_internet_connection_a0597f04:
 translate spanish event_internet_connection_1aecb489:
 
     # n 2nchgnl "Now get comfy already!"
-    n 2nchgnl "¡Venga, acomódate!"
+    n 2nchgnl "Venga, ¡acomódate!"
 
 # game/scriptevents.rpy:3047
 translate spanish event_internet_connection_1e8cf8bf:
@@ -2037,7 +2037,7 @@ translate spanish event_internet_connection_1e8cf8bf:
 translate spanish event_internet_connection_8bc37f37:
 
     # n 7fsqbgl "Looks like there's still {i}one{/i} connection here that isn't gonna flake out on me.{w=0.75}{nw}"
-    n 7fsqbgl "Parece que todavía queda una conexión por aquí que no me va a dejar tirada.{w=0.75}{nw}"
+    n 7fsqbgl "parece que todavía queda una conexión por aquí que no me va a dejar tirada.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3049
 translate spanish event_internet_connection_fbdf2fe5:
@@ -2115,7 +2115,7 @@ translate spanish event_change_of_atmosphere_c176b122:
 translate spanish event_change_of_atmosphere_9e47e3bf:
 
     # n "And these busted wooden chairs...{w=1} Would it have seriously killed them to get furniture that was actually comfortable or what?"
-    n "Y estas sillas de madera destartaladas...{w=1} ¿En serio les costaba tanto conseguir muebles que fuesen cómodos de verdad?"
+    n "Y estas sillas de madera destartaladas...{w=1} En serio, ¿les costaba tanto conseguir muebles que fuesen cómodos de verdad?"
 
 # game/scriptevents.rpy:3103
 translate spanish event_change_of_atmosphere_a9661842:
@@ -2229,7 +2229,7 @@ translate spanish event_change_of_atmosphere_033cc264:
 translate spanish event_change_of_atmosphere_57ad5d65:
 
     # n "Where did they leave that stupid bucket?{w=0.75} I {i}know{/i} they had one in here!\n{w=0.75}I had to stand outside with it enough times..."
-    n "¿Dónde han dejado ese estúpido cubo?{w=0.75} ¡Sé que tenían uno aquí!\n{w=0.75}Me ha tocado estar fuera con él suficientes veces..."
+    n "¿dónde han dejado ese estúpido cubo?{w=0.75} ¡Sé que tenían uno aquí!\n{w=0.75}Me ha tocado estar fuera con él suficientes veces..."
 
 # game/scriptevents.rpy:3144
 translate spanish event_change_of_atmosphere_95dcb2a2:
@@ -2337,7 +2337,7 @@ translate spanish event_change_of_atmosphere_d5e06fd5:
 translate spanish event_change_of_atmosphere_02a328f9:
 
     # n 3ccsgslsbl "...And did you seriously have to pick {i}now{/i} of all times to show up?{w=0.75}{nw}"
-    n 3ccsgslsbl "¿Y en serio tenías que elegir este momento para aparecer?{w=0.75}{nw}"
+    n 3ccsgslsbl "Y en serio, ¿tenías que elegir este momento para aparecer?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3205
 translate spanish event_change_of_atmosphere_28d7f5e3:
@@ -2421,7 +2421,7 @@ translate spanish event_change_of_atmosphere_76b3ae5c:
 translate spanish event_change_of_atmosphere_7315305c:
 
     # n 7fcsem "Like...{w=0.3} They were always pretty lousy.{w=0.75}{nw}"
-    n 7fcsem "O sea...{w=0.3} Siempre han sido bastante cutres.{w=0.75}{nw}"
+    n 7fcsem "O sea...{w=0.3} siempre han sido bastante cutres.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3222
 translate spanish event_change_of_atmosphere_6700ca55:
@@ -2451,7 +2451,7 @@ translate spanish event_change_of_atmosphere_e0f55dcd:
 translate spanish event_change_of_atmosphere_88a959e4:
 
     # extend 1clrwrsbr " It was never actually {i}leaking{/i} everywhere or anything!{w=0.75}{nw}"
-    extend 1clrwrsbr " ¡Pero nunca estuvo goteando por todas partes ni nada parecido!{w=0.75}{nw}"
+    extend 1clrwrsbr " Pero, ¡nunca estuvo goteando por todas partes ni nada parecido!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3229
 translate spanish event_change_of_atmosphere_2ca1901f:
@@ -2469,7 +2469,7 @@ translate spanish event_change_of_atmosphere_3e5c82ec:
 translate spanish event_change_of_atmosphere_95112acd:
 
     # extend 1clrwrsbl " I-{w=0.2}it was never like we were just sitting around soaking or anything!"
-    extend 1clrwrsbl " ¡P-{w=0.2}Pero nunca nos hemos quedado aquí sentad[end_letter_gender]s calándonos ni nada!"
+    extend 1clrwrsbl " P-{w=0.2}Pero, ¡nunca nos hemos quedado aquí sentad[end_letter_gender]s calándonos ni nada!"
 
 # game/scriptevents.rpy:3234
 translate spanish event_change_of_atmosphere_6bdd4606:
@@ -2613,7 +2613,7 @@ translate spanish event_change_of_atmosphere_8513a7e4:
 translate spanish event_change_of_atmosphere_d70f6294:
 
     # extend 3fbkwr " I'm sick of it!{w=0.75}{nw}"
-    extend 3fbkwr " ¡Estoy harta!{w=0.75}{nw}"
+    extend 3fbkwr " ¡estoy harta!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3259
 translate spanish event_change_of_atmosphere_0dda685f:
@@ -2661,13 +2661,13 @@ translate spanish event_change_of_atmosphere_51b05791:
 translate spanish event_change_of_atmosphere_f2f57c0d:
 
     # n 2fsrupl "Seriously..."
-    n 2fsrupl "En serio..."
+    n 2fsrupl "en serio..."
 
 # game/scriptevents.rpy:3274
 translate spanish event_change_of_atmosphere_837b579d:
 
     # n 1fcsupl "Why can't this dump just{w=0.75}{nw}"
-    n 1fcsupl "¿Por qué este antro no puede{w=0.75}{nw}"
+    n 1fcsupl "¿por qué este antro no puede{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3275
 translate spanish event_change_of_atmosphere_58569bae:
@@ -2823,7 +2823,7 @@ translate spanish event_change_of_atmosphere_1859a73f:
 translate spanish event_change_of_atmosphere_f1ffd27d:
 
     # n 7fsqbgl "How about we {i}finally{/i} start [time_of_day] on the right track too now,{w=0.2} huh?\n{w=0.75}{nw}"
-    n 7fsqbgl "¿Qué tal si empezamos la [time_of_day] con buen pie de una vez por todas?{w=0.2} ¿Eh?\n{w=0.75}{nw}"
+    n 7fsqbgl "¿qué tal si empezamos la [time_of_day] con buen pie de una vez por todas?{w=0.2} ¿Eh?\n{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3337
 translate spanish event_change_of_atmosphere_3bc7636b:
@@ -2973,7 +2973,7 @@ translate spanish holiday_interlude_aed2265b:
 translate spanish holiday_interlude_2367a2f4:
 
     # n 4tnmpueqm "I feel like I'm forgetting something else."
-    n 4tnmpueqm "Siento que me olvido de otra cosa."
+    n 4tnmpueqm "siento que me olvido de otra cosa."
 
 # game/scriptevents.rpy:3416
 translate spanish holiday_interlude_58054533:
@@ -3771,7 +3771,7 @@ translate spanish holiday_valentines_day_61e80b10:
 translate spanish holiday_valentines_day_b1906ead:
 
     # extend 1fsqpol " Do I {i}seriously{/i} have to remind you?"
-    extend 1fsqpol " ¿En serio tengo que recordártelo?"
+    extend 1fsqpol " En serio, ¿tengo que recordártelo?"
 
 # game/scriptevents.rpy:3634
 translate spanish holiday_valentines_day_f5ff224f:

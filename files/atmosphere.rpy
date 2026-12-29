@@ -200,7 +200,7 @@ translate spanish strings:
 
     # game/atmosphere.rpy:278
     old "Hey... is it stormy over there too? :/"
-    new "Oye... ¿También hay tormenta por ahí? :/"
+    new "Oye... ¿también hay tormenta por ahí? :/"
 
     # game/atmosphere.rpy:296
     old "[player]! [player]! It's snowing! [happy_emote]"

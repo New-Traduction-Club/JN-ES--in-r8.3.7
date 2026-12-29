@@ -22,7 +22,7 @@ translate spanish snap_intro_1ccd259a:
 translate spanish snap_intro_f6c20aa5:
 
     # extend 4tllca " You know,{w=0.2} on how it works?"
-    extend 4tllca " ya sabes, ¿cómo funciona?"
+    extend 4tllca " Ya sabes, ¿cómo funciona?"
 
 # game/scriptsnap.rpy:249
 translate spanish snap_intro_a1db18ed:
@@ -112,7 +112,7 @@ translate spanish snap_explanation_b89284a3:
 translate spanish snap_explanation_739000bc:
 
     # extend 2fsrdv " we don't get to {i}pick or see{/i} the card before,{w=0.2} though!"
-    extend 2fsrdv " ¡pero no podemos elegir ni ver la carta antes!"
+    extend 2fsrdv " pero, ¡no podemos elegir ni ver la carta antes!"
 
 # game/scriptsnap.rpy:277
 translate spanish snap_explanation_d37be86a:
@@ -130,7 +130,7 @@ translate spanish snap_explanation_ee0bab86:
 translate spanish snap_explanation_97e3109a:
 
     # n 4usqsm "Then we gotta call{w=0.5}{nw}"
-    n 4usqsm "Entonces tenemos que gritar{w=0.5}{nw}"
+    n 4usqsm "entonces tenemos que gritar{w=0.5}{nw}"
 
 # game/scriptsnap.rpy:280
 translate spanish snap_explanation_b545f890:
@@ -250,7 +250,7 @@ translate spanish snap_explanation_87149b16:
 translate spanish snap_explanation_fdf2acd4:
 
     # n 2fcsbs "I'm not gonna hold back!{w=0.75}{nw}"
-    n 2fcsbs "¡No me voy a contener!{w=0.75}{nw}"
+    n 2fcsbs "¡no me voy a contener!{w=0.75}{nw}"
 
 # game/scriptsnap.rpy:309
 translate spanish snap_explanation_575fc569:
@@ -952,7 +952,7 @@ translate spanish snap_forfeit_5bb4f701:
 translate spanish snap_forfeit_8f14d2c6:
 
     # n "Are you?" nointeract
-    n "¿O sí?" nointeract
+    n "¿o sí?" nointeract
 
 # game/scriptsnap.rpy:769
 translate spanish snap_forfeit_6f99f5fd:
@@ -970,7 +970,7 @@ translate spanish snap_forfeit_a7234a68:
 translate spanish snap_forfeit_154b6d88:
 
     # extend 2fcsbg " But I'm taking that as a win for me!"
-    extend 2fcsbg " ¡Pero me lo tomo como una victoria!"
+    extend 2fcsbg " Pero, ¡me lo tomo como una victoria!"
 
 # game/scriptsnap.rpy:795
 translate spanish snap_forfeit_45647018:

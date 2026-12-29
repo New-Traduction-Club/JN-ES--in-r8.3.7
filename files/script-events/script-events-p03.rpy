@@ -831,7 +831,7 @@ translate spanish holiday_easter_2ec089bd:
 translate spanish holiday_easter_9b3677e2:
 
     # n 3fchbs "Cherry blossom season,{w=0.75}{nw}"
-    n 3fchbs "La temporada de los cerezos en flor,{w=0.75}{nw}"
+    n 3fchbs "la temporada de los cerezos en flor,{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3905
 translate spanish holiday_easter_5e69a447:
@@ -903,7 +903,7 @@ translate spanish holiday_easter_ab283061:
 translate spanish holiday_easter_3d74dfb2:
 
     # n 3uchgn "It's pretty much a rolling announcement for the summer!{w=0.2} I love it!"
-    n 3uchgn "¡Es prácticamente el anuncio de la llegada del verano!{w=0.2} ¡Me encanta!"
+    n 3uchgn "¡es prácticamente el anuncio de la llegada del verano!{w=0.2} ¡Me encanta!"
 
 # game/scriptevents.rpy:3921
 translate spanish holiday_easter_328e8c9a:
@@ -939,7 +939,7 @@ translate spanish holiday_easter_a1d5c756:
 translate spanish holiday_easter_bd3f4266:
 
     # n 2fcswr "Not to mention being basically stuck indoors all the time!"
-    n 2fcswr "¡Y encima encerrada en casa todo el tiempo!"
+    n 2fcswr "Y encima, ¡encerrada en casa todo el tiempo!"
 
 # game/scriptevents.rpy:3928
 translate spanish holiday_easter_4b37c9ad:
@@ -969,7 +969,7 @@ translate spanish holiday_easter_1e615013:
 translate spanish holiday_easter_48d878b5:
 
     # n 1fchsm "It {i}almost{/i} makes dealing with winter worth it!"
-    n 1fchsm "¡Casi hace que valga la pena aguantar el invierno!"
+    n 1fchsm "¡casi hace que valga la pena aguantar el invierno!"
 
 # game/scriptevents.rpy:3933
 translate spanish holiday_easter_f2fd6427:
@@ -1083,7 +1083,7 @@ translate spanish holiday_easter_b35c46b8:
 translate spanish holiday_easter_3b779657:
 
     # n 4fcssmlsbr "{i}Someone's{/i} gotta remind you what {i}real{/i} literature looks like from time to time!"
-    n 4fcssmlsbr "¡Alguien tiene que recordarte de vez en cuando lo que es la literatura de verdad!"
+    n 4fcssmlsbr "¡alguien tiene que recordarte de vez en cuando lo que es la literatura de verdad!"
 
 # game/scriptevents.rpy:3967
 translate spanish holiday_easter_8319bc71:
@@ -1233,7 +1233,7 @@ translate spanish holiday_easter_dcd0a2dc:
 translate spanish holiday_easter_2320950d:
 
     # n 3fchgnl "But it doesn't take a genius to know chicks are cuuuute!{w=0.75}{nw}"
-    n 3fchgnl "¡Pero no hace falta ser un genio para saber que los pollitos son una monadaaa!{w=0.75}{nw}"
+    n 3fchgnl "Pero, ¡no hace falta ser un genio para saber que los pollitos son una monadaaa!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3998
 translate spanish holiday_easter_610386f8:
@@ -1515,7 +1515,7 @@ translate spanish holiday_halloween_d323e675:
 translate spanish holiday_halloween_27b4d8c1:
 
     # extend 3tlrbg " I didn't even blow the classroom up or anything.{w=0.75}{nw}"
-    extend 3tlrbg " Ni siquiera he hecho explotar el aula ni nada por el estilo.{w=0.75}{nw}"
+    extend 3tlrbg " ni siquiera he hecho explotar el aula ni nada por el estilo.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4196
 translate spanish holiday_halloween_57831403:
@@ -1575,7 +1575,7 @@ translate spanish holiday_halloween_ffe23591:
 translate spanish holiday_halloween_90fd6b95:
 
     # extend 6fchbg " I pulled out {i}all{/i} the stops this time!"
-    extend 6fchbg " ¡Esta vez he tirado la casa por la ventana!"
+    extend 6fchbg " ¡esta vez he tirado la casa por la ventana!"
 
 # game/scriptevents.rpy:4206
 translate spanish holiday_halloween_090d9ddc:
@@ -2229,7 +2229,7 @@ translate spanish holiday_halloween_1c83018d:
 translate spanish holiday_halloween_b0830a7e:
 
     # n 4ksgpulsbl "Seriously,{w=0.2} [player]?"
-    n 4ksgpulsbl "¿En serio,{w=0.2} [player]?"
+    n 4ksgpulsbl "¿en serio,{w=0.2} [player]?"
 
 # game/scriptevents.rpy:4340
 translate spanish holiday_halloween_f439e872:
@@ -2277,7 +2277,7 @@ translate spanish holiday_halloween_82329952:
 translate spanish holiday_halloween_93512092:
 
     # extend 5nsrssfsbl " I-{w=0.2}I guess I can settle for treating myself to you instead."
-    extend 5nsrssfsbl " S-{w=0.2}Supongo que puedo conformarme con tenerte a ti de premio."
+    extend 5nsrssfsbl " s-{w=0.2}supongo que puedo conformarme con tenerte a ti de premio."
 
 # game/scriptevents.rpy:4357
 translate spanish holiday_halloween_3d67d5ad:
@@ -2355,7 +2355,7 @@ translate spanish holiday_halloween_0104d56f:
 translate spanish holiday_halloween_d77e1333:
 
     # n 4fsqbs "...But you bet I've still got a ton of {i}tricks{/i} up my sleeve!{w=0.75}{nw}"
-    n 4fsqbs "¡Pero ten por seguro que todavía me guardo un montón de trucos bajo la manga!{w=0.75}{nw}"
+    n 4fsqbs "Pero, ¡ten por seguro que todavía me guardo un montón de trucos bajo la manga!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4372
 translate spanish holiday_halloween_b0a99294:
@@ -2409,7 +2409,7 @@ translate spanish holiday_halloween_378654d7:
 translate spanish holiday_halloween_a2e3afa4:
 
     # extend 4fcsaj " I'm always game for a good prank!{w=0.75}{nw}"
-    extend 4fcsaj " ¡Siempre me apunto a una buena broma!{w=0.75}{nw}"
+    extend 4fcsaj " ¡siempre me apunto a una buena broma!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4393
 translate spanish holiday_halloween_8dc8dd2e:
@@ -2421,7 +2421,7 @@ translate spanish holiday_halloween_8dc8dd2e:
 translate spanish holiday_halloween_db45dbdd:
 
     # n 2fslan "But what I can't {i}stand{/i} is when some people take it all {i}way{/i} over the top!{w=0.75}{nw}"
-    n 2fslan "¡Pero lo que no aguanto es cuando la gente se pasa tres pueblos!{w=0.75}{nw}"
+    n 2fslan "Pero, ¡lo que no aguanto es cuando la gente se pasa tres pueblos!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4395
 translate spanish holiday_halloween_e10f1acb:
@@ -2619,7 +2619,7 @@ translate spanish holiday_halloween_28c5acf0:
 translate spanish holiday_halloween_14f6e04f:
 
     # n 2fchgn "...Then you better get ready for some more grade-A tricks instead!{w=0.75}{nw}"
-    n 2fchgn "¡Entonces más te vale prepararte para unos cuantos trucos de primera!{w=0.75}{nw}"
+    n 2fchgn "entonces, ¡más te vale prepararte para unos cuantos trucos de primera!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4436
 translate spanish holiday_halloween_c8e414bd:
@@ -2883,7 +2883,7 @@ translate spanish holiday_christmas_eve_7712b2b9:
 translate spanish holiday_christmas_eve_c992544e:
 
     # n 4uchsmedz "What do you think of my decoration skills,{w=0.2} [player]?{w=0.75}{nw}"
-    n 4uchsmedz "¿Qué te parecen mis dotes para decorar,{w=0.2} [player]?{w=0.75}{nw}"
+    n 4uchsmedz "¿qué te parecen mis dotes para decorar,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4509
 translate spanish holiday_christmas_eve_4f79a8ab:
@@ -2895,7 +2895,7 @@ translate spanish holiday_christmas_eve_4f79a8ab:
 translate spanish holiday_christmas_eve_135fb32f:
 
     # n 1fchbl "Just don't ask me where I got the tree!"
-    n 1fchbl "¡Pero no me preguntes de dónde he sacado el árbol!"
+    n 1fchbl "Pero, ¡no me preguntes de dónde he sacado el árbol!"
 
 # game/scriptevents.rpy:4511
 translate spanish holiday_christmas_eve_1715bc95:
@@ -2961,7 +2961,7 @@ translate spanish holiday_christmas_eve_6e0598f8:
 translate spanish holiday_christmas_eve_3fd4696c:
 
     # n 1fchbg "Well,{w=0.2} no kidding!{w=1}{nw}"
-    n 1fchbg "¡Anda, no me digas!{w=1}{nw}"
+    n 1fchbg "Anda, ¡no me digas!{w=1}{nw}"
 
 # game/scriptevents.rpy:4528
 translate spanish holiday_christmas_eve_cb6a1190:
@@ -2991,7 +2991,7 @@ translate spanish holiday_christmas_eve_4c8d5a68:
 translate spanish holiday_christmas_eve_d6d95a19:
 
     # n 1fbkwrl "T-{w=0.2}then what are you doing sitting around here,{w=0.2} you goof?!{w=0.75}{nw}"
-    n 1fbkwrl "¡¿E-{w=0.2}Entonces qué haces aquí sin hacer nada,{w=0.2} pasmarote?!{w=0.75}{nw}"
+    n 1fbkwrl "E-{w=0.2}Entonces, ¡¿qué haces aquí sin hacer nada,{w=0.2} pasmarote?!{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4537
 translate spanish holiday_christmas_eve_05006499:
@@ -3141,7 +3141,7 @@ translate spanish holiday_christmas_eve_c4049a3e:
 translate spanish holiday_christmas_eve_2b708eaa:
 
     # n 4kwmfsfsbr "I-{w=0.3}I think I can settle for just you."
-    n 4kwmfsfsbr "C-{w=0.3}Creo que me conformo contigo y ya."
+    n 4kwmfsfsbr "c-{w=0.3}creo que me conformo contigo y ya."
 
 # game/scriptevents.rpy:4575
 translate spanish holiday_christmas_eve_d07ec672:
@@ -3309,7 +3309,7 @@ translate spanish holiday_christmas_eve_5189b9e3:
 translate spanish holiday_christmas_eve_6b692dae:
 
     # n 1fllajlsbr "I..."
-    n 1fllajlsbr "Yo..."
+    n 1fllajlsbr "yo..."
 
 # game/scriptevents.rpy:4610
 translate spanish holiday_christmas_eve_658a1c72:
@@ -3375,7 +3375,7 @@ translate spanish holiday_christmas_eve_df4897bd:
 translate spanish holiday_christmas_eve_9b8d29d6:
 
     # n 4kwmsml "What did you wanna talk about,{w=0.2} [player]?{w=0.75}{nw}"
-    n 4kwmsml "¿De qué querías hablar,{w=0.2} [player]?{w=0.75}{nw}"
+    n 4kwmsml "¿de qué querías hablar,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4653
 translate spanish holiday_christmas_eve_6a3e256b:
@@ -3489,7 +3489,7 @@ translate spanish holiday_christmas_day_8a1f940e:
 translate spanish holiday_christmas_day_835edd44:
 
     # n 3fspgs "What even {i}took{/i} you so long?{w=0.75}{nw}"
-    n 3fspgs "¿Pero se puede saber por qué has tardado tanto?{w=0.75}{nw}"
+    n 3fspgs "Pero, ¿se puede saber por qué has tardado tanto?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4697
 translate spanish holiday_christmas_day_0def4277:
@@ -3591,7 +3591,7 @@ translate spanish holiday_christmas_day_180c5a13:
 translate spanish holiday_christmas_day_589dcc3d:
 
     # n 4fchbg "Just having all that weight and stress removed {i}rocks{/i}!{w=1}{nw}"
-    n 4fchbg "¡Quitarse todo ese peso y ese estrés de encima es la caña!{w=1}{nw}"
+    n 4fchbg "¡quitarse todo ese peso y ese estrés de encima es la caña!{w=1}{nw}"
 
 # game/scriptevents.rpy:4715
 translate spanish holiday_christmas_day_3b1d4005:
@@ -3693,7 +3693,7 @@ translate spanish holiday_christmas_day_91c64c06:
 translate spanish holiday_christmas_day_ea2d20f1:
 
     # n 2ksrsl "W-{w=0.2}we were always 'traditional',{w=0.2} my family.{w=1}{nw}"
-    n 2ksrsl "S-{w=0.2}Siempre fuimos muy 'tradicionales',{w=0.2} en mi familia.{w=1}{nw}"
+    n 2ksrsl "s-{w=0.2}siempre fuimos muy 'tradicionales',{w=0.2} en mi familia.{w=1}{nw}"
 
 # game/scriptevents.rpy:4732
 translate spanish holiday_christmas_day_ec930fef:
@@ -3777,7 +3777,7 @@ translate spanish holiday_christmas_day_9cbce192:
 translate spanish holiday_christmas_day_ba7980bb:
 
     # n 1nnmbo "...I made my own.{w=0.75}{nw}"
-    n 1nnmbo "Me las apañaba yo sola.{w=0.75}{nw}"
+    n 1nnmbo "me las apañaba yo sola.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4746
 translate spanish holiday_christmas_day_83b71377:
@@ -3825,7 +3825,7 @@ translate spanish holiday_christmas_day_b9baadd5:
 translate spanish holiday_christmas_day_9fe04ab1:
 
     # n 1fsrunl "At least seeing all the decorations up on people's houses gave me {i}some{/i} sense of cheer."
-    n 1fsrunl "Al menos ver todos los adornos en las casas de la gente me subía un poco el ánimo."
+    n 1fsrunl "al menos ver todos los adornos en las casas de la gente me subía un poco el ánimo."
 
 # game/scriptevents.rpy:4754
 translate spanish holiday_christmas_day_5a2f63ee:

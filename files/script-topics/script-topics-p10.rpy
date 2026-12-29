@@ -87,7 +87,7 @@ translate spanish talk_daily_jokes_stop_e2f1bc87:
 translate spanish talk_daily_jokes_stop_717543a4:
 
     # n 3fnmbg "You {i}really{/i} gotta see the look on your face sometimes.{w=1}{nw}"
-    n 3fnmbg "Deberías ver la cara que pones a veces,{w=0.2} en serio.{w=1}{nw}"
+    n 3fnmbg "deberías ver la cara que pones a veces,{w=0.2} en serio.{w=1}{nw}"
 
 # game/scripttopics.rpy:10867
 translate spanish talk_daily_jokes_stop_fdcef11e:
@@ -195,13 +195,13 @@ translate spanish talk_daily_jokes_seen_before_start_a925392a:
 translate spanish talk_daily_jokes_seen_before_start_6e51080c:
 
     # extend 5cllss " I didn't exactly take notes or anything on the ones I've told you...\n{w=0.75}{nw}"
-    extend 5cllss " No es que llevara la cuenta ni nada de los que te he contado...\n{w=0.75}{nw}"
+    extend 5cllss " no es que llevara la cuenta ni nada de los que te he contado...\n{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10911
 translate spanish talk_daily_jokes_seen_before_start_68da7e9f:
 
     # extend 2fcssssbr " but I'm pretty sure I can figure it out!"
-    extend 2fcssssbr " ¡pero estoy segura de que puedo apañármelas!"
+    extend 2fcssssbr " pero ¡estoy segura de que puedo apañármelas!"
 
 # game/scripttopics.rpy:10912
 translate spanish talk_daily_jokes_seen_before_start_c11fb641:
@@ -381,7 +381,7 @@ translate spanish talk_daily_jokes_seen_before_loop_474af45a:
 translate spanish talk_daily_jokes_seen_before_loop_fec220d7:
 
     # extend 1tnmem " you're {i}sure{/i} you wanna hear that one again?{w=0.75}{nw}"
-    extend 1tnmem " ¿Estás segur[end_letter_gender] de que quieres oír ese otra vez?{w=0.75}{nw}"
+    extend 1tnmem " ¿estás segur[end_letter_gender] de que quieres oír ese otra vez?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11004
 translate spanish talk_daily_jokes_seen_before_loop_28bbb38f:
@@ -657,7 +657,7 @@ translate spanish talk_daily_jokes_seen_before_loop_7412b253:
 translate spanish talk_daily_jokes_seen_before_loop_535ad974:
 
     # extend 1fchgn " I swear that one never gets old!{w=0.75}{nw}"
-    extend 1fchgn " ¡Te juro que ese nunca pasa de moda!{w=0.75}{nw}"
+    extend 1fchgn " ¡te juro que ese nunca pasa de moda!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11096
 translate spanish talk_daily_jokes_seen_before_loop_5018d21f:
@@ -711,7 +711,7 @@ translate spanish talk_daily_jokes_seen_before_loop_f0f42024:
 translate spanish talk_daily_jokes_seen_before_loop_83a48011:
 
     # n 1nsrfl "...Yeah."
-    n 1nsrfl "Pues sí."
+    n 1nsrfl "pues sí."
 
 # game/scripttopics.rpy:11114
 translate spanish talk_daily_jokes_seen_before_loop_f89b86f5:
@@ -867,7 +867,7 @@ translate spanish talk_daily_jokes_seen_before_loop_5e4cc70b:
 translate spanish talk_daily_jokes_seen_before_loop_7cce4b22:
 
     # n 1cslfl "...Yeah.{w=0.75}{nw}"
-    n 1cslfl "Pues sí.{w=0.75}{nw}"
+    n 1cslfl "pues sí.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11158
 translate spanish talk_daily_jokes_seen_before_loop_76743a37:
@@ -993,7 +993,7 @@ translate spanish talk_daily_jokes_seen_before_loop_7ccf95d3:
 translate spanish talk_daily_jokes_seen_before_loop_123fa696:
 
     # n "Did you wanna pick out another one [player],{w=0.2} or...?" nointeract
-    n "¿Querías elegir otro, [player],{w=0.2} o...?" nointeract
+    n "¿querías elegir otro, [player],{w=0.2} o...?" nointeract
 
 # game/scripttopics.rpy:11199
 translate spanish talk_daily_jokes_seen_before_loop_c0fc39d5:
@@ -1245,7 +1245,7 @@ translate spanish talk_fitting_clothing_c586087f:
 translate spanish talk_fitting_clothing_0591b4e6:
 
     # n 2tnmbo "I don't remember ever complaining about my height that much.{w=0.75}{nw}"
-    n 2tnmbo "No recuerdo haberme quejado tanto de mi altura.{w=0.75}{nw}"
+    n 2tnmbo "no recuerdo haberme quejado tanto de mi altura.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11297
 translate spanish talk_fitting_clothing_4625e295:
@@ -1401,7 +1401,7 @@ translate spanish talk_fitting_clothing_65d13b71:
 translate spanish talk_fitting_clothing_0f204926:
 
     # extend 4fcsan " I'm just picking how much of a {b}joke{/b} the fit is!"
-    extend 4fcsan " ¡Solo elijo lo ridículo que me queda!"
+    extend 4fcsan " ¡solo elijo lo ridículo que me queda!"
 
 # game/scripttopics.rpy:11324
 translate spanish talk_fitting_clothing_559467d9:
@@ -1497,7 +1497,7 @@ translate spanish talk_fitting_clothing_313c7b8e:
 translate spanish talk_fitting_clothing_21c533c7:
 
     # extend 2fcswrsbr " but it's all still {i}just{/i} as expensive as the normal stuff!"
-    extend 2fcswrsbr " ¡pero sigue siendo igual de cara que la ropa normal!"
+    extend 2fcswrsbr " pero ¡sigue siendo igual de cara que la ropa normal!"
 
 # game/scripttopics.rpy:11341
 translate spanish talk_fitting_clothing_354eead1:
@@ -1593,7 +1593,7 @@ translate spanish talk_fitting_clothing_843f5706:
 translate spanish talk_fitting_clothing_c193522e:
 
     # n 4fchgn "...So I'm gonna {i}prove{/i} it!"
-    n 4fchgn "¡Así que voy a demostrarlo!"
+    n 4fchgn "Así que, ¡voy a demostrarlo!"
 
 # game/scripttopics.rpy:11367
 translate spanish talk_fitting_clothing_7379fb1c:
@@ -1605,7 +1605,7 @@ translate spanish talk_fitting_clothing_7379fb1c:
 translate spanish talk_fitting_clothing_07a26d24:
 
     # n 3fchgn "'Cause I'm gonna show you what {i}real{/i} craftsmanship looks like!{w=0.75}{nw}"
-    n 3fchgn "¡Porque vas a ver lo que es maña de verdad!{w=0.75}{nw}"
+    n 3fchgn "¡porque vas a ver lo que es maña de verdad!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11369
 translate spanish talk_fitting_clothing_ce1ed91e:
@@ -1623,7 +1623,7 @@ translate spanish talk_fitting_clothing_10208c6e:
 translate spanish talk_fitting_clothing_fb42882f:
 
     # extend " now where did I...?"
-    extend " ¿Dónde he puesto...?"
+    extend " ¿dónde he puesto...?"
 
 # game/scripttopics.rpy:11379
 translate spanish talk_fitting_clothing_d1c3e445:
@@ -1659,7 +1659,7 @@ translate spanish talk_fitting_clothing_7b96d186:
 translate spanish talk_fitting_clothing_a0187dd7:
 
     # n 2fchbglsbl "Ta-da!"
-    n 2fchbglsbl "¡Tachán!"
+    n 2fchbglsbl "¡tachán!"
 
 # game/scripttopics.rpy:11408
 translate spanish talk_fitting_clothing_e5e1e9ae:
@@ -1683,7 +1683,7 @@ translate spanish talk_fitting_clothing_1b74949b:
 translate spanish talk_fitting_clothing_f0f703c1:
 
     # n 4ullaj "I'm pretty sure I showed my handiwork off already,{w=0.75}{nw}"
-    n 4ullaj "Juraría que ya te he enseñado mi obra,{w=0.75}{nw}"
+    n 4ullaj "juraría que ya te he enseñado mi obra,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11414
 translate spanish talk_fitting_clothing_1acc7bff:
@@ -2013,7 +2013,7 @@ translate spanish talk_favorite_subject_55caaed0:
 translate spanish talk_favorite_subject_64257a70:
 
     # n 4fcsgslsbr "B-{w=0.2}but that's not to say nobody would help or anything like that!{w=0.75}{nw}"
-    n 4fcsgslsbr "¡P-{w=0.2}Pero eso no quiere decir que nadie me ayudara ni nada por el estilo!{w=0.75}{nw}"
+    n 4fcsgslsbr "P-{w=0.2}Pero, ¡eso no quiere decir que nadie me ayudara ni nada por el estilo!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11502
 translate spanish talk_favorite_subject_2e86091f:
@@ -2127,7 +2127,7 @@ translate spanish talk_favorite_subject_1dec0497:
 translate spanish talk_favorite_subject_f09f67e5:
 
     # extend 2fcsbg " You seriously don't remember,{w=0.2} [player]?"
-    extend 2fcsbg " ¿En serio no te acuerdas,{w=0.2} [player]?"
+    extend 2fcsbg " En serio, ¿no te acuerdas,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:11534
 translate spanish talk_favorite_subject_1889a912:
@@ -2241,7 +2241,7 @@ translate spanish talk_favorite_subject_40d28ea2:
 translate spanish talk_favorite_subject_1f8f1e38:
 
     # extend 1tnmfl " how could anyone dislike something with so much variety?{w=0.75}{nw}"
-    extend 1tnmfl " ¿Cómo podría no gustarle a alguien algo con tanta variedad?{w=0.75}{nw}"
+    extend 1tnmfl " ¿cómo podría no gustarle a alguien algo con tanta variedad?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11558
 translate spanish talk_favorite_subject_9587ebd3:
@@ -2271,7 +2271,7 @@ translate spanish talk_favorite_subject_a212e8b0:
 translate spanish talk_favorite_subject_92df2d29:
 
     # n 2tsqfl "...And all I gotta do is turn the pages?{w=0.75}{nw}"
-    n 2tsqfl "¿Y todo lo que tengo que hacer es pasar las páginas?{w=0.75}{nw}"
+    n 2tsqfl "¿y todo lo que tengo que hacer es pasar las páginas?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11563
 translate spanish talk_favorite_subject_c8a283c8:
@@ -2355,7 +2355,7 @@ translate spanish talk_favorite_subject_cc99fb0d:
 translate spanish talk_favorite_subject_e7886b11:
 
     # n 3fcsbglsbr "D-{w=0.2}don't you have something {i}way{/i} more interesting in front of you that you should be learning from instead?{w=0.75}{nw}"
-    n 3fcsbglsbr "¿N-{w=0.2}No tienes delante algo mucho más interesante de lo que aprender?{w=0.75}{nw}"
+    n 3fcsbglsbr "¿n-{w=0.2}no tienes delante algo mucho más interesante de lo que aprender?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11582
 translate spanish talk_favorite_subject_80bebf54:
@@ -2577,7 +2577,7 @@ translate spanish talk_favorite_subject_49420aa1:
 translate spanish talk_favorite_subject_de65ed8c:
 
     # n 4fslem "Not like there's always gonna be {i}someone{/i} you can rely on."
-    n 4fslem "No siempre va a haber alguien en quien apoyarte."
+    n 4fslem "no siempre va a haber alguien en quien apoyarte."
 
 # game/scripttopics.rpy:11627
 translate spanish talk_favorite_subject_68e1a40a:
@@ -2595,7 +2595,7 @@ translate spanish talk_favorite_subject_f8ae5a0d:
 translate spanish talk_favorite_subject_602c3a71:
 
     # n 2fslan "You {i}seriously{/i} think you're getting a different answer..."
-    n 2fslan "¿En serio crees que vas a recibir una respuesta diferente..."
+    n 2fslan "En serio, ¿crees que vas a recibir una respuesta diferente..."
 
 # game/scripttopics.rpy:11633
 translate spanish talk_favorite_subject_463af7c5:
@@ -2673,7 +2673,7 @@ translate spanish talk_can_you_draw_935fd32c:
 translate spanish talk_can_you_draw_a6ff921f:
 
     # extend 2tnmpu " drawing?{w=0.75}{nw}"
-    extend 2tnmpu " ¿Dibujar?{w=0.75}{nw}"
+    extend 2tnmpu " ¿dibujar?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11673
 translate spanish talk_can_you_draw_67ea047e:
@@ -2823,7 +2823,7 @@ translate spanish talk_can_you_draw_51130d48:
 translate spanish talk_can_you_draw_8a17bc5f:
 
     # n 2fcswr "It hardly even {i}qualified{/i} as art class at all!{w=0.75}{nw}"
-    n 2fcswr "¡Apenas se le podía llamar clase de arte!{w=0.75}{nw}"
+    n 2fcswr "¡apenas se le podía llamar clase de arte!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11701
 translate spanish talk_can_you_draw_f05e2210:
@@ -3069,7 +3069,7 @@ translate spanish talk_can_you_draw_3b870094:
 translate spanish talk_can_you_draw_b4f4774d:
 
     # n 2kslbolsbr "...I guess I just never found mine.{w=1.25}{nw}"
-    n 2kslbolsbr "Supongo que nunca encontré el mío.{w=1.25}{nw}"
+    n 2kslbolsbr "supongo que nunca encontré el mío.{w=1.25}{nw}"
 
 # game/scripttopics.rpy:11746
 translate spanish talk_can_you_draw_c14fca37:
@@ -3765,7 +3765,7 @@ translate spanish talk_enable_no_topics_reminder_209ff99b:
 translate spanish talk_enable_no_topics_reminder_044783c7:
 
     # n 2cslpu "Do I really have to remind you how to make a {i}decision{/i} too now [player],{w=0.5}{nw}"
-    n 2cslpu "¿De verdad tengo que recordarte también cómo tomar una decisión, [player],{w=0.5}{nw}"
+    n 2cslpu "¿de verdad tengo que recordarte también cómo tomar una decisión, [player],{w=0.5}{nw}"
 
 # game/scripttopics.rpy:11917
 translate spanish talk_enable_no_topics_reminder_417a692c:
@@ -3903,7 +3903,7 @@ translate spanish talk_enable_no_topics_reminder_91e38e3b:
 translate spanish talk_enable_no_topics_reminder_1848c311:
 
     # n 3uchgnl "{i}You{/i} asked for it!{w=0.75}{nw}"
-    n 3uchgnl "¡Has sido tú quien lo ha pedido!{w=0.75}{nw}"
+    n 3uchgnl "¡has sido tú quien lo ha pedido!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11952
 translate spanish talk_enable_no_topics_reminder_01499db9:
@@ -3939,7 +3939,7 @@ translate spanish talk_enable_no_topics_reminder_02536018:
 translate spanish talk_enable_no_topics_reminder_1339263c:
 
     # n 2nchgn "You asked for it!"
-    n 2nchgn "¡Tú lo has pedido!"
+    n 2nchgn "¡tú lo has pedido!"
 
 # game/scripttopics.rpy:11962
 translate spanish talk_enable_no_topics_reminder_ce264292:

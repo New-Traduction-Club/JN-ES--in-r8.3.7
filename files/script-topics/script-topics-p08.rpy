@@ -159,7 +159,7 @@ translate spanish talk_fear_of_flying_05a45c4c:
 translate spanish talk_fear_of_flying_21358120:
 
     # n 1fnmfu "Do you {i}seriously{/i} think I'd be dumb enough to share that with someone like {i}you{/i}?"
-    n 1fnmfu "¿De verdad te crees que sería tan tonta como para compartir eso con alguien como tú?"
+    n 1fnmfu "¿de verdad te crees que sería tan tonta como para compartir eso con alguien como tú?"
 
 # game/scripttopics.rpy:8484
 translate spanish talk_fear_of_flying_cb49e332:
@@ -315,7 +315,7 @@ translate spanish talk_what_do_you_think_about_fanart_757be283:
 translate spanish talk_what_do_you_think_about_fanart_c3eed350:
 
     # n 1fsqpu "I don't know if you're a creator or not,{w=0.1} [player]."
-    n 1fsqpu "No sé si creas cosas o qué,{w=0.1} [player]."
+    n 1fsqpu "no sé si creas cosas o qué,{w=0.1} [player]."
 
 # game/scripttopics.rpy:8535
 translate spanish talk_what_do_you_think_about_fanart_f2ef59e3:
@@ -399,7 +399,7 @@ translate spanish talk_what_do_you_think_about_fanart_c2e33d09:
 translate spanish talk_what_do_you_think_about_fanart_1d7567a5:
 
     # extend 4fspajedz " And it comes in so many forms,{w=0.1} too!"
-    extend 4fspajedz " ¡Y encima lo hay de mil formas distintas!"
+    extend 4fspajedz " Y encima, ¡lo hay de mil formas distintas!"
 
 # game/scripttopics.rpy:8554
 translate spanish talk_what_do_you_think_about_fanart_f3c2fcc9:
@@ -423,7 +423,7 @@ translate spanish talk_what_do_you_think_about_fanart_1584b643:
 translate spanish talk_what_do_you_think_about_fanart_6fed07bd:
 
     # n 3fcsbg "But I think it takes some real guts to stand up and create something new!"
-    n 3fcsbg "¡Pero creo que hay que echarle mucho valor para lanzarse y crear algo nuevo!"
+    n 3fcsbg "Pero, ¡creo que hay que echarle mucho valor para lanzarse y crear algo nuevo!"
 
 # game/scripttopics.rpy:8558
 translate spanish talk_what_do_you_think_about_fanart_b7aba6fa:
@@ -597,7 +597,7 @@ translate spanish talk_what_do_you_think_about_fanart_f6bece34:
 translate spanish talk_what_do_you_think_about_fanart_055ddeea:
 
     # n 2fnmpo "But you better not be letting people push you around over yours!"
-    n 2fnmpo "¡Pero más te vale no dejar que la gente te pise por lo que hagas!"
+    n 2fnmpo "Pero, ¡más te vale no dejar que la gente te pise por lo que hagas!"
 
 # game/scripttopics.rpy:8590
 translate spanish talk_what_do_you_think_about_fanart_d2e948e9:
@@ -729,7 +729,7 @@ translate spanish talk_how_to_interview_properly_4348f8d8:
 translate spanish talk_how_to_interview_properly_c58b31d8:
 
     # n 2fsqsg "...But who says that doesn't mean I can teach you a thing or two?{w=0.75}{nw}"
-    n 2fsqsg "Pero ¿quién dice que no pueda enseñarte un par de cosas?{w=0.75}{nw}"
+    n 2fsqsg "Pero, ¿quién dice que no pueda enseñarte un par de cosas?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:8633
 translate spanish talk_how_to_interview_properly_7b961009:
@@ -747,7 +747,7 @@ translate spanish talk_how_to_interview_properly_3399faa4:
 translate spanish talk_how_to_interview_properly_a7d92c45:
 
     # n 1fcsbg "...So listen up,{w=0.1} [player]!"
-    n 1fcsbg "¡Así que atiende,{w=0.1} [player]!"
+    n 1fcsbg "Así que, ¡atiende,{w=0.1} [player]!"
 
 # game/scripttopics.rpy:8636
 translate spanish talk_how_to_interview_properly_3680c032:
@@ -771,7 +771,7 @@ translate spanish talk_how_to_interview_properly_d21c7b37:
 translate spanish talk_how_to_interview_properly_01236fee:
 
     # n 3fllbg "Research,{w=0.5}{nw}"
-    n 3fllbg "Investigar,{w=0.5}{nw}"
+    n 3fllbg "investigar,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:8641
 translate spanish talk_how_to_interview_properly_efba166c:
@@ -939,7 +939,7 @@ translate spanish talk_how_to_interview_properly_05c2931e:
 translate spanish talk_how_to_interview_properly_76459445:
 
     # n 1nllun "...Or something you forgot you mentioned on your application."
-    n 1nllun "O algo que habías puesto en la solicitud y se te ha olvidado."
+    n 1nllun "o algo que habías puesto en la solicitud y se te ha olvidado."
 
 # game/scripttopics.rpy:8670
 translate spanish talk_how_to_interview_properly_cce3ee4d:
@@ -999,7 +999,7 @@ translate spanish talk_how_to_interview_properly_5e042ed7:
 translate spanish talk_how_to_interview_properly_c833fa32:
 
     # n 4fspajedz "Presentation!"
-    n 4fspajedz "¡La presentación!"
+    n 4fspajedz "¡la presentación!"
 
 # game/scripttopics.rpy:8681
 translate spanish talk_how_to_interview_properly_34ac5c27:
@@ -1059,7 +1059,7 @@ translate spanish talk_how_to_interview_properly_e0deddd8:
 translate spanish talk_how_to_interview_properly_f76a2529:
 
     # n 2fsqaj "{i}Never{/i}{w=0.2} forget the basics."
-    n 2fsqaj "Nunca olvides lo básico."
+    n 2fsqaj "nunca olvides lo básico."
 
 # game/scripttopics.rpy:8691
 translate spanish talk_how_to_interview_properly_237c3065:
@@ -1125,7 +1125,7 @@ translate spanish talk_how_to_interview_properly_55c03131:
 translate spanish talk_how_to_interview_properly_e2ff2e81:
 
     # n 2tsqem "...Then what {i}else{/i} are they gonna lie about?"
-    n 2tsqem "¿Sobre qué más te va a mentir?"
+    n 2tsqem "¿sobre qué más te va a mentir?"
 
 # game/scripttopics.rpy:8703
 translate spanish talk_how_to_interview_properly_5d96eecc:
@@ -1281,7 +1281,7 @@ translate spanish talk_windup_bullying_c48f18e2:
 translate spanish talk_windup_bullying_a9e49efb:
 
     # n 1nsqpu "I just had something else come to mind.{w=1}{nw}"
-    n 1nsqpu "Se me acaba de ocurrir otra cosa.{w=1}{nw}"
+    n 1nsqpu "se me acaba de ocurrir otra cosa.{w=1}{nw}"
 
 # game/scripttopics.rpy:8758
 translate spanish talk_windup_bullying_5368d801:
@@ -1365,7 +1365,7 @@ translate spanish talk_windup_bullying_d05f71dd:
 translate spanish talk_windup_bullying_e3f1c8c7:
 
     # extend 2fcsfu " But that's just as toxic!"
-    extend 2fcsfu " ¡Pero es igual de tóxico!"
+    extend 2fcsfu " Pero, ¡es igual de tóxico!"
 
 # game/scripttopics.rpy:8772
 translate spanish talk_windup_bullying_d3d377b1:
@@ -1383,7 +1383,7 @@ translate spanish talk_windup_bullying_fe79844d:
 translate spanish talk_windup_bullying_80d44330:
 
     # extend 2fsrem " When you're exhausted of dealing with all of their crap?"
-    extend 2fsrem " ¿Cuando estás hart[end_letter_gender] de aguantar su mierda?"
+    extend 2fsrem " ¿cuando estás hart[end_letter_gender] de aguantar su mierda?"
 
 # game/scripttopics.rpy:8775
 translate spanish talk_windup_bullying_d8da770b:
@@ -1485,7 +1485,7 @@ translate spanish talk_windup_bullying_286ce11b:
 translate spanish talk_windup_bullying_4da89b2f:
 
     # n 3ksqpo "Read the room,{w=0.1} you know?{w=0.75}{nw}"
-    n 3ksqpo "Fíjate en el ambiente,{w=0.1} ¿sabes?{w=0.75}{nw}"
+    n 3ksqpo "fíjate en el ambiente,{w=0.1} ¿sabes?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:8792
 translate spanish talk_windup_bullying_9c742d63:
@@ -1557,7 +1557,7 @@ translate spanish talk_windup_bullying_b3e4a456:
 translate spanish talk_windup_bullying_9b2c7aaa:
 
     # n 4fsrssl "I kinda like someone who can show a little guts.{w=0.75}{nw}"
-    n 4fsrssl "Me gusta la gente que le echa un poco de valor.{w=0.75}{nw}"
+    n 4fsrssl "me gusta la gente que le echa un poco de valor.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:8808
 translate spanish talk_windup_bullying_1ce123db:
@@ -2097,7 +2097,7 @@ translate spanish talk_player_change_name_fca2f299:
 translate spanish talk_player_change_name_ecf7fb2e:
 
     # n 1fslsl "I really {i}don't{/i} see the humor."
-    n 1fslsl "Yo no le veo la gracia."
+    n 1fslsl "yo no le veo la gracia."
 
 # game/scripttopics.rpy:9015
 translate spanish talk_player_change_name_05df4258:
@@ -2319,7 +2319,7 @@ translate spanish talk_players_birthday_intro_deaed3b1:
 translate spanish talk_players_birthday_intro_c71ed226:
 
     # n 3fchgnlelg "But no double-dipping for you!"
-    n 3fchgnlelg "¡Pero nada de repetir!"
+    n 3fchgnlelg "Pero, ¡nada de repetir!"
 
 # game/scripttopics.rpy:9111
 translate spanish talk_players_birthday_intro_5b931328_1:
@@ -2367,7 +2367,7 @@ translate spanish talk_players_birthday_intro_2c076a01:
 translate spanish talk_players_birthday_intro_6caa4628:
 
     # extend 3fcsbgesm " But you're not getting anything early!"
-    extend 3fcsbgesm " ¡Pero no vas a conseguir nada por adelantado!"
+    extend 3fcsbgesm " Pero, ¡no vas a conseguir nada por adelantado!"
 
 # game/scripttopics.rpy:9121
 translate spanish talk_players_birthday_intro_83f27038:
@@ -2409,7 +2409,7 @@ translate spanish talk_players_birthday_intro_4cccae30:
 translate spanish talk_players_birthday_intro_59529448:
 
     # n "Did you wanna share your birthday with me now,{w=0.2} [player]?" nointeract
-    n "¿Te apetece decirme tu cumpleaños ahora,{w=0.2} [player]?" nointeract
+    n "¿te apetece decirme tu cumpleaños ahora,{w=0.2} [player]?" nointeract
 
 # game/scripttopics.rpy:9136
 translate spanish talk_players_birthday_intro_aa40762c:
@@ -2673,7 +2673,7 @@ translate spanish talk_players_birthday_intro_2e94b3aa:
 translate spanish talk_players_birthday_intro_98655efc:
 
     # n 2flrpo "But you can't miss something you didn't know about!"
-    n 2flrpo "¡Pero no puedes perderte algo que ni sabías que existía!"
+    n 2flrpo "Pero, ¡no puedes perderte algo que ni sabías que existía!"
 
 # game/scripttopics.rpy:9198
 translate spanish talk_players_birthday_intro_d8955a0f:
@@ -2811,7 +2811,7 @@ translate spanish talk_players_birthday_input_d4452b74:
 translate spanish talk_players_birthday_input_b2b6ba16:
 
     # n "Your birthday was [birthday_formatted],{w=0.2} right?" nointeract
-    n "Tu cumpleaños es el [birthday_formatted],{w=0.2} ¿verdad?" nointeract
+    n "tu cumpleaños es el [birthday_formatted],{w=0.2} ¿verdad?" nointeract
 
 # game/scripttopics.rpy:9291
 translate spanish talk_players_birthday_input_5cad52d0:
@@ -2961,7 +2961,7 @@ translate spanish talk_players_birthday_outro_625972b0:
 translate spanish talk_players_birthday_outro_6df9ff9c:
 
     # extend 1fcswr " Then there's only one thing for it!{w=1.5}{nw}"
-    extend 1fcswr " ¡Entonces solo queda una cosa por hacer!{w=1.5}{nw}"
+    extend 1fcswr " Entonces, ¡solo queda una cosa por hacer!{w=1.5}{nw}"
 
 # game/scripttopics.rpy:9359
 translate spanish talk_players_birthday_outro_56c0246d:
@@ -3783,7 +3783,7 @@ translate spanish talk_chocolate_preference_3db7572e:
 translate spanish talk_chocolate_preference_47734617:
 
     # extend 1fchbg " And it's even super convenient for baking!"
-    extend 1fchbg " ¡Y además viene genial para la repostería!"
+    extend 1fchbg " Y además, ¡viene genial para la repostería!"
 
 # game/scripttopics.rpy:9646
 translate spanish talk_chocolate_preference_ca355918:
@@ -3807,7 +3807,7 @@ translate spanish talk_chocolate_preference_4eb267a3:
 translate spanish talk_chocolate_preference_ac7e6b3a:
 
     # extend 2fchsm " plus it goes super well with regular old chocolate too!"
-    extend 2fchsm " ¡y además pega genial con el chocolate normal de toda la vida!"
+    extend 2fchsm " y además, ¡pega genial con el chocolate normal de toda la vida!"
 
 # game/scripttopics.rpy:9650
 translate spanish talk_chocolate_preference_c7577a56:
@@ -3933,7 +3933,7 @@ translate spanish talk_chocolate_preference_f4299551:
 translate spanish talk_chocolate_preference_9f12fba7:
 
     # n 2tnmsssbl "A-{w=0.2}at least for chocolate?{w=1}{nw}"
-    n 2tnmsssbl " ¿A-{w=0.2}Al menos para ser chocolate?{w=1}{nw}"
+    n 2tnmsssbl " ¿a-{w=0.2}al menos para ser chocolate?{w=1}{nw}"
 
 # game/scripttopics.rpy:9671
 translate spanish talk_chocolate_preference_b20aa3c1:
@@ -3945,7 +3945,7 @@ translate spanish talk_chocolate_preference_b20aa3c1:
 translate spanish talk_chocolate_preference_3aeaa63e:
 
     # n 1fcsbg "So yeah!{w=0.75}{nw}"
-    n 1fcsbg "¡Así que sí!{w=0.75}{nw}"
+    n 1fcsbg "Así que, ¡sí!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9673
 translate spanish talk_chocolate_preference_5d85800e:
@@ -3987,7 +3987,7 @@ translate spanish talk_chocolate_preference_b251e25b:
 translate spanish talk_chocolate_preference_72320549:
 
     # n 4tnmss "I'm {i}sure{/i} I had some kind of cute chocolate themed dress at some point.{w=0.75}{nw}"
-    n 4tnmss "Seguro que tuve algún vestido mono de chocolate en su día.{w=0.75}{nw}"
+    n 4tnmss "seguro que tuve algún vestido mono de chocolate en su día.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9687
 translate spanish talk_chocolate_preference_d4e386ac:
