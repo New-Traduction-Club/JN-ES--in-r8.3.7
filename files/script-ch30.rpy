@@ -242,7 +242,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:352
     old "I just thought of something, [player]!"
-    new "¡Acabo de pensar en una cosa, [player]!"
+    new "¡Se me acaba de ocurrir algo, [player]!"
 
     # game/scriptch30.rpy:361
     old "[player]! Did you have a sec?"
@@ -358,7 +358,7 @@ translate spanish strings:
 
     # game/scriptch30.rpy:622
     old "Oh!{w=0.2} Oh!{w=0.2} You got something for me?"
-    new "¡Ey!{w=0.2} ¿Tienes algo para mí?"
+    new "¡Ey!{w=0.2} ¡Ey! ¿Tienes algo para mí?"
 
     # game/scriptch30.rpy:622
     old "Talk to me,{w=0.2} [player]!{w=0.3} Ehehe."

@@ -694,7 +694,7 @@ translate spanish apology_generic_7c1256e0:
 translate spanish apology_generic_b9ada772:
 
     # extend 2tslca " You haven't done anything to upset {i}me{/i},{w=0.2} at least..."
-    extend 2tslca " No has hecho nada para enfadarme a mí,{w=0.2} al menos..."
+    extend 2tslca " No me has hecho nada a mí,{w=0.2} al menos..."
 
 # game/scriptapologies.rpy:282
 translate spanish apology_generic_87fb265b:
@@ -748,7 +748,7 @@ translate spanish apology_generic_02043c84:
 translate spanish apology_generic_fc7547b0:
 
     # n 1fcsss "Whatever you did,{w=0.2} you'll fix things up and that's just all there is to it."
-    n 1fcsss "Hicieras lo que hicieras,{w=0.2} vas a solucionarlo y punto."
+    n 1fcsss "Hayas hecho lo que hayas hecho,{w=0.2} vas a solucionarlo y punto."
 
 # game/scriptapologies.rpy:292
 translate spanish apology_generic_53de64f8:
@@ -892,7 +892,7 @@ translate spanish apology_generic_739a4740:
 translate spanish apology_generic_2c94b62d:
 
     # n 2fllsl "You can do that,{w=0.5}{nw}"
-    n 2fllsl " Eso sí que puedes hacerlo,{w=0.5}{nw}"
+    n 2fllsl "Eso sí que puedes hacerlo,{w=0.5}{nw}"
 
 # game/scriptapologies.rpy:320
 translate spanish apology_generic_99c58c01:
@@ -1126,7 +1126,7 @@ translate spanish apology_prolonged_leave_e3f8d0e6_1:
 translate spanish apology_prolonged_leave_66c26908:
 
     # n 4klrfll "So can you imagine how it feels when you just...{w=1}{nw}"
-    n 4klrfll "Así que imagínate cómo me siento cuando...{w=1}{nw}"
+    n 4klrfll "Así que ¿te imaginas cómo me siento cuando...{w=1}{nw}"
 
 # game/scriptapologies.rpy:400
 translate spanish apology_prolonged_leave_e8bdcc3c:
@@ -1180,7 +1180,7 @@ translate spanish apology_prolonged_leave_9f90c16e:
 translate spanish apology_prolonged_leave_f8a9d57a:
 
     # extend 2ksrbol " For the apology, I mean.{w=1}{nw}"
-    extend 2ksrbol " Por la disculpa,{w=0.2} digo.{w=1}{nw}"
+    extend 2ksrbol " Por la disculpa,{w=0.2} vamos.{w=1}{nw}"
 
 # game/scriptapologies.rpy:409
 translate spanish apology_prolonged_leave_dd036442:
@@ -1228,7 +1228,7 @@ translate spanish apology_prolonged_leave_8b76c59c:
 translate spanish apology_prolonged_leave_6f8c8977:
 
     # n 4fnmgsl "What were you even {i}thinking?!{/i}{w=0.75}{nw}"
-    n 4fnmgsl "¿¡En qué narices estabas pensando!?{w=0.75}{nw}"
+    n 4fnmgsl "¡¿En qué narices estabas pensando?!{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:421
 translate spanish apology_prolonged_leave_dbcc72ab:
@@ -2134,7 +2134,7 @@ translate spanish apology_unhealthy_63712b6f:
 translate spanish apology_unhealthy_065bbaee:
 
     # n 4fcsfll "I-{w=0.2}I just care about all my friends like this,{w=0.75}{nw}"
-    n 4fcsfll " S-{w=0.2}Solo me preocupo así por todos mis amigos,{w=0.75}{nw}"
+    n 4fcsfll "S-{w=0.2}Solo me preocupo así por todos mis amigos,{w=0.75}{nw}"
 
 # game/scriptapologies.rpy:667
 translate spanish apology_unhealthy_2a083da8:

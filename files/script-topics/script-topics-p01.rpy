@@ -52,7 +52,7 @@ translate spanish talk_out_of_topics_2e7b3255:
 translate spanish talk_out_of_topics_19f956ce:
 
     # extend 3fllpol " I don't just talk because I like the sound of my own voice,{w=0.1} you know!"
-    extend 3fllpol " ¡No hablo solo porque me encante oírme hablar,{w=0.1} ¿sabes?!"
+    extend 3fllpol " ¡No hablo solo porque me encante oírme hablar,{w=0.1} ¡¿sabes?!"
 
 # game/scripttopics.rpy:51
 translate spanish talk_out_of_topics_f02cbed1:
@@ -400,7 +400,7 @@ translate spanish talk_did_you_have_pets_05e1aa3c:
 translate spanish talk_did_you_have_pets_c75b8a37:
 
     # n 4tnmpu "Keeping something {i}else{/i} here?{w=0.75}{nw}"
-    n 4tnmpu "¿Tener a algo más aquí metido?{w=0.75}{nw}"
+    n 4tnmpu "¿Tener algo más aquí metido?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:171
 translate spanish talk_did_you_have_pets_545ea6fb:
@@ -1552,7 +1552,7 @@ translate spanish talk_did_you_have_pets_10436cb8:
 translate spanish talk_did_you_have_pets_2e49034c:
 
     # n 2csqpo "Or I really {i}will{/i} have a bone to pick with you."
-    n 2csqpo "O vamos a tener un hueso que roer tú y yo."
+    n 2csqpo "O tú y yo vamos a tener cuentas que ajustar."
 
 # game/scripttopics.rpy:503
 translate spanish talk_did_you_have_pets_02996f73:
@@ -1660,7 +1660,7 @@ translate spanish talk_did_you_have_pets_db6a3f89:
 translate spanish talk_did_you_have_pets_97f23121:
 
     # extend 7unmbg " Like for stress!"
-    extend 7unmbg " ¡Como para el estrés!"
+    extend 7unmbg " ¡Para el estrés, por ejemplo!"
 
 # game/scripttopics.rpy:525
 translate spanish talk_did_you_have_pets_6681c940:
@@ -1672,7 +1672,7 @@ translate spanish talk_did_you_have_pets_6681c940:
 translate spanish talk_did_you_have_pets_2ec9ef76:
 
     # n 3fcssm "I bet you feel like you could lose yourself in that tank,{w=0.5}{nw}"
-    n 3fcssm "Seguro que sientes que podrías perderte en esa pecera,{w=0.5}{nw}"
+    n 3fcssm "Seguro que podrías quedarte embobad[end_letter_gender] mirando esa pecera,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:527
 translate spanish talk_did_you_have_pets_59dc70e2:
@@ -2392,7 +2392,7 @@ translate spanish talk_did_you_have_pets_3d7ecb05:
 translate spanish talk_did_you_have_pets_8220d93d:
 
     # extend 3fsqbg " {i}shed{/i}{w=0.75}{nw}"
-    extend 3fsqbg " desprenderte{w=0.75}{nw}"
+    extend 3fsqbg " desprenderse{w=0.75}{nw}"
 
 # game/scripttopics.rpy:686
 translate spanish talk_did_you_have_pets_93c2e846:
@@ -2710,7 +2710,7 @@ translate spanish talk_did_you_have_pets_aa20db04:
 translate spanish talk_did_you_have_pets_be40b90d:
 
     # n 1ccsfllsbr "I'm...{w=1}{nw}"
-    n 1ccsfllsbr "No... {w=1}{nw}"
+    n 1ccsfllsbr "Digamos que... {w=1}{nw}"
 
 # game/scripttopics.rpy:753
 translate spanish talk_did_you_have_pets_f5622d16:
@@ -2818,7 +2818,7 @@ translate spanish talk_did_you_have_pets_8462ef34:
 translate spanish talk_did_you_have_pets_14386f45:
 
     # extend 3tnmbg " An exotic owner,{w=0.2} are we?"
-    extend 3tnmbg " ¿Conque te van los exóticos,{w=0.2} ¿eh?"
+    extend 3tnmbg " ¿Conque te van los exóticos,{w=0.2} eh?"
 
 # game/scripttopics.rpy:779
 translate spanish talk_did_you_have_pets_5a56858d:
@@ -2902,7 +2902,7 @@ translate spanish talk_did_you_have_pets_4ee678b0:
 translate spanish talk_did_you_have_pets_1a1d8a3c:
 
     # extend 4csqaj " Capiche?"
-    extend 4csqaj " ¿Capisci?"
+    extend 4csqaj " ¿Lo captas?"
 
 # game/scripttopics.rpy:795
 translate spanish talk_did_you_have_pets_b4292e70:

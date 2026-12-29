@@ -1126,7 +1126,7 @@ translate spanish farewell_option_work_f9e23ad2:
 translate spanish farewell_option_work_00202e1d:
 
     # n 1uwdaj "A-{w=0.1}and on a weekend,{w=0.1} too?{w=0.5}{nw}"
-    n 1uwdaj "¿Y-{w=0.1}Y también,{w=0.1} en fin de semana?{w=0.5}{nw}"
+    n 1uwdaj "¿Y-{w=0.1}Y en fin de semana,{w=0.1} también?{w=0.5}{nw}"
 
 # game/scriptfarewells.rpy:419
 translate spanish farewell_option_work_ac93e44c:
@@ -2332,7 +2332,7 @@ translate spanish farewell_love_rooting_for_you_250c0a32:
 translate spanish farewell_love_rooting_for_you_b149cd80:
 
     # n 1fcssll "I always hate it when you have to go somewhere..."
-    n 1fcssll "Odio que siempre tengas que irte a algún sitio..."
+    n 1fcssll "Odio cada vez que tienes que irte a algún sitio..."
 
 # game/scriptfarewells.rpy:818
 translate spanish farewell_love_rooting_for_you_afad8be3:
@@ -2356,7 +2356,7 @@ translate spanish farewell_love_rooting_for_you_6a1f24a6:
 translate spanish farewell_love_rooting_for_you_51ab8a5b:
 
     # n 4fchblfeaf "Make me proud,{w=0.2} [player]!{w=0.5}{nw}"
-    n 4fchblfeaf "¡Hazme sentir orgullosa,{w=0.2} [player]!{w=0.5}{nw}"
+    n 4fchblfeaf "¡Que me sienta orgullosa de ti,{w=0.2} [player]!{w=0.5}{nw}"
 
 # game/scriptfarewells.rpy:822
 translate spanish farewell_love_rooting_for_you_fe369950:
@@ -3568,7 +3568,7 @@ translate spanish farewell_short_session_ask_b4db0171:
 translate spanish farewell_short_session_ask_94064f23:
 
     # n 1fllcal "I just want to make sure I'm not being a jerk about it."
-    n 1fllcal "Solo quiero asegurarme de que no estoy siendo una imbécil contigo."
+    n 1fllcal "Es que no quiero portarme como una imbécil contigo."
 
 # game/scriptfarewells.rpy:1678
 translate spanish farewell_short_session_ask_ba8dc592:

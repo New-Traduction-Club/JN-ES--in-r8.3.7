@@ -891,7 +891,7 @@ translate spanish holiday_easter_afd3d5cb:
 translate spanish holiday_easter_8bd7cf44:
 
     # n 2fcsbs "What else can you think of that floods the place with color that well,{w=0.2} huh?"
-    n 2fcsbs "¿Qué otra cosa se te ocurre que inunde todo de color así de bien,{w=0.2} ¿eh?"
+    n 2fcsbs "¿Qué otra cosa se te ocurre que inunde todo de color así de bien?{w=0.2} ¿Eh?"
 
 # game/scriptevents.rpy:3915
 translate spanish holiday_easter_ab283061:
@@ -1107,7 +1107,7 @@ translate spanish holiday_easter_d5344c67:
 translate spanish holiday_easter_67e5df8b:
 
     # extend 4tnmaj " But unlike the trees?"
-    extend 4tnmaj " ¿Pero a diferencia de los árboles?"
+    extend 4tnmaj " Pero ¿a diferencia de los árboles?"
 
 # game/scriptevents.rpy:3971
 translate spanish holiday_easter_27f8cc10:
@@ -1707,7 +1707,7 @@ translate spanish holiday_halloween_1cc6536a:
 translate spanish holiday_halloween_16799498:
 
     # extend 2fchgn " What {i}other{/i} holidays give you the excuse to pig out on as much free candy as you can swipe,{w=0.2} huh?"
-    extend 2fchgn " ¿Qué otra festividad te da la excusa para ponerte las botas con todos los caramelos gratis que puedas rapiñar,{w=0.2} ¿eh?"
+    extend 2fchgn " ¿Qué otra festividad te da la excusa para ponerte las botas con todos los caramelos gratis que puedas rapiñar?{w=0.2} ¿Eh?"
 
 # game/scriptevents.rpy:4233
 translate spanish holiday_halloween_f7d64b02:
@@ -2565,7 +2565,7 @@ translate spanish holiday_halloween_4cbb3a47:
 translate spanish holiday_halloween_867accb1:
 
     # n 3cllssl "We both know {i}you{/i} aren't like that.{w=0.75}{nw}"
-    n 3cllssl "Los dos sabemos que tú no eres así.{w=0.75}{nw}"
+    n 3cllssl "L[end_letter_gender]s dos sabemos que tú no eres así.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:4421
 translate spanish holiday_halloween_97521e9d:
@@ -2613,7 +2613,7 @@ translate spanish holiday_halloween_24998bf1:
 translate spanish holiday_halloween_28c5acf0:
 
     # n 2ccsbg "'Cause if you haven't prepared plenty of treats today for yours truly..."
-    n 2ccsbg "Porque si no has preparado un montón de premios hoy para una servidora..."
+    n 2ccsbg "Porque si hoy no has preparado un montón de dulces para una servidora..."
 
 # game/scriptevents.rpy:4435
 translate spanish holiday_halloween_14f6e04f:
@@ -2871,7 +2871,7 @@ translate spanish holiday_christmas_eve_2e7accf8:
 translate spanish holiday_christmas_eve_d0b2100d:
 
     # extend 1fchgn " At least {i}here{/i} we can change the record,{w=0.2} right?"
-    extend 1fchgn " Al menos aquí podemos cambiar de aires,{w=0.2} ¿no?"
+    extend 1fchgn " Al menos aquí podemos cambiar el disco,{w=0.2} ¿no?"
 
 # game/scriptevents.rpy:4507
 translate spanish holiday_christmas_eve_7712b2b9:

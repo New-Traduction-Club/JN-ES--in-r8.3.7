@@ -230,7 +230,7 @@ translate spanish strings:
 
     # game/random_music.rpy:77
     old "And...{w=1} we're good!"
-    new "Y...{w=1} ¡listo!"
+    new "¡Y...{w=1} listo!"
 
     # game/random_music.rpy:77
     old "Okie-dokie!{w=0.75} Ehehe."

@@ -28,7 +28,7 @@ translate spanish weather_change_3f7c9c33:
 translate spanish weather_change_400ffba1:
 
     # extend 4ullajeex "Oh,{w=0.2} the storm passed.{w=1}{nw}"
-    extend 4ullajeex " Ah,{w=0.2} la tormenta ha pasado.{w=1}{nw}"
+    extend 4ullajeex "Ah,{w=0.2} la tormenta ha pasado.{w=1}{nw}"
 
 # game/atmosphere.rpy:699
 translate spanish weather_change_0917bf2a:

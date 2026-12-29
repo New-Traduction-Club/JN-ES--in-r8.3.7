@@ -81,7 +81,7 @@ translate spanish talk_daily_jokes_stop_7c7513ca:
 translate spanish talk_daily_jokes_stop_e2f1bc87:
 
     # extend 3klrbg " Man..."
-    extend 3klrbg " Tío..."
+    extend 3klrbg " Tí[end_letter_gender]..."
 
 # game/scripttopics.rpy:10866
 translate spanish talk_daily_jokes_stop_717543a4:
@@ -375,7 +375,7 @@ translate spanish talk_daily_jokes_seen_before_loop_ba4492d1:
 translate spanish talk_daily_jokes_seen_before_loop_474af45a:
 
     # n 1csrem "Man...{w=1}{nw}"
-    n 1csrem "Tío...{w=1}{nw}"
+    n 1csrem "Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scripttopics.rpy:11003
 translate spanish talk_daily_jokes_seen_before_loop_fec220d7:
@@ -471,7 +471,7 @@ translate spanish talk_daily_jokes_seen_before_loop_ae201060:
 translate spanish talk_daily_jokes_seen_before_loop_abc6631a:
 
     # extend 1cnmfl " for real?"
-    extend 1cnmfl "  ¿De verdad?"
+    extend 1cnmfl " ¿De verdad?"
 
 # game/scripttopics.rpy:11030
 translate spanish talk_daily_jokes_seen_before_loop_24013038:
@@ -651,7 +651,7 @@ translate spanish talk_daily_jokes_seen_before_loop_9ebf0dc3:
 translate spanish talk_daily_jokes_seen_before_loop_7412b253:
 
     # n 1flrss "Man...{w=1}{nw}"
-    n 1flrss "Tío...{w=1}{nw}"
+    n 1flrss "Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scripttopics.rpy:11095
 translate spanish talk_daily_jokes_seen_before_loop_535ad974:
@@ -1401,7 +1401,7 @@ translate spanish talk_fitting_clothing_65d13b71:
 translate spanish talk_fitting_clothing_0f204926:
 
     # extend 4fcsan " I'm just picking how much of a {b}joke{/b} the fit is!"
-    extend 4fcsan "  ¡Solo elijo lo ridículo que me queda!"
+    extend 4fcsan " ¡Solo elijo lo ridículo que me queda!"
 
 # game/scripttopics.rpy:11324
 translate spanish talk_fitting_clothing_559467d9:
@@ -1485,13 +1485,13 @@ translate spanish talk_fitting_clothing_92e6d1ff:
 translate spanish talk_fitting_clothing_ca9cbdb8:
 
     # extend 1cslflsbr " {i}petite{/i}{w=0.75}{nw}"
-    extend 1cslflsbr "  línea{w=0.75}{nw}"
+    extend 1cslflsbr " línea{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11339
 translate spanish talk_fitting_clothing_313c7b8e:
 
     # extend 1cslcasbr " line,{w=0.75}{nw}"
-    extend 1cslcasbr "  petite..."
+    extend 1cslcasbr " petite..."
 
 # game/scripttopics.rpy:11340
 translate spanish talk_fitting_clothing_21c533c7:
@@ -1557,7 +1557,7 @@ translate spanish talk_fitting_clothing_3766384f:
 translate spanish talk_fitting_clothing_d6a7f431:
 
     # extend 3fcsbg " my imagination {i}never{/i} comes up short!"
-    extend 3fcsbg "  ¡Mi imaginación nunca se queda corta!"
+    extend 3fcsbg " ¡Mi imaginación nunca se queda corta!"
 
 # game/scripttopics.rpy:11361
 translate spanish talk_fitting_clothing_d3296418:
@@ -1581,7 +1581,7 @@ translate spanish talk_fitting_clothing_609b6566:
 translate spanish talk_fitting_clothing_358a4fbc:
 
     # n 2fcsbg "Forget just rambling on about it.{w=0.75}{nw}"
-    n 2fcsbg "Olvida lo de darle tantas vueltas.{w=0.75}{nw}"
+    n 2fcsbg "Nada de quedarme solo en hablarlo.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11365
 translate spanish talk_fitting_clothing_843f5706:
@@ -1623,7 +1623,7 @@ translate spanish talk_fitting_clothing_10208c6e:
 translate spanish talk_fitting_clothing_fb42882f:
 
     # extend " now where did I...?"
-    extend "  ¿Dónde he puesto...?"
+    extend " ¿Dónde he puesto...?"
 
 # game/scripttopics.rpy:11379
 translate spanish talk_fitting_clothing_d1c3e445:
@@ -1683,7 +1683,7 @@ translate spanish talk_fitting_clothing_1b74949b:
 translate spanish talk_fitting_clothing_f0f703c1:
 
     # n 4ullaj "I'm pretty sure I showed my handiwork off already,{w=0.75}{nw}"
-    n 4ullaj "juraría que ya te he enseñado mi obra,{w=0.75}{nw}"
+    n 4ullaj "Juraría que ya te he enseñado mi obra,{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11414
 translate spanish talk_fitting_clothing_1acc7bff:
@@ -2241,7 +2241,7 @@ translate spanish talk_favorite_subject_40d28ea2:
 translate spanish talk_favorite_subject_1f8f1e38:
 
     # extend 1tnmfl " how could anyone dislike something with so much variety?{w=0.75}{nw}"
-    extend 1tnmfl "  ¿Cómo podría no gustarle a alguien algo con tanta variedad?{w=0.75}{nw}"
+    extend 1tnmfl " ¿Cómo podría no gustarle a alguien algo con tanta variedad?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11558
 translate spanish talk_favorite_subject_9587ebd3:
@@ -2481,7 +2481,7 @@ translate spanish talk_favorite_subject_a87ecbce:
 translate spanish talk_favorite_subject_0eaeaf61:
 
     # n 2fcsan "How is {i}anyone{/i} meant to remember so much random nonsense?{w=0.75}{nw}"
-    n 2fcsan "¿Cómo se supone que alguien va a recordar tantas chorradas aleatorias?{w=0.75}{nw}"
+    n 2fcsan "¿Cómo se supone que alguien va a recordar tantas chorradas sin sentido?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11611
 translate spanish talk_favorite_subject_2192c9fa:
@@ -2655,7 +2655,7 @@ translate spanish talk_favorite_subject_484f3aea:
 translate spanish talk_favorite_subject_6a099e2e:
 
     # extend 2fsqantsb " {i}No thanks{/i}."
-    extend 2fsqantsb " No gracias."
+    extend 2fsqantsb " No, gracias."
 
 # game/scripttopics.rpy:11646
 translate spanish talk_favorite_subject_49a33147:
@@ -2673,7 +2673,7 @@ translate spanish talk_can_you_draw_935fd32c:
 translate spanish talk_can_you_draw_a6ff921f:
 
     # extend 2tnmpu " drawing?{w=0.75}{nw}"
-    extend 2tnmpu "  ¿Dibujar?{w=0.75}{nw}"
+    extend 2tnmpu " ¿Dibujar?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11673
 translate spanish talk_can_you_draw_67ea047e:
@@ -3219,7 +3219,7 @@ translate spanish talk_can_you_draw_51a48c35:
 translate spanish talk_can_you_draw_caaf5d36:
 
     # n 3fsqsssbr "All the more reason to be grateful you've always got {i}such{/i} a great subject on hand,{w=0.5}{nw}"
-    n 3fsqsssbr "Una razón más para estar agradecid[end_letter_gender] de tener siempre un modelo tan genial a mano,{w=0.5}{nw}"
+    n 3fsqsssbr "Una razón más para estar agradecid[end_letter_gender] de tener siempre una modelo tan genial a mano,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:11777
 translate spanish talk_can_you_draw_f418c9f1:
@@ -3267,7 +3267,7 @@ translate spanish talk_can_you_draw_4ae6d384:
 translate spanish talk_can_you_draw_7a8aab20:
 
     # extend 3fcsbgsbr " Not every day such an {i}amazing{/i} subject just plonks itself down right in front of you!"
-    extend 3fcsbgsbr " ¡No todos los días un modelo tan increíble se planta justo delante de ti!"
+    extend 3fcsbgsbr " ¡No todos los días una modelo tan increíble se planta justo delante de ti!"
 
 # game/scripttopics.rpy:11793
 translate spanish talk_can_you_draw_a3c8f19d:
@@ -3345,7 +3345,7 @@ translate spanish talk_can_you_draw_b0e74e59:
 translate spanish talk_can_you_draw_feda5415:
 
     # extend 3fcsbgsbr " {i}Especially{/i} when you've been blessed with {i}such{/i} a good subject to get started!{w=0.75}{nw}"
-    extend 3fcsbgsbr " ¡Sobre todo teniendo un modelo tan bueno para empezar!{w=0.75}{nw}"
+    extend 3fcsbgsbr " ¡Sobre todo teniendo una modelo tan buena para empezar!{w=0.75}{nw}"
 
 # game/scripttopics.rpy:11808
 translate spanish talk_can_you_draw_fc5201eb:

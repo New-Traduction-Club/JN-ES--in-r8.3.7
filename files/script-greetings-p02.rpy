@@ -38,7 +38,7 @@ translate spanish greeting_affectionate_enamored_barging_in_820fbbf7:
 translate spanish greeting_affectionate_enamored_barging_in_04b7fe11:
 
     # extend 4cnmwr " [player]?!{w=0.75}{nw}"
-    extend 4cnmwr " ¿¡[player]!?{w=0.75}{nw}"
+    extend 4cnmwr " ¡¿[player]?!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:1388
 translate spanish greeting_affectionate_enamored_barging_in_7f14ce5a:
@@ -668,7 +668,7 @@ translate spanish greeting_normal_back_again_312b11db:
 translate spanish greeting_normal_back_again_74339ebd:
 
     # extend 3tnmbo " what have you got for me [time_descriptor],{w=0.2} [player]?"
-    extend 3tnmbo " ¿qué me traes,{w=0.2} [player]?"
+    extend 3tnmbo " ¿qué me traes [time_descriptor],{w=0.2} [player]?"
 
 # game/scriptgreetings.rpy:1744
 translate spanish greeting_distressed_upset_oh_its_you_b045b7e1:
@@ -1136,7 +1136,7 @@ translate spanish greeting_feeling_better_sick_be750080:
 translate spanish greeting_feeling_better_sick_10a23e3d:
 
     # n 3ccsfllsbr "I-{w=0.2}I don't want some stinky sickness stealing all of our time together just because you needed me to nurse you back up again.{w=0.75}{nw}"
-    n 3ccsfllsbr "N-{w=0.2}No quiero que una enfermedad apestosa nos robe todo el tiempo que pasamos juntos solo porque tenga que volver a cuidarte.{w=0.75}{nw}"
+    n 3ccsfllsbr "N-{w=0.2}No quiero que una enfermedad apestosa nos robe todo el tiempo que pasamos junt[end_letter_gender]s solo porque tenga que volver a cuidarte.{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:2131
 translate spanish greeting_feeling_better_sick_09e70178:
@@ -2360,7 +2360,7 @@ translate spanish greeting_morning_starshine_6bdaee09:
 translate spanish greeting_morning_starshine_7ea57657:
 
     # n 6cchbglsbr "The Earth says 'H-{w=0.2}hello!'"
-    n 6cchbglsbr "La Tierra te dice '¡H-{w=0.2}Hola!'"
+    n 6cchbglsbr "La Tierra te dice '¡H-{w=0.2}Hola!'."
 
 # game/scriptgreetings.rpy:2531
 translate spanish greeting_morning_starshine_15d8a0dc:
@@ -2894,7 +2894,7 @@ translate spanish greeting_night_what_time_do_you_call_this_2c2ceaaa:
 translate spanish greeting_night_what_time_do_you_call_this_cc7b8afb:
 
     # n 1flrbg "Man...{w=1}{nw}"
-    n 1flrbg "Tío...{w=1}{nw}"
+    n 1flrbg "Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:2849
 translate spanish greeting_night_what_time_do_you_call_this_dce305d7:
@@ -3320,7 +3320,7 @@ translate spanish greeting_night_browsing_1fd355d6:
 translate spanish greeting_night_browsing_cc9f60e7:
 
     # extend 1fbkwrlsbl " S-{w=0.2}since when did you get here?!{w=0.75}{nw}"
-    extend 1fbkwrlsbl " ¿¡D-{w=0.2}Desde cuándo estás aquí!?{w=0.75}{nw}"
+    extend 1fbkwrlsbl " ¡¿D-{w=0.2}Desde cuándo estás aquí?!{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:3044
 translate spanish greeting_night_browsing_374a1061:

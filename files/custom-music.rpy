@@ -16,7 +16,7 @@ translate spanish music_menu_a07ebb68:
 translate spanish music_menu_e09d83bc:
 
     # extend 4knmajsbr " [player]?"
-    extend 4knmajsbr " [player]?"
+    extend 4knmajsbr " ¿[player]?"
 
 # game/custommusic.rpy:345
 translate spanish music_menu_7792fa58:

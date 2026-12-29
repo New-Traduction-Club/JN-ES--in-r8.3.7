@@ -441,7 +441,7 @@ translate spanish talk_learning_languages_ae7fedeb:
 translate spanish talk_learning_languages_000aaeaf:
 
     # extend 2nslss " obviously -{w=0.75}{nw}"
-    extend 2nslss "  obviamente...{w=0.75}{nw}"
+    extend 2nslss " obviamente...{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9804
 translate spanish talk_learning_languages_11be99e1:
@@ -573,7 +573,7 @@ translate spanish talk_learning_languages_32a79b85:
 translate spanish talk_learning_languages_c3ba585b:
 
     # n 2fnmsll "I still kinda feel like I was robbed of experiences in that way."
-    n 2fnmsll "sigo teniendo la sensación de que me robaron experiencias en ese sentido."
+    n 2fnmsll "sigo con la sensación de haberme perdido cosas en ese sentido."
 
 # game/scripttopics.rpy:9826
 translate spanish talk_learning_languages_ce6b8808:
@@ -1401,7 +1401,7 @@ translate spanish talk_thoughts_on_vegetarianism_e8e4869c:
 translate spanish talk_thoughts_on_vegetarianism_1a9b8cab:
 
     # extend 2tsqss " why do you ask,{w=0.2} [player]?"
-    extend 2tsqss "  ¿Por qué lo preguntas,{w=0.2} [player]?"
+    extend 2tsqss " ¿Por qué lo preguntas,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:10093
 translate spanish talk_thoughts_on_vegetarianism_53a9a70a:
@@ -3069,7 +3069,7 @@ translate spanish talk_daily_jokes_unlock_29ae629a:
 translate spanish talk_daily_jokes_unlock_dfc54b89:
 
     # extend 1fsqbg " you know what,{w=0.2} [player]?{w=0.75}{nw}"
-    extend 1fsqbg "  ¿Sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
+    extend 1fsqbg " ¿Sabes qué,{w=0.2} [player]?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10484
 translate spanish talk_daily_jokes_unlock_54b27fdd:
@@ -3213,7 +3213,7 @@ translate spanish talk_daily_joke_3dc5cd86:
 translate spanish talk_daily_joke_59a733ee:
 
     # n 1fsrpo "Man...{w=1}{nw}"
-    n 1fsrpo "Tío...{w=1}{nw}"
+    n 1fsrpo "Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scripttopics.rpy:10556
 translate spanish talk_daily_joke_6eaed785:
@@ -3447,7 +3447,7 @@ translate spanish talk_daily_joke_5180b552:
 translate spanish talk_daily_joke_7bb323cd:
 
     # extend 1fnmbg " how about this one,{w=0.2} [player]?"
-    extend 1fnmbg "  ¿Qué te parece este,{w=0.2} [player]?"
+    extend 1fnmbg " ¿Qué te parece este,{w=0.2} [player]?"
 
 # game/scripttopics.rpy:10648
 translate spanish talk_daily_joke_b57332c8:
@@ -3681,7 +3681,7 @@ translate spanish talk_daily_joke_e5c1cee3:
 translate spanish talk_daily_joke_ec418057:
 
     # extend 1fbkwr " who the hell approved {i}that{/i} one?{w=0.75}{nw}"
-    extend 1fbkwr "  ¿Quién narices aprobó ese?{w=0.75}{nw}"
+    extend 1fbkwr " ¿Quién narices aprobó ese?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:10718
 translate spanish talk_daily_joke_a9f87c36:

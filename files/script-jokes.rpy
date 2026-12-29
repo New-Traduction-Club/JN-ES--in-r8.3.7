@@ -106,7 +106,7 @@ translate spanish joke_pirate_shower_e917212b:
 translate spanish joke_pirate_shower_b41c50d0:
 
     # extend 1fsqsm " Isn't it obvious?"
-    extend 1fsqsm " ¿No es obvio?"
+    extend 1fsqsm " ¿No está claro?"
 
 # game/scriptjokes.rpy:713
 translate spanish joke_pirate_shower_9fa0162b:
@@ -226,7 +226,7 @@ translate spanish joke_skeleton_communication_69a1bed7:
 translate spanish joke_skeleton_communication_4de4094a:
 
     # n 1fcssssbl "It's obvious.{w=0.75}{nw}"
-    n 1fcssssbl "Es obvio.{w=0.75}{nw}"
+    n 1fcssssbl "¡Pues claro!{w=0.75}{nw}"
 
 # game/scriptjokes.rpy:749
 translate spanish joke_skeleton_communication_ea61814d:
@@ -364,7 +364,7 @@ translate spanish joke_basic_chemistry_856920b3:
 translate spanish joke_basic_chemistry_ba5813bd:
 
     # extend 1fchgn " of course!"
-    extend 1fchgn " ¡obviamente!"
+    extend 1fchgn " ¡claro!"
 
 # game/scriptjokes.rpy:792
 translate spanish joke_upset_cat_30dfebea:
@@ -562,7 +562,7 @@ translate spanish joke_soya_tofu_63d9848b:
 translate spanish joke_soya_tofu_8ad4e15d:
 
     # extend 1fsqbg " Isn't it obvious?"
-    extend 1fsqbg " ¿No es obvio?"
+    extend 1fsqbg " ¿No está claro?"
 
 # game/scriptjokes.rpy:845
 translate spanish joke_soya_tofu_bb947deb:
@@ -1378,7 +1378,7 @@ translate spanish joke_veggie_mood_7d8a23ed:
 translate spanish joke_veggie_mood_01534107:
 
     # extend 1fchbg " obviously!"
-    extend 1fchbg " obviamente!"
+    extend 1fchbg " claro!"
 
 # game/scriptjokes.rpy:1091
 translate spanish joke_scarecrow_award_a67580e4:
@@ -1552,7 +1552,7 @@ translate spanish joke_pointless_pencil_6cd97354:
 translate spanish joke_pointless_pencil_977f761a:
 
     # n 1tnmbo "But now?{w=0.5}{nw}"
-    n 1tnmbo "¿Pero ahora?{w=0.5}{nw}"
+    n 1tnmbo "Pero ¿ahora?{w=0.5}{nw}"
 
 # game/scriptjokes.rpy:1132
 translate spanish joke_pointless_pencil_cebf6e34:
@@ -1684,7 +1684,7 @@ translate spanish joke_can_do_attitude_4453d4fe:
 translate spanish joke_can_do_attitude_58782367:
 
     # extend 1fcssmesm " Isn't it obvious?"
-    extend 1fcssmesm " ¿No es obvio?"
+    extend 1fcssmesm " ¿No está claro?"
 
 # game/scriptjokes.rpy:1162
 translate spanish joke_can_do_attitude_e8a7dd38:
@@ -1960,7 +1960,7 @@ translate spanish joke_shark_literature_eb025bef:
 translate spanish joke_shark_literature_66e4c1a9:
 
     # extend 1fcsbg " Isn't it obvious,{w=0.2} [player]?"
-    extend 1fcsbg " ¿No es obvio,{w=0.2} [player]?"
+    extend 1fcsbg " ¿No está claro,{w=0.2} [player]?"
 
 # game/scriptjokes.rpy:1232
 translate spanish joke_shark_literature_97884b0d:
@@ -2086,7 +2086,7 @@ translate spanish joke_shelved_plans_d233bb7a:
 translate spanish joke_shelved_plans_719d27d8:
 
     # n 1knmfl "...But how am I supposed to get there now?"
-    n 1knmfl "¿Pero cómo voy a ir ahora?"
+    n 1knmfl "Pero ¿cómo voy a ir ahora?"
 
 # game/scriptjokes.rpy:1261
 translate spanish joke_shelved_plans_289d1929:
@@ -2218,7 +2218,7 @@ translate spanish joke_befriending_sharks_808df591:
 translate spanish joke_befriending_sharks_5999aac5:
 
     # n 1fsgbg "Isn't it obvious?"
-    n 1fsgbg "¿No es obvio?"
+    n 1fsgbg "¿No está claro?"
 
 # game/scriptjokes.rpy:1291
 translate spanish joke_befriending_sharks_060447f0:
@@ -2704,7 +2704,7 @@ translate spanish joke_psychic_medium_d31c23b7:
 translate spanish joke_psychic_medium_01534107:
 
     # extend 1fchbg " obviously!"
-    extend 1fchbg " obviamente!"
+    extend 1fchbg " claro!"
 
 # game/scriptjokes.rpy:1412
 translate spanish joke_ex_press_delivery_28f15ce0:
@@ -2884,7 +2884,7 @@ translate spanish joke_entomology_programming_c4102e13:
 translate spanish joke_entomology_programming_9b04f112:
 
     # extend 1tsgss " Isn't it obvious?"
-    extend 1tsgss " ¿No es obvio?"
+    extend 1tsgss " ¿No está claro?"
 
 # game/scriptjokes.rpy:1454
 translate spanish joke_entomology_programming_59782f9c:
@@ -2962,7 +2962,7 @@ translate spanish joke_booked_it_3e659054:
 translate spanish joke_booked_it_db4ded46:
 
     # extend 1fchgnelg " obviously!"
-    extend 1fchgnelg " obviamente!"
+    extend 1fchgnelg " claro!"
 
 # game/scriptjokes.rpy:1475
 translate spanish joke_sheep_flock_170da967:
@@ -3226,7 +3226,7 @@ translate spanish joke_coffee_grind_37e13d40:
 translate spanish joke_coffee_grind_f672b6eb:
 
     # extend 1fchgnelg " of course!"
-    extend 1fchgnelg " obviamente!"
+    extend 1fchgnelg " claro!"
 
 # game/scriptjokes.rpy:1539
 translate spanish joke_butterfly_9f686cf2:
@@ -3280,7 +3280,7 @@ translate spanish joke_butterfly_60ddcdb7:
 translate spanish joke_butterfly_2cae1efd:
 
     # extend 1fchgn " Obviously!"
-    extend 1fchgn " ¡obviamente!"
+    extend 1fchgn " ¡claro!"
 
 # game/scriptjokes.rpy:1552
 translate spanish joke_crampons_98ec4511:
@@ -3880,7 +3880,7 @@ translate spanish joke_sculptors_steak_marbled_120f5be4:
 translate spanish joke_sculptors_steak_marbled_4ab4c7c2:
 
     # extend 1tlrbg " Isn't it obvious?"
-    extend 1tlrbg " ¿No es obvio?"
+    extend 1tlrbg " ¿No está claro?"
 
 # game/scriptjokes.rpy:1687
 translate spanish joke_sculptors_steak_marbled_0ec6bf1c:

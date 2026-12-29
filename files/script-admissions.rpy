@@ -166,7 +166,7 @@ translate spanish admission_angry_cae82bb6:
 translate spanish admission_angry_e0c313a9:
 
     # extend 4knmpu " right?"
-    extend 4knmpu " ¿verdad?"
+    extend 4knmpu " ¿Verdad?"
 
 # game/scriptadmissions.rpy:110
 translate spanish admission_angry_9031bbd8:
@@ -1450,7 +1450,7 @@ translate spanish admission_bored_392ee0cd:
 translate spanish admission_bored_f2414f85:
 
     # extend 4flrss " Man..."
-    extend 4flrss " Tío..."
+    extend 4flrss " Tí[end_letter_gender]..."
 
 # game/scriptadmissions.rpy:460
 translate spanish admission_bored_0ee0f3e7:
@@ -1534,7 +1534,7 @@ translate spanish admission_confident_0198177c:
 translate spanish admission_confident_151fbdf6:
 
     # extend 4tsqcs " Still full of confidence,{w=0.2} I see!"
-    extend 4tsqcs " Ya veo que sigues con la confianza a tope!"
+    extend 4tsqcs " ¡Ya veo que sigues con la confianza a tope!"
 
 # game/scriptadmissions.rpy:495
 translate spanish admission_confident_ded51d61:
@@ -1690,7 +1690,7 @@ translate spanish admission_confident_a80070b3:
 translate spanish admission_confident_1876bd19:
 
     # extend 2tsqcs " huh?"
-    extend 2tsqcs " ¿eh?"
+    extend 2tsqcs " eh?"
 
 # game/scriptadmissions.rpy:538
 translate spanish admission_confident_817e51c7:
@@ -1768,7 +1768,7 @@ translate spanish admission_confident_c1573ae7:
 translate spanish admission_excited_79953abe:
 
     # n 2fllss "Man...{w=0.75}{nw}"
-    n 2fllss "Tío...{w=0.75}{nw}"
+    n 2fllss "Tí[end_letter_gender]...{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:569
 translate spanish admission_excited_60ac342d:
@@ -2530,7 +2530,7 @@ translate spanish admission_insecure_6fe1a370:
 translate spanish admission_insecure_a9b57214:
 
     # n 4nsleml "...Man,{w=0.75}{nw}"
-    n 4nsleml "Tío,{w=0.75}{nw}"
+    n 4nsleml "Tí[end_letter_gender],{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:811
 translate spanish admission_insecure_7b8dfec8:
@@ -2956,7 +2956,7 @@ translate spanish admission_sad_ebb30b1f:
 translate spanish admission_sad_122fed00:
 
     # n 1ksrpusbl "Man...{w=0.75}{nw}"
-    n 1ksrpusbl "Tío...{w=0.75}{nw}"
+    n 1ksrpusbl "Tí[end_letter_gender]...{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:941
 translate spanish admission_sad_0c5dbda5:
@@ -3016,7 +3016,7 @@ translate spanish admission_sad_09d07331:
 translate spanish admission_sad_e86be9d8:
 
     # n "Like any friends or family,{w=0.2} or...?" nointeract
-    n "Como amigos o familia,{w=0.2} o...?" nointeract
+    n "¿Como amigos o familia,{w=0.2} o...?" nointeract
 
 # game/scriptadmissions.rpy:957
 translate spanish admission_sad_39d155c8:
@@ -3226,13 +3226,13 @@ translate spanish admission_sad_82798877:
 translate spanish admission_sad_5b0a727c:
 
     # n 4ksrpusbl "Did...{w=1}{nw}"
-    n 4ksrpusbl "Ha...{w=1}{nw}"
+    n 4ksrpusbl "¿Ha...{w=1}{nw}"
 
 # game/scriptadmissions.rpy:1021
 translate spanish admission_sad_8f825dea:
 
     # extend 4knmpusbl " something happen,{w=0.2} or...?{w=0.75}{nw}"
-    extend 4knmpusbl " ¿pasado algo,{w=0.2} o...?{w=0.75}{nw}"
+    extend 4knmpusbl " pasado algo,{w=0.2} o...?{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1022
 translate spanish admission_sad_9b123386:
@@ -3274,7 +3274,7 @@ translate spanish admission_sad_7f26a70a:
 translate spanish admission_sad_18f11760:
 
     # n 2ksrflsbr "Man...{w=0.75}{nw}"
-    n 2ksrflsbr "Tío...{w=0.75}{nw}"
+    n 2ksrflsbr "Tí[end_letter_gender]...{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1031
 translate spanish admission_sad_c1b330e4:
@@ -3544,7 +3544,7 @@ translate spanish admission_sad_6a6e3f07:
 translate spanish admission_sick_95e25a23:
 
     # n 1kcsem "Man...{w=1}{nw}"
-    n 1kcsem "Tío...{w=1}{nw}"
+    n 1kcsem "Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scriptadmissions.rpy:1109
 translate spanish admission_sick_0a44d118:
@@ -3754,7 +3754,7 @@ translate spanish admission_sick_4d85dfc3:
 translate spanish admission_sick_ce01a0f3:
 
     # n 4tsrpu "...You {i}have{/i} seen someone about this..."
-    n 4tsrpu "¿Has ido a que te vean por esto..."
+    n 4tsrpu "¿Has ido a que te vean por esto...?"
 
 # game/scriptadmissions.rpy:1161
 translate spanish admission_sick_8d527212:
@@ -4438,7 +4438,7 @@ translate spanish admission_tired_859b0dd1:
 translate spanish admission_tired_fcb8afbe:
 
     # n 1fcsfl "Man...{w=0.75}{nw}"
-    n 1fcsfl "Tío...{w=0.75}{nw}"
+    n 1fcsfl "Tí[end_letter_gender]...{w=0.75}{nw}"
 
 # game/scriptadmissions.rpy:1365
 translate spanish admission_tired_2ed05277:

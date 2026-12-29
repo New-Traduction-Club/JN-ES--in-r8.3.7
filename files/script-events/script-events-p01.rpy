@@ -1324,7 +1324,7 @@ translate spanish event_eyewear_problems_033cc264:
 translate spanish event_eyewear_problems_0f10fb32:
 
     # n "I can...{w=0.5} just about...{w=0.5} reach the back...!"
-    n "Ya casi...{w=0.5} casi...{w=0.5} llego al fondo...!"
+    n "¡Ya casi...{w=0.5} casi...{w=0.5} llego al fondo...!"
 
 # game/scriptevents.rpy:1502
 translate spanish event_eyewear_problems_1b0682ed:
@@ -1522,7 +1522,7 @@ translate spanish event_eyewear_problems_5ad42e16:
 translate spanish event_eyewear_problems_4212f84f:
 
     # n 2fcstrlsbr "So!"
-    n 2fcstrlsbr "¡Así que...!"
+    n 2fcstrlsbr "¡A ver!"
 
 # game/scriptevents.rpy:1565
 translate spanish event_eyewear_problems_c4379110:
@@ -2650,13 +2650,13 @@ translate spanish event_warm_package_b2cb6dc9:
 translate spanish event_warm_package_c53cc1c6:
 
     # n "As if being stuck here wasn't enough of a cold shoulder..."
-    n "Como si estar atrapada aquí no fuera ya desplante suficiente..."
+    n "Como si no bastara con estar atrapada aquí y que me hagan el vacío..."
 
 # game/scriptevents.rpy:1968
 translate spanish event_warm_package_5db0124c:
 
     # n "Now the {i}weather{/i} is giving me one!{w=1} Literally!"
-    n "¡Ahora el tiempo también me la juega!{w=1} ¡Literalmente!"
+    n "¡Ahora el tiempo también me hace el vacío!{w=1} ¡Literalmente!"
 
 # game/scriptevents.rpy:1969
 translate spanish event_warm_package_856ac192:
@@ -3082,7 +3082,7 @@ translate spanish event_warm_package_c176c15e:
 translate spanish event_warm_package_b2242209:
 
     # n 2fsqbg "So!{w=0.5} Prepare yourself."
-    n 2fsqbg "Así que...{w=0.5} ¡Prepárate!"
+    n 2fsqbg "¡Venga!{w=0.5} ¡Prepárate!"
 
 # game/scriptevents.rpy:2104
 translate spanish event_warm_package_82365058:
@@ -3292,7 +3292,7 @@ translate spanish event_warm_package_cd37a567:
 translate spanish event_warm_package_5ef06a6e:
 
     # extend 1nllaj " right,{w=0.2} and most of all?"
-    extend 1nllaj " cierto,{w=0.2} y lo más importante."
+    extend 1nllaj " cierto,{w=0.2} ¿y lo más importante?"
 
 # game/scriptevents.rpy:2142
 translate spanish event_warm_package_6b388ec2:
@@ -3694,7 +3694,7 @@ translate spanish event_sanjo_a72201f5:
 translate spanish event_sanjo_8d01ef0d:
 
     # n 2tsqbo "...?{w=0.75}{nw}"
-    n 2tsqbo "¿...? {w=0.75}{nw}"
+    n 2tsqbo "¿Eh?{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2298
 translate spanish event_sanjo_e8a148e6:
@@ -3742,7 +3742,7 @@ translate spanish event_sanjo_be1e4de9:
 translate spanish event_sanjo_810fb465:
 
     # extend 2fsqposbr " You big jerk.{w=0.75}{nw}"
-    extend 2fsqposbr " Grandísim[end_letter_gender] idiot[end_letter_gender].{w=0.75}{nw}"
+    extend 2fsqposbr " Grandísim[end_letter_gender] idiota.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:2306
 translate spanish event_sanjo_7476c2a3:

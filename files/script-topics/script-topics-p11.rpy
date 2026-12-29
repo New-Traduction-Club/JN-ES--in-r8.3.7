@@ -81,7 +81,7 @@ translate spanish talk_windup_playing_things_out_loud_e4f27164:
 translate spanish talk_windup_playing_things_out_loud_a050d6a7:
 
     # n 2fnmfl "And I mean{w=0.5}{nw}"
-    n 2fnmfl "¿Y me refiero a{w=0.5}{nw}"
+    n 2fnmfl "¿Y{w=0.5}{nw}"
 
 # game/scripttopics.rpy:12012
 translate spanish talk_windup_playing_things_out_loud_96c8d66f:
@@ -219,7 +219,7 @@ translate spanish talk_windup_playing_things_out_loud_63a38da9:
 translate spanish talk_windup_playing_things_out_loud_4aa959b9:
 
     # n 3fsqgs "Do you even know how much worse it gets when you're stuck inside the train,{w=0.5}{nw}"
-    n 3fsqgs "¿Sabes siquiera cuánto empeora la cosa cuando estás atrapad[end_letter_gender] en el tren,{w=0.5}{nw}"
+    n 3fsqgs "¿Sabes cuánto empeora la cosa cuando estás atrapad[end_letter_gender] en el tren,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:12036
 translate spanish talk_windup_playing_things_out_loud_df52c66d:
@@ -951,7 +951,7 @@ translate spanish talk_work_experience_6e52c021:
 translate spanish talk_work_experience_63c91d3f:
 
     # n 1csrsl "Talk about a complete waste of time."
-    n 1csrsl "Vaya pérdida de tiempo más absoluta."
+    n 1csrsl "Menuda pérdida de tiempo."
 
 # game/scripttopics.rpy:12226
 translate spanish talk_work_experience_52e84783:
@@ -1161,7 +1161,7 @@ translate spanish talk_work_experience_3a6bdc27:
 translate spanish talk_work_experience_3f6aadcd:
 
     # extend 2fllslsbr " Just my luck that everyone felt like picking the only places {i}I{/i} could stomach."
-    extend 2fllslsbr " Es mi suerte, que a todo el mundo le dio por elegir los únicos sitios que yo soportaba."
+    extend 2fllslsbr " Qué suerte la mía, que a todo el mundo le dio por elegir los únicos sitios que yo soportaba."
 
 # game/scripttopics.rpy:12271
 translate spanish talk_work_experience_3679957d:
@@ -1341,7 +1341,7 @@ translate spanish talk_work_experience_265c6394:
 translate spanish talk_work_experience_8263ec03:
 
     # n 2fchgn "Who {i}wouldn't{/i} pass up a break from school uniform,{w=0.2} right?"
-    n 2fchgn "¿Quién no aprovecharía un descanso del uniforme escolar,{w=0.2} a que sí?"
+    n 2fchgn "¿Quién no aprovecharía un descanso del uniforme escolar,{w=0.2} eh?"
 
 # game/scripttopics.rpy:12331
 translate spanish talk_work_experience_dbb872c8:
@@ -1491,7 +1491,7 @@ translate spanish talk_work_experience_1c6e7946:
 translate spanish talk_work_experience_bef73673:
 
     # extend 7ccsbg " And I suppose you're working hard then,{w=0.2} [player]?"
-    extend 7ccsbg " ¿Y estás trabajando duro, supongo?"
+    extend 7ccsbg " ¿Y supongo que estás trabajando duro, [player]?"
 
 # game/scripttopics.rpy:12372
 translate spanish talk_work_experience_bc96736b:
@@ -1707,7 +1707,7 @@ translate spanish talk_work_experience_d0cce84a:
 translate spanish talk_work_experience_a076a88a:
 
     # n 2csrajsbl "J-{w=0.2}just don't make it all awkward,{w=0.2} [player].{w=0.75}{nw}"
-    n 2csrajsbl "S-{w=0.2}Solo no lo vuelvas incómodo,{w=0.2} [player].{w=0.75}{nw}"
+    n 2csrajsbl "S-{w=0.2}Solo no hagas que sea incómodo,{w=0.2} [player].{w=0.75}{nw}"
 
 # game/scripttopics.rpy:12422
 translate spanish talk_work_experience_7e8ef8b9:
@@ -1845,7 +1845,7 @@ translate spanish talk_work_experience_26d8f0fc:
 translate spanish talk_work_experience_c043fb03:
 
     # n 2fslfr "Though some actual {i}notice{/i} would have been nice."
-    n 2fslfr "Aunque que nos avisaran con algo de tiempo habría estado bien."
+    n 2fslfr "Aunque habría estado bien que nos avisaran con algo de tiempo."
 
 # game/scripttopics.rpy:12451
 translate spanish talk_work_experience_84eefc47:
@@ -2091,7 +2091,7 @@ translate spanish talk_work_experience_bd4554ea:
 translate spanish talk_work_experience_1517adfc:
 
     # extend 4fcswrtsa " it sucked,{w=0.2} okay?!{w=1}{nw}"
-    extend 4fcswrtsa " ¡fue una mierda,{w=0.2} ¿vale?! {w=1}{nw}"
+    extend 4fcswrtsa " ¡fue una mierda,{w=0.2} ¡¿vale?! {w=1}{nw}"
 
 # game/scripttopics.rpy:12499
 translate spanish talk_work_experience_da4dc937:
@@ -3329,7 +3329,7 @@ translate spanish strings:
 
     # game/scripttopics.rpy:1296
     old "Staying active"
-    new "Mantenerse activo"
+    new "Mantenerse activ[end_letter_gender]"
 
     # game/scripttopics.rpy:1296
     old "Life"
@@ -3617,11 +3617,11 @@ translate spanish strings:
 
     # game/scripttopics.rpy:3035
     old "Yes, and I do currently."
-    new "Sí, y conduzco ahora mismo."
+    new "Sí, y sigo conduciendo."
 
     # game/scripttopics.rpy:3035
     old "Yes, but I don't right now."
-    new "Sí, pero ahora mismo no."
+    new "Sí, pero de momento no conduzco."
 
     # game/scripttopics.rpy:3035
     old "No, I can't."

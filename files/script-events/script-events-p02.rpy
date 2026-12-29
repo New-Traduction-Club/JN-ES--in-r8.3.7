@@ -177,7 +177,7 @@ translate spanish event_sanjo_ff5fe453:
 translate spanish event_sanjo_b08ea395:
 
     # n 6fchbg "Where better to start than a cactus,{w=0.2} right?"
-    n 6fchbg "¿hay mejor forma de empezar que con un cactus,{w=0.2} no?"
+    n 6fchbg "¿Hay mejor forma de empezar que con un cactus,{w=0.2} no?"
 
 # game/scriptevents.rpy:2393
 translate spanish event_sanjo_e3a3fc12:
@@ -237,7 +237,7 @@ translate spanish event_sanjo_9587a41b:
 translate spanish event_sanjo_4f475fd8:
 
     # n 4fcsaj "So!"
-    n 4fcsaj "¡Así que...!"
+    n 4fcsaj "¡A ver!"
 
 # game/scriptevents.rpy:2403
 translate spanish event_sanjo_b72e08f1:
@@ -369,7 +369,7 @@ translate spanish event_house_of_cards_526ea138:
 translate spanish event_house_of_cards_757cc9e1:
 
     # n "Just gotta...{w=1} balance it...{w=1} right...!"
-    n "Solo tengo que...{w=1} equilibrarla...{w=1} bien...!"
+    n "¡Solo tengo que...{w=1} equilibrarla...{w=1} bien...!"
 
 # game/scriptevents.rpy:2476
 translate spanish event_house_of_cards_67630ed1:
@@ -2463,7 +2463,7 @@ translate spanish event_change_of_atmosphere_2ca1901f:
 translate spanish event_change_of_atmosphere_3e5c82ec:
 
     # n 3fcsgssbr "Stuff like the heating or cabinets in here were always pretty busted.{w=0.75}{nw}"
-    n 3fcsgssbr "Cosas como la calefacción o los armarios siempre han estado bastante hechos polvo.{w=0.75}{nw}"
+    n 3fcsgssbr "Cosas como la calefacción o los armarios siempre han estado bastante hechas polvo.{w=0.75}{nw}"
 
 # game/scriptevents.rpy:3233
 translate spanish event_change_of_atmosphere_95112acd:
@@ -3963,19 +3963,19 @@ translate spanish holiday_valentines_day_62b2e8f5:
 translate spanish holiday_valentines_day_57d2b5d3:
 
     # extend 1knmbol " But it's all the small things I {i}really{/i} care about,{w=0.2} [player]."
-    extend 1knmbol " Pero son las pequeñas cosas lo que de verdad me importa,{w=0.2} [player]."
+    extend 1knmbol " Pero lo que de verdad me importa son las pequeñas cosas,{w=0.2} [player]."
 
 # game/scriptevents.rpy:3668
 translate spanish holiday_valentines_day_3ee7f0d7:
 
     # n 1kllbol "It's how many times you've come to visit me."
-    n 1kllbol "Es cada vez que has venido a visitarme."
+    n 1kllbol "Son todas las veces que has venido a visitarme."
 
 # game/scriptevents.rpy:3669
 translate spanish holiday_valentines_day_f9835acf:
 
     # n 1kllsslsbr "It's how you always let me talk your ears off about random stuff."
-    n 1kllsslsbr "Es cómo siempre me dejas hablar por los codos sobre cosas sin importancia."
+    n 1kllsslsbr "Es que siempre me dejas hablar por los codos de cualquier tontería."
 
 # game/scriptevents.rpy:3672
 translate spanish holiday_valentines_day_f0fe6dd4:

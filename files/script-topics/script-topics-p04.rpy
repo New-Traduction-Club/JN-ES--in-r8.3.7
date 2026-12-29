@@ -99,7 +99,7 @@ translate spanish talk_work_life_balance_6e961a45:
 translate spanish talk_work_life_balance_88d215f7:
 
     # n 1fllssl "You and your time are mine first, [player]."
-    n 1fllssl "Tú y tu tiempo sois míos primero, [player]."
+    n 1fllssl "Tú y tu tiempo sois míos antes que nada, [player]."
 
 # game/scripttopics.rpy:3664
 translate spanish talk_work_life_balance_6e0c84e0:
@@ -2661,7 +2661,7 @@ translate spanish talk_natsukis_hairstyle_dad23393:
 translate spanish talk_natsukis_hairstyle_d26e2b69:
 
     # n 1fcssml "I'm pretty sure I already let my hair down around you,{w=0.1} [chosen_tease].{w=0.2} That qualifies, right?"
-    n 1fcssml "Estoy bastante segura de que ya me he soltado la melena contigo, [chosen_tease]... Eso vale, ¿no?"
+    n 1fcssml "Estoy bastante segura de que ya me he dejado el pelo suelto contigo, [chosen_tease]... Eso vale, ¿no?"
 
 # game/scripttopics.rpy:4516
 translate spanish talk_natsukis_hairstyle_8f52f52c:
@@ -2757,7 +2757,7 @@ translate spanish talk_integrity_9c51ae73:
 translate spanish talk_integrity_a0c26fea:
 
     # n 3fnmpo "That's just being ignorant."
-    n 3fnmpo "Eso es ser un[end_letter_gender] ignorante y punto."
+    n 3fnmpo "Eso es ser ignorante y punto."
 
 # game/scripttopics.rpy:4556
 translate spanish talk_integrity_067f2b64:
@@ -3009,7 +3009,7 @@ translate spanish talk_favourite_animal_973d20b8:
 translate spanish talk_favourite_animal_2e0ef3b2:
 
     # n 3usqts "At least about as tame as you,{w=0.1} huh [player]?{w=0.2} Ahaha!"
-    n 3usqts "Al menos tan domesticado como tú, ¿eh, [player]? ¡Ja, ja, ja!"
+    n 3usqts "Al menos tan domesticad[end_letter_gender] como tú, ¿eh, [player]? ¡Ja, ja, ja!"
 
 # game/scripttopics.rpy:4630
 translate spanish talk_favourite_animal_da7294bb:
@@ -3177,7 +3177,7 @@ translate spanish talk_favourite_drink_68fbc078:
 translate spanish talk_favourite_drink_2cc02aee:
 
     # n 3uchgn "So you might as well go all in,{w=0.1} right?{w=0.2} Ahaha."
-    n 3uchgn "Así que ya puestos, a por todas, ¿no? Ja, ja, ja."
+    n 3uchgn "Así que ya puest[end_letter_gender]s, a por todas, ¿no? Ja, ja, ja."
 
 # game/scripttopics.rpy:4695
 translate spanish talk_favourite_drink_888656dc:

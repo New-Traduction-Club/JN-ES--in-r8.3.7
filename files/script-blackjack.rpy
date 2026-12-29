@@ -178,7 +178,7 @@ translate spanish blackjack_explanation_601b33b4:
 translate spanish blackjack_explanation_e3f2fed0:
 
     # n 3ullaj "To start off,{w=0.2} we both get a couple random cards each from the deck."
-    n 3ullaj "Para empezar,{w=0.2} l[end_letter_gender]s dos recibimos dos cartas al azar cada uno de la baraja."
+    n 3ullaj "Para empezar,{w=0.2} l[end_letter_gender]s dos recibimos dos cartas cada un[end_letter_gender] al azar de la baraja."
 
 # game/scriptblackjack.rpy:420
 translate spanish blackjack_explanation_7f3bbce3:
@@ -376,7 +376,7 @@ translate spanish blackjack_explanation_d24dc80d:
 translate spanish blackjack_explanation_4f52a373:
 
     # n 7ulraj "We keep taking it in turns until one of us hits twenty one,{w=0.2} we both decide to {i}stay{/i} -{w=0.5}{nw}"
-    n 7ulraj "Seguimos por turnos hasta que uno llegue a veintiuno,{w=0.2} que l[end_letter_gender]s dos decidamos plantarnos,{w=0.5}{nw}"
+    n 7ulraj "Seguimos por turnos hasta que un[end_letter_gender] llegue a veintiuno,{w=0.2} que l[end_letter_gender]s dos decidamos plantarnos,{w=0.5}{nw}"
 
 # game/scriptblackjack.rpy:464
 translate spanish blackjack_explanation_4aa680db:
@@ -580,7 +580,7 @@ translate spanish blackjack_explanation_34997c58:
 translate spanish blackjack_explanation_4c24d753:
 
     # extend 6fcssmesm " Just a word of warning though,{w=0.2} [player]..."
-    extend 6fcssmesm " Aunque te aviso de una cosa,{w=0.2} [player]..."
+    extend 6fcssmesm " Eso sí, te aviso de una cosa,{w=0.2} [player]..."
 
 # game/scriptblackjack.rpy:514
 translate spanish blackjack_explanation_702b7575:
@@ -862,7 +862,7 @@ translate spanish blackjack_quit_forfeit_20ac8521:
 translate spanish blackjack_quit_forfeit_e47c21cd:
 
     # extend 4tlrbo " Huh."
-    extend 4tlrbo " Ja."
+    extend 4tlrbo " Vaya."
 
 # game/scriptblackjack.rpy:841
 translate spanish blackjack_quit_forfeit_45a5b788:
@@ -1094,7 +1094,7 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:616
     old "Man...{w=1} ten in a row?{w=0.75} I am on {i}fire{/i} today!{w=0.75} Ehehe."
-    new "Madre mía...{w=1} ¿diez seguidas?{w=0.75} ¡Hoy estoy que me salgo!{w=0.75} Je, je, je."
+    new "Madre mía...{w=1} ¿Diez seguidas?{w=0.75} ¡Hoy estoy que me salgo!{w=0.75} Je, je, je."
 
     # game/scriptblackjack.rpy:616
     old "Ha!{w=0.75} The big ten!{w=0.75} What have you got to say to that,{w=0.2} [player]?"
@@ -1102,11 +1102,11 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:616
     old "Yes!{w=0.75} Ten in a row!{w=0.75} Man...{w=1} I'm unstoppable!"
-    new "¡Sí!{w=0.75} ¡Diez seguidas!{w=0.75} Madre mía...{w=1} ¡soy imparable!"
+    new "¡Sí!{w=0.75} ¡Diez seguidas!{w=0.75} Madre mía...{w=1} ¡Soy imparable!"
 
     # game/scriptblackjack.rpy:616
     old "Jeez...{w=1} what is that now?{w=0.75} Ten?{w=0.75} At least {i}try{/i} to keep up,{w=0.2} [player]!"
-    new "Jolín...{w=1} ¿cuántas van ya?{w=0.75} ¿Diez?{w=0.75} ¡Al menos intenta seguirme el ritmo,{w=0.2} [player]!"
+    new "Jolín...{w=1} ¿Cuántas van ya?{w=0.75} ¿Diez?{w=0.75} ¡Al menos intenta seguirme el ritmo,{w=0.2} [player]!"
 
     # game/scriptblackjack.rpy:642
     old "L-{w=0.2}lucky break,{w=0.2} [player].{w=0.75} Anyone can luck out three times in a row!"
@@ -1150,7 +1150,7 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:642
     old "A-{w=0.2}are you reading my cards or what?!{w=0.75} {i}Ten{/i}?!{w=0.75} Jeez..."
-    new "¿M-{w=0.2}Me estás leyendo las cartas o qué?{w=0.75} ¡¿Diez?!{w=0.75} Jolín..."
+    new "¡¿M-{w=0.2}Me estás leyendo las cartas o qué?!{w=0.75} ¡¿Diez?!{w=0.75} Jolín..."
 
     # game/scriptblackjack.rpy:642
     old "Oh{w=0.2},{w=0.75} come {b}on{/b}!{w=0.75} There's no {i}way{/i} you just got ten in a row!{w=0.75} Ugh..."
@@ -1162,7 +1162,7 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:642
     old "Okay!{w=0.75} Okay!{w=0.75} You've made your point...{w=1} now can you go back to losing already? Yeesh..."
-    new "¡Vale!{w=0.75} ¡Vale!{w=0.75} Ya me ha quedado claro...{w=1} ¿ahora puedes volver a perder de una vez? Madre mía..."
+    new "¡Vale!{w=0.75} ¡Vale!{w=0.75} Ya me ha quedado claro...{w=1} ¿Ahora puedes volver a perder de una vez? Madre mía..."
 
     # game/scriptblackjack.rpy:642
     old "Nnnnnnnn-!{w=0.75} J-{w=0.2}just lose already,{w=0.2} [player]!{w=0.75} It's my turn to win something!"
@@ -1326,7 +1326,7 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:668
     old "Ahaha.{w=0.75} Sucks to be you,{w=0.2} [player]!"
-    new "Ja, ja, ja.{w=0.75} ¡Pobre de ti,{w=0.2} [player]!"
+    new "Ja, ja, ja.{w=0.75} ¡Menuda putada ser tú,{w=0.2} [player]!"
 
     # game/scriptblackjack.rpy:668
     old "Pffft!{w=0.75} You {i}sure{/i} you know how to play,{w=0.2} [player]?"
@@ -1366,7 +1366,7 @@ translate spanish strings:
 
     # game/scriptblackjack.rpy:668
     old "Ugh...{w=1} for real?{w=0.75} You got another blackjack?"
-    new "Agh...{w=1} ¿de verdad?{w=0.75} ¿Has sacado otro blackjack?"
+    new "Agh...{w=1} ¿De verdad?{w=0.75} ¿Has sacado otro blackjack?"
 
     # game/scriptblackjack.rpy:668
     old "Heh.{w=0.75} Enjoy the luck while it lasts,{w=0.2} [player]."

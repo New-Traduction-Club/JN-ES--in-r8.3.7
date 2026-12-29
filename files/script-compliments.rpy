@@ -280,7 +280,7 @@ translate spanish compliment_amazing_1fa50625:
 translate spanish compliment_amazing_49d8cd2d:
 
     # n 3fchbll "You're at {i}least{/i} second best!"
-    n 3fchbll "¡Eres l[end_letter_gender] segund[end_letter_gender] mejor como mínimo!"
+    n 3fchbll "¡Como mínimo eres l[end_letter_gender] segund[end_letter_gender] mejor!"
 
 # game/scriptcompliments.rpy:137
 translate spanish compliment_amazing_749f9a05:
@@ -802,7 +802,7 @@ translate spanish compliment_confident_f8b41db9:
 translate spanish compliment_confident_b38ef1f0:
 
     # n 2fcsbgedz "Brimming with confidence,{w=0.5}{nw}"
-    n 2fcsbgedz "Reboso confianza,{w=0.5}{nw}"
+    n 2fcsbgedz "Reboso de confianza,{w=0.5}{nw}"
 
 # game/scriptcompliments.rpy:291
 translate spanish compliment_confident_1575ad4d:
@@ -844,7 +844,7 @@ translate spanish compliment_confident_5511a1ca:
 translate spanish compliment_confident_341bd164:
 
     # extend 2fcssmeme " don't I just {i}radiate{/i} confidence?"
-    extend 2fcssmeme " ¿acaso no reboso confianza?"
+    extend 2fcssmeme " ¿acaso no reboso de confianza?"
 
 # game/scriptcompliments.rpy:300
 translate spanish compliment_confident_168aa99b:
@@ -994,7 +994,7 @@ translate spanish compliment_cute_9007a74c:
 translate spanish compliment_cute_f02f62da:
 
     # extend 2fbkwrfsbl " You win,{w=0.2} okay?!"
-    extend 2fbkwrfsbl " ¡Tú ganas, ¿vale?!"
+    extend 2fbkwrfsbl " ¡Tú ganas, ¡¿vale?!"
 
 # game/scriptcompliments.rpy:352
 translate spanish compliment_cute_8a0ade46:
@@ -1498,7 +1498,7 @@ translate spanish compliment_hilarious_9004b36e:
 translate spanish compliment_hilarious_c0e1e288:
 
     # extend 2tsqcal " seriously,{w=0.2} [player]?"
-    extend 2tsqcal " en serio,{w=0.2} [player]?"
+    extend 2tsqcal " ¿en serio,{w=0.2} [player]?"
 
 # game/scriptcompliments.rpy:482
 translate spanish compliment_hilarious_71753dc3:
@@ -2308,7 +2308,7 @@ translate spanish compliment_thoughtful_c607782d:
 translate spanish compliment_thoughtful_75ddbea6:
 
     # extend 2fchgnl " you make it sound like I had to put effort in or something!"
-    extend 2fchgnl " ¡haces que suene como si tuviera que esforzarme o algo así!"
+    extend 2fchgnl " ¡haces que parezca que he tenido que esforzarme o algo así!"
 
 # game/scriptcompliments.rpy:738
 translate spanish compliment_thoughtful_72aba4d4:
@@ -2404,7 +2404,7 @@ translate spanish compliment_thoughtful_1cda0d5c:
 translate spanish compliment_thoughtful_27fd0e26:
 
     # extend 4fsrdvlsbl " At least I {i}like{/i} to think so, anyway."
-    extend 4fsrdvlsbl " Al menos eso me gusta pensar,{w=0.2} vamos."
+    extend 4fsrdvlsbl " Al menos me gusta pensar que sí,{w=0.2} vamos."
 
 # game/scriptcompliments.rpy:760
 translate spanish compliment_thoughtful_3db88e12:

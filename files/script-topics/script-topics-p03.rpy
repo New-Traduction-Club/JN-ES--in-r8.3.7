@@ -128,7 +128,7 @@ translate spanish talk_favourite_season_40ccbe01:
 translate spanish talk_favourite_season_3d0ba521:
 
     # n "Still rooting for [persistent.jn_player_favourite_season]?" nointeract
-    n "¿Sigues prefiriendo el [persistent.jn_player_favourite_season]?" nointeract
+    n "¿Sigues prefiriendo [persistent.jn_player_favourite_season]?" nointeract
 
 # game/scripttopics.rpy:2286
 translate spanish talk_favourite_season_ff2b94b8:
@@ -158,7 +158,7 @@ translate spanish talk_favourite_season_f43d435e:
 translate spanish talk_favourite_season_410a638f:
 
     # n 3tsgbg "Oh?{w=0.2} Changed our mind,{w=0.1} have we?"
-    n 3tsgbg "¿Ah?{w=0.2} ¿Hemos cambiado de idea,{w=0.1} ¿eh?"
+    n 3tsgbg "¿Ah?{w=0.2} ¿Hemos cambiado de idea,{w=0.1} eh?"
 
 # game/scripttopics.rpy:2297
 translate spanish talk_favourite_season_b7cc4dbf:
@@ -296,7 +296,7 @@ translate spanish talk_favourite_season_608fa905:
 translate spanish talk_favourite_season_0e8d2396:
 
     # n 4usqsm "Oh?{w=0.2} You've taken the {i}fall{/i} for Autumn,{w=0.1} have you?"
-    n 4usqsm "¿Así que has caído ante el otoño,{w=0.1} ¿eh?"
+    n 4usqsm "¿Así que has caído ante el otoño,{w=0.1} eh?"
 
 # game/scripttopics.rpy:2351
 translate spanish talk_favourite_season_bd6be3fd:
@@ -500,7 +500,7 @@ translate spanish talk_time_management_879132b5:
 translate spanish talk_time_management_c6f44e20:
 
     # n 1uchsm "Personally,{w=0.1} I find a 50/10 split works best for me."
-    n 1uchsm "A mí,{w=0.1} lo que mejor me va es repartirlo en 50 minutos y 10 de descanso."
+    n 1uchsm "A mí,{w=0.1} lo que mejor me va es repartirlo en 50 minutos de trabajo y 10 de descanso."
 
 # game/scripttopics.rpy:2463
 translate spanish talk_time_management_70983f95:
@@ -2750,7 +2750,7 @@ translate spanish talk_sustainable_fashion_01fd11f1:
 translate spanish talk_sustainable_fashion_0a520d84:
 
     # n 3unmpu "Just spare a thought for the environment,{w=0.1} would you?"
-    n 3unmpu "piensa un poco en el medio ambiente,{w=0.1} ¿vale?"
+    n 3unmpu " piensa un poco en el medio ambiente,{w=0.1} ¿vale?"
 
 # game/scripttopics.rpy:3212
 translate spanish talk_sustainable_fashion_2afb2887:
@@ -3044,7 +3044,7 @@ translate spanish talk_give_nickname_ef751a2e:
 translate spanish talk_give_nickname_61cbab7f:
 
     # extend 2fnman " Why would you do that?{w=0.1} Are you {i}trying{/i} to get on my nerves?!"
-    extend 2fnman "  ¿Por qué has hecho eso?{w=0.1} ¡¿Intentas sacarme de quicio?!"
+    extend 2fnman " ¿Por qué has hecho eso?{w=0.1} ¡¿Intentas sacarme de quicio?!"
 
 # game/scripttopics.rpy:3325
 translate spanish talk_give_nickname_870403b3_1:

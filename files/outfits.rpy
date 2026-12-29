@@ -40,7 +40,7 @@ translate spanish outfits_wear_outfit_30d9787d:
 translate spanish outfits_wear_outfit_a8631647:
 
     # extend 4tnmbo " You wanna see another outfit,{w=0.2} [player]?"
-    extend 4tnmbo " ¿Quieres ver otro conjunto, [player]?"
+    extend 4tnmbo " ¿Quieres ver otro conjunto,{w=0.2} [player]?"
 
 # game/outfits.rpy:2315
 translate spanish outfits_wear_outfit_10297cdb:
@@ -52,7 +52,7 @@ translate spanish outfits_wear_outfit_10297cdb:
 translate spanish outfits_wear_outfit_2fba3d9d:
 
     # extend 4clrss " You wanna see me try something else on,{w=0.2} [player]?"
-    extend 4clrss " ¿Quieres verme probar otra cosa, [player]?"
+    extend 4clrss " ¿Quieres verme probar otra cosa,{w=0.2} [player]?"
 
 # game/outfits.rpy:2319
 translate spanish outfits_wear_outfit_b72a7296:
@@ -76,7 +76,7 @@ translate spanish outfits_wear_outfit_3978ee82:
 translate spanish outfits_wear_outfit_e6dce304:
 
     # extend 1unmbgl " What did you wanna see,{w=0.2} [chosen_descriptor]?"
-    extend 1unmbgl " ¿Qué querías ver, [chosen_descriptor]?"
+    extend 1unmbgl " ¿Qué querías ver,{w=0.2} [chosen_descriptor]?"
 
 # game/outfits.rpy:2328
 translate spanish outfits_wear_outfit_9f419c90:
@@ -88,7 +88,7 @@ translate spanish outfits_wear_outfit_9f419c90:
 translate spanish outfits_wear_outfit_3d904c7e:
 
     # extend 1tnmss " What are you thinking,{w=0.2} [player]?"
-    extend 1tnmss " ¿En qué estás pensando, [player]?"
+    extend 1tnmss " ¿En qué estás pensando,{w=0.2} [player]?"
 
 # game/outfits.rpy:2332
 translate spanish outfits_wear_outfit_71dc8364:
@@ -598,7 +598,7 @@ translate spanish outfits_remove_outfit_61d16b71:
 translate spanish outfits_remove_outfit_ad875a33:
 
     # extend 5knmpu " [player]?"
-    extend 5knmpu " [player]?"
+    extend 5knmpu " ¿[player]?"
 
 # game/outfits.rpy:2621
 translate spanish outfits_remove_outfit_788fae61:
@@ -616,7 +616,7 @@ translate spanish outfits_remove_outfit_f86c0f8e:
 translate spanish outfits_remove_outfit_e513f653:
 
     # extend 5ksrcasbr "Sorry."
-    extend 5ksrcasbr " Lo siento."
+    extend 5ksrcasbr "Lo siento."
 
 # game/outfits.rpy:2626
 translate spanish outfits_remove_outfit_3ee2713e:
@@ -1138,7 +1138,7 @@ translate spanish outfits_create_save_61d16b71:
 translate spanish outfits_create_save_ad875a33:
 
     # extend 5knmpu " [player]?"
-    extend 5knmpu " [player]?"
+    extend 5knmpu " ¿[player]?"
 
 # game/outfits.rpy:3075
 translate spanish outfits_create_save_788fae61:
@@ -1156,7 +1156,7 @@ translate spanish outfits_create_save_ef2f1ca0:
 translate spanish outfits_create_save_e513f653:
 
     # extend 5ksrcasbr "Sorry."
-    extend 5ksrcasbr " Lo siento."
+    extend 5ksrcasbr "Lo siento."
 
 # game/outfits.rpy:3082
 translate spanish outfits_create_save_a52306b1:
@@ -1228,7 +1228,7 @@ translate spanish outfits_auto_change_b96dbdb8:
 translate spanish outfits_auto_change_9373160a:
 
     # n 2flrpol "A-{w=0.1}and no peeking,{w=0.1} got it?!{w=0.75}{nw}"
-    n 2flrpol "¡Y-{w=0.1}Y nada de mirar,{w=0.1} ¿entendido?!{w=0.75}{nw}"
+    n 2flrpol "¡Y-{w=0.1}Y nada de mirar,{w=0.1} ¡¿entendido?!{w=0.75}{nw}"
 
 # game/outfits.rpy:3110
 translate spanish outfits_auto_change_66c51876:
@@ -1516,7 +1516,7 @@ translate spanish new_wearables_outfits_unlocked_aa4f8bbb:
 translate spanish new_wearables_outfits_unlocked_54155048:
 
     # n 1fcswrlsbr "I-{w=0.2}I already {i}know{/i} it's my birthday,{w=0.2} okay?!{w=0.75}{nw}"
-    n 1fcswrlsbr "¡Y-{w=0.2}Yo ya sé que es mi cumpleaños,{w=0.2} ¿vale?!{w=0.75}{nw}"
+    n 1fcswrlsbr "¡Y-{w=0.2}Yo ya sé que es mi cumpleaños,{w=0.2} ¡¿vale?!{w=0.75}{nw}"
 
 # game/outfits.rpy:3213
 translate spanish new_wearables_outfits_unlocked_0492e882:
@@ -1648,7 +1648,7 @@ translate spanish new_wearables_outfits_unlocked_80e188a4:
 translate spanish new_wearables_outfits_unlocked_c1a58f55:
 
     # n 1fbkwrf "[player_initial]-{w=0.2}[player]!"
-    n 1fbkwrf "[player_initial]-{w=0.2}[player]!"
+    n 1fbkwrf "¡[player_initial]-{w=0.2}[player]!"
 
 # game/outfits.rpy:3247
 translate spanish new_wearables_outfits_unlocked_e23e2284:

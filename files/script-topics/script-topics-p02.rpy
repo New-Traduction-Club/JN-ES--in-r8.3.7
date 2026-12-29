@@ -1023,7 +1023,7 @@ translate spanish talk_staying_active_cadba529:
 translate spanish talk_staying_active_b80e9aa1:
 
     # n 7fcsbg "I think it's just about time for a little update."
-    n 7fcsbg "Creo que ya va siendo hora de una pequeña actualización."
+    n 7fcsbg "Creo que ya va siendo hora de ponernos al día."
 
 # game/scripttopics.rpy:1317
 translate spanish talk_staying_active_cb63707d:
@@ -1101,7 +1101,7 @@ translate spanish talk_staying_active_69c0c65f:
 translate spanish talk_staying_active_0f861605:
 
     # n 7csqsm "As far as I'm concerned?"
-    n 7csqsm "¿Por mí?"
+    n 7csqsm "¿Por lo que a mí respecta?"
 
 # game/scripttopics.rpy:1330
 translate spanish talk_staying_active_52430eca:
@@ -1131,7 +1131,7 @@ translate spanish talk_staying_active_1e24810e:
 translate spanish talk_staying_active_2d5f53f3:
 
     # n 4fsqbgl "...And who could be better suited to the job than yours truly,{w=0.2} right?{w=0.75}{nw}"
-    n 4fsqbgl "¿Y quién podría ser más adecuada para el trabajo que una servidora,{w=0.2} ¿eh?{w=0.75}{nw}"
+    n 4fsqbgl "¿Y quién podría ser más adecuada para el trabajo que una servidora,{w=0.2} eh?{w=0.75}{nw}"
 
 # game/scripttopics.rpy:1338
 translate spanish talk_staying_active_55f5a747:
@@ -1329,7 +1329,7 @@ translate spanish talk_staying_active_7f1181f8:
 translate spanish talk_staying_active_8486e51f:
 
     # extend 3unmbo " But it isn't like we were {i}always{/i} stuck in this stupid clubroom or anything."
-    extend 3unmbo " Pero tampoco estábamos siempre metid[end_letter_gender]s en este estúpido club ni nada."
+    extend 3unmbo " Pero tampoco estábamos siempre metid[end_letter_gender]s en esta estúpida sala del club ni nada."
 
 # game/scripttopics.rpy:1379
 translate spanish talk_staying_active_85bf9ab1:
@@ -1401,7 +1401,7 @@ translate spanish talk_staying_active_d295b308:
 translate spanish talk_staying_active_f13a11c6:
 
     # n 4csrem "Then you could bet your lunch money that the all sports and gym lessons would.{w=0.75}{nw}"
-    n 4csrem "Entonces puedes apostar el dinero del almuerzo a que las clases de deporte y gimnasia te ponían en forma.{w=0.75}{nw}"
+    n 4csrem "Entonces seguro que las clases de deporte y gimnasia sí te ponían en forma.{w=0.75}{nw}"
 
 # game/scripttopics.rpy:1391
 translate spanish talk_staying_active_77534e83:
@@ -1653,7 +1653,7 @@ translate spanish talk_staying_active_d3a52d61:
 translate spanish talk_staying_active_1d9e0b71:
 
     # n 3fchgn "We'll make an active-living pro out of you in no time!"
-    n 3fchgn "¡Te convertiré en un[end_letter_gender] profesional de la vida activa en un santiamén!"
+    n 3fchgn "¡Te pondré en forma como un[end_letter_gender] profesional en un santiamén!"
 
 # game/scripttopics.rpy:1457
 translate spanish talk_staying_active_844611a9:
@@ -3459,7 +3459,7 @@ translate spanish talk_weather_setup_manual_coords_24e4e546:
 translate spanish talk_weather_setup_manual_coords_fb6671e8:
 
     # n 4nnmaj "Your overall latitude would be [player_latitude],{w=0.1} and your overall longitude would be [player_longitude]."
-    n 4nnmaj "Tu latitud completa sería [player_latitude],{w=0.1} y tu longitud completa [player_longitude]."
+    n 4nnmaj "La latitud quedaría en [player_latitude],{w=0.1} y la longitud en [player_longitude]."
 
 # game/scripttopics.rpy:2092
 translate spanish talk_weather_setup_manual_coords_f427c4a8:

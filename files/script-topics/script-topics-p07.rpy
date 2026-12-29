@@ -15,7 +15,7 @@ translate spanish talk_thoughts_on_dan_salvato_d06b8fe3:
 translate spanish talk_thoughts_on_dan_salvato_36e7a492:
 
     # extend 4fchwr " Any idea what he's responsible for?!"
-    extend 4fchwr " ¡¿Era consciente de todo aquello de lo que era responsable?!"
+    extend 4fchwr " ¡¿Era consciente de todo lo que ha provocado?!"
 
 # game/scripttopics.rpy:7404
 translate spanish talk_thoughts_on_dan_salvato_505701a2:
@@ -243,7 +243,7 @@ translate spanish talk_custom_outfits_unlock_30283f0c:
 translate spanish talk_custom_outfits_unlock_0fba184e:
 
     # n 4uskeml "I've...{w=0.5}{nw}"
-    n 4uskeml "Me...{w=0.5}{nw}"
+    n 4uskeml "Yo...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:7462
 translate spanish talk_custom_outfits_unlock_e1d68dc7:
@@ -723,7 +723,7 @@ translate spanish talk_maintaining_proper_hygiene_0e1591a1:
 translate spanish talk_maintaining_proper_hygiene_25c84be9:
 
     # n 1ulraj "You gotta make sure you keep your skin clean up there.{w=0.5}{nw}"
-    n 1ulraj "Tienes que mantenerte limpi[end_letter_gender] de ahí arriba.{w=0.5}{nw}"
+    n 1ulraj "Ahí arriba tienes que estar limpi[end_letter_gender] también.{w=0.5}{nw}"
 
 # game/scripttopics.rpy:7581
 translate spanish talk_maintaining_proper_hygiene_f73fa058:
@@ -885,7 +885,7 @@ translate spanish talk_maintaining_proper_hygiene_610ffe12:
 translate spanish talk_maintaining_proper_hygiene_fee93908:
 
     # extend 3fsqpu " Now those are something you {i}really{/i} don't wanna skip out on,{w=0.1} [player]."
-    extend 3fsqpu " Con eso sí que no puedes pasar,{w=0.1} [player]."
+    extend 3fsqpu " Eso sí que no te lo puedes saltar,{w=0.1} [player]."
 
 # game/scripttopics.rpy:7620
 translate spanish talk_maintaining_proper_hygiene_3cc6361e:
@@ -1503,7 +1503,7 @@ translate spanish talk_feelings_about_yuri_ee5813c8:
 translate spanish talk_feelings_about_yuri_2d25428f:
 
     # n 1kwmpu "...{w=0.5}Do you even know how much that meant to me?"
-    n 1kwmpu "{w=0.5}¿Sabes lo que eso significó para mí?"
+    n 1kwmpu "{w=0.5}¿Sabes lo importante que fue eso para mí?"
 
 # game/scripttopics.rpy:7783
 translate spanish talk_feelings_about_yuri_f15c63f1:
@@ -2391,7 +2391,7 @@ translate spanish talk_thoughts_on_tea_7d8c5c54:
 translate spanish talk_thoughts_on_tea_864038d7:
 
     # extend 3fsqbg " {i}cup of tea{/i}{w=0.5}{nw},"
-    extend 3fsqbg " tu té preferido...{w=0.5}{nw}"
+    extend 3fsqbg " lo tuyo...{w=0.5}{nw}"
 
 # game/scripttopics.rpy:8021
 translate spanish talk_thoughts_on_tea_fd240b49:
@@ -2997,7 +2997,7 @@ translate spanish talk_how_to_make_friends_774f27c0:
 translate spanish talk_how_to_make_friends_e561d3c3:
 
     # n 4uskem "B-{w=0.1}but that's not to say you gotta go all out all the time though!"
-    n 4uskem "¡P...{w=0.1} Pero eso no quiere decir que tengas que darlo todo siempre!"
+    n 4uskem "¡P-{w=0.1}Pero eso no quiere decir que tengas que darlo todo siempre!"
 
 # game/scripttopics.rpy:8174
 translate spanish talk_how_to_make_friends_d519fc50:
@@ -3027,7 +3027,7 @@ translate spanish talk_how_to_make_friends_ebdf7195:
 translate spanish talk_how_to_make_friends_a5e92686:
 
     # extend 1fchsm " You {i}know{/i} you've got a winner if they're doing their part too!"
-    extend 1fchsm "  ¡Sabes que has dado en el clavo si ellos también ponen de su parte!"
+    extend 1fchsm " ¡Sabes que has dado en el clavo si ellos también ponen de su parte!"
 
 # game/scripttopics.rpy:8179
 translate spanish talk_how_to_make_friends_45d54bf7:
@@ -3087,7 +3087,7 @@ translate spanish talk_how_to_make_friends_c4c5e921:
 translate spanish talk_how_to_make_friends_78cf9f93:
 
     # extend 4kllsf " And it took a good friend to help me realize that."
-    extend 4kllsf "  Y hizo falta un[end_letter_gender] amig[end_letter_gender] de verdad para que me diera cuenta."
+    extend 4kllsf " Y hizo falta un[end_letter_gender] amig[end_letter_gender] de verdad para que me diera cuenta."
 
 # game/scripttopics.rpy:8189
 translate spanish talk_how_to_make_friends_f57f843e:
@@ -3411,7 +3411,7 @@ translate spanish talk_impressions_of_the_other_girls_160fe9c6:
 translate spanish talk_impressions_of_the_other_girls_5850a3e0:
 
     # n 1fskeml "...E-{w=0.3}excuse me?!"
-    n 1fskeml "¡¿P...{w=0.3} Perdona?!"
+    n 1fskeml "¡¿P-{w=0.3}Perdona?!"
 
 # game/scripttopics.rpy:8292
 translate spanish talk_impressions_of_the_other_girls_a8a61708:
@@ -3867,7 +3867,7 @@ translate spanish talk_fear_of_flying_79cc0ee9_1:
 translate spanish talk_fear_of_flying_48b87b4f:
 
     # n 4uskemlesh "B-{w=0.3}but that's not to say {i}I'm{/i} afraid of flying,{w=0.5}{nw}"
-    n 4uskemlesh "P...{w=0.3} Pero eso no quiere decir que me dé miedo volar,{w=0.5}{nw}"
+    n 4uskemlesh "P-{w=0.3}Pero eso no quiere decir que me dé miedo volar,{w=0.5}{nw}"
 
 # game/scripttopics.rpy:8427
 translate spanish talk_fear_of_flying_8a09c31b:
@@ -3927,7 +3927,7 @@ translate spanish talk_fear_of_flying_070ba380:
 translate spanish talk_fear_of_flying_33cd9e65:
 
     # extend 2kslsr " not...{w=0.5} pretty."
-    extend 2kslsr " precisamente...{w=0.5} bonitos."
+    extend 2kslsr " no precisamente...{w=0.5} bonitos."
 
 # game/scripttopics.rpy:8437
 translate spanish talk_fear_of_flying_fb866632:

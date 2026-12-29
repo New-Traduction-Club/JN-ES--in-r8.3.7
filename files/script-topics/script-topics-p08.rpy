@@ -513,7 +513,7 @@ translate spanish talk_what_do_you_think_about_fanart_95418f01:
 translate spanish talk_what_do_you_think_about_fanart_18172bf8:
 
     # extend 3fcswr " and then just give them a bunch of grief over it!"
-    extend 3fcswr "  ¡y se pone a machacar a quien lo ha hecho por ello!"
+    extend 3fcswr " ¡y se pone a machacar a quien lo ha hecho por ello!"
 
 # game/scripttopics.rpy:8573
 translate spanish talk_what_do_you_think_about_fanart_8d3a597d:
@@ -537,7 +537,7 @@ translate spanish talk_what_do_you_think_about_fanart_6cb6017d:
 translate spanish talk_what_do_you_think_about_fanart_4b927f82:
 
     # extend 2fsqan " but just being a jerk because it isn't {i}exactly{/i} how {i}you{/i} want it?{w=1}{nw}"
-    extend 2fsqan " pero ¿ser un capull[end_letter_gender] solo porque no es justo como tú quieres?{w=1}{nw}"
+    extend 2fsqan " pero ¿ser un[end_letter_gender] capull[end_letter_gender] solo porque no es justo como tú quieres?{w=1}{nw}"
 
 # game/scripttopics.rpy:8577
 translate spanish talk_what_do_you_think_about_fanart_da474226:
@@ -777,7 +777,7 @@ translate spanish talk_how_to_interview_properly_01236fee:
 translate spanish talk_how_to_interview_properly_efba166c:
 
     # extend 3tsqss " duh!"
-    extend 3tsqss "  ¡normal!"
+    extend 3tsqss " ¡normal!"
 
 # game/scripttopics.rpy:8642
 translate spanish talk_how_to_interview_properly_4bec8ba8:
@@ -837,7 +837,7 @@ translate spanish talk_how_to_interview_properly_d06f0916:
 translate spanish talk_how_to_interview_properly_de990168:
 
     # extend 1nlrss " or what awards they won recently {w=0.1}-{w=0.5}{nw}"
-    extend 1nlrss "  o qué premios han ganado hace poco...{w=0.1}{w=0.5}{nw}"
+    extend 1nlrss " o qué premios han ganado hace poco...{w=0.1}{w=0.5}{nw}"
 
 # game/scripttopics.rpy:8652
 translate spanish talk_how_to_interview_properly_1c5b752c:
@@ -1335,7 +1335,7 @@ translate spanish talk_windup_bullying_dba077b2:
 translate spanish talk_windup_bullying_addd5952:
 
     # extend 2fllan " enjoying the 'wrong' thing {w=0.1}-{w=0.3}{nw}"
-    extend 2fllan "  que te guste lo 'incorrecto'...{w=0.1}{w=0.3}{nw}"
+    extend 2fllan " que te guste lo 'incorrecto'...{w=0.1}{w=0.3}{nw}"
 
 # game/scripttopics.rpy:8767
 translate spanish talk_windup_bullying_80186956:
@@ -1629,7 +1629,7 @@ translate spanish talk_player_change_name_97f4a49b:
 translate spanish talk_player_change_name_89981925:
 
     # extend 1uchgn " I'm not one to judge!"
-    extend 1uchgn " ¡Yo no soy quien para juzgar!"
+    extend 1uchgn " ¡Yo no soy quién para juzgar!"
 
 # game/scripttopics.rpy:8852
 translate spanish talk_player_change_name_38dbbe1e:
@@ -2055,7 +2055,7 @@ translate spanish talk_player_change_name_bcd0fea2:
 translate spanish talk_player_change_name_907651e4:
 
     # extend 2tnmem " who woke {i}you{/i} up on the wrong side of the bed this morning?"
-    extend 2tnmem " ¿quién te ha levantado hoy con el pie izquierdo?"
+    extend 2tnmem " ¿con qué pie te has levantado hoy?"
 
 # game/scripttopics.rpy:9002
 translate spanish talk_player_change_name_a6aca1e2:
@@ -2673,7 +2673,7 @@ translate spanish talk_players_birthday_intro_2e94b3aa:
 translate spanish talk_players_birthday_intro_98655efc:
 
     # n 2flrpo "But you can't miss something you didn't know about!"
-    n 2flrpo "¡Pero no puedes perderte algo que ni sabías!"
+    n 2flrpo "¡Pero no puedes perderte algo que ni sabías que existía!"
 
 # game/scripttopics.rpy:9198
 translate spanish talk_players_birthday_intro_d8955a0f:
@@ -3531,7 +3531,7 @@ translate spanish talk_chocolate_preference_eed33671:
 translate spanish talk_chocolate_preference_9dccb3ea:
 
     # n 2fsran "As if {i}I{/i} was the one going to {i}fancy{/i} candy stores to pick out whatever I fancied."
-    n 2fsran "Como si yo fuera de las que van a pastelerías pijas a elegir lo que se me antoje."
+    n 2fsran "Como si yo fuera de las que van a pastelerías pijas a elegir lo que se me antojara."
 
 # game/scripttopics.rpy:9587
 translate spanish talk_chocolate_preference_874e17bd:
@@ -3693,7 +3693,7 @@ translate spanish talk_chocolate_preference_4b20ad9a:
 translate spanish talk_chocolate_preference_55fee629:
 
     # extend 2fsqwrltsb " trash{w=0.75}{nw}"
-    extend 2fsqwrltsb "  y todo eso{w=0.75}{nw}"
+    extend 2fsqwrltsb " y todo eso{w=0.75}{nw}"
 
 # game/scripttopics.rpy:9623
 translate spanish talk_chocolate_preference_f6e839b1:
@@ -3927,7 +3927,7 @@ translate spanish talk_chocolate_preference_5d2d5046:
 translate spanish talk_chocolate_preference_f4299551:
 
     # extend 1ullbo " Plus with all the antioxidants and generally the least sugar..."
-    extend 1ullbo "  Además, con todos los antioxidantes y que suele llevar menos azúcar..."
+    extend 1ullbo " Además, con todos los antioxidantes y que suele llevar menos azúcar..."
 
 # game/scripttopics.rpy:9670
 translate spanish talk_chocolate_preference_9f12fba7:

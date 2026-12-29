@@ -22,7 +22,7 @@ translate spanish snap_intro_1ccd259a:
 translate spanish snap_intro_f6c20aa5:
 
     # extend 4tllca " You know,{w=0.2} on how it works?"
-    extend 4tllca " ya sabes, cómo funciona."
+    extend 4tllca " ya sabes, ¿cómo funciona?"
 
 # game/scriptsnap.rpy:249
 translate spanish snap_intro_a1db18ed:

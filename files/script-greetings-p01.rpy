@@ -440,7 +440,7 @@ translate spanish greeting_leave_return_e12c069e:
 translate spanish greeting_leave_return_edc1b926:
 
     # n 4knmwrlsbr "Where {i}were{/i} you?!{w=1}{nw}"
-    n 4knmwrlsbr "¿¡Dónde te habías metido!?{w=1}{nw}"
+    n 4knmwrlsbr "¡¿Dónde te habías metido?!{w=1}{nw}"
 
 # game/scriptgreetings.rpy:210
 translate spanish greeting_leave_return_a92817ed:
@@ -800,7 +800,7 @@ translate spanish greeting_leave_return_6c4d32f7:
 translate spanish greeting_leave_return_15d5586b:
 
     # extend 4knmeml " What the heck even {i}happened{/i}?!"
-    extend 4knmeml " ¿¡Pero qué coño ha pasado!?"
+    extend 4knmeml " ¡¿Pero qué coño ha pasado?!"
 
 # game/scriptgreetings.rpy:297
 translate spanish greeting_leave_return_1e178630:
@@ -1154,7 +1154,7 @@ translate spanish greeting_tt_warning_e5847047:
 translate spanish greeting_tt_warning_581d30ad:
 
     # n 4kcsanltsa "M...{w=0.3}my head..."
-    n 4kcsanltsa "M...{w=0.3} Mi cabeza..."
+    n 4kcsanltsa "M...{w=0.3} mi cabeza..."
 
 # game/scriptgreetings.rpy:411
 translate spanish greeting_tt_warning_3628f2e9:
@@ -1352,13 +1352,13 @@ translate spanish greeting_tt_warning_b0a26b72:
 translate spanish greeting_tt_warning_ca3c0317:
 
     # n 1fskanltsf "What did you{w=0.75}{nw}"
-    n 1fskanltsf "¿¡Qué has{w=0.75}{nw}"
+    n 1fskanltsf "¡¿Qué has{w=0.75}{nw}"
 
 # game/scriptgreetings.rpy:469
 translate spanish greeting_tt_warning_85c9bd9e:
 
     # extend 1kskscltsf " {i}DO{/i}?!"
-    extend 1kskscltsf " HECHO!?"
+    extend 1kskscltsf " HECHO?!"
 
 # game/scriptgreetings.rpy:470
 translate spanish greeting_tt_warning_bd54634b:
@@ -2498,7 +2498,7 @@ translate spanish greeting_love_plus_lovestruck_703243d9:
 translate spanish greeting_love_plus_lovestruck_41a45272:
 
     # extend 4fbkwrfess " When did you {i}get{/i} here?!"
-    extend 4fbkwrfess " ¿¡Cuándo has llegado!?"
+    extend 4fbkwrfess " ¡¿Cuándo has llegado?!"
 
 # game/scriptgreetings.rpy:887
 translate spanish greeting_love_plus_lovestruck_490488b6:
@@ -2582,7 +2582,7 @@ translate spanish greeting_love_plus_looking_for_me_56b0af00:
 translate spanish greeting_love_plus_looking_for_me_c48ca4af:
 
     # n 1kllbgl "Man,{w=0.5}{nw}"
-    n 1kllbgl "Tío,{w=0.5}{nw}"
+    n 1kllbgl "Tí[end_letter_gender],{w=0.5}{nw}"
 
 # game/scriptgreetings.rpy:920
 translate spanish greeting_love_plus_looking_for_me_bde7b41c:
@@ -3218,7 +3218,7 @@ translate spanish greeting_affectionate_enamored_in_for_some_fun_1601d23e:
 translate spanish greeting_affectionate_enamored_in_for_some_fun_ef155741:
 
     # extend 2ccssslsbr " Man...{w=1}{nw}"
-    extend 2ccssslsbr " Tío...{w=1}{nw}"
+    extend 2ccssslsbr " Tí[end_letter_gender]...{w=1}{nw}"
 
 # game/scriptgreetings.rpy:1306
 translate spanish greeting_affectionate_enamored_in_for_some_fun_c1978dd5:

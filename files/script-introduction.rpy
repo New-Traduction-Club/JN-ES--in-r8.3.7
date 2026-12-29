@@ -328,7 +328,7 @@ translate spanish introduction_collecting_thoughts_aa712652:
 translate spanish introduction_collecting_thoughts_9f120524:
 
     # extend 4kscem " I was d-...{w=0.3}{nw}"
-    extend 4kscem " Estaba b-...{w=0.3}{nw}"
+    extend 4kscem " Estaba m-...{w=0.3}{nw}"
 
 # game/scriptintroduction.rpy:281
 translate spanish introduction_collecting_thoughts_b1de0708:
@@ -700,7 +700,7 @@ translate spanish introduction_calmed_down_dc233bbb:
 translate spanish introduction_calmed_down_11573b57:
 
     # n 4fllsr "Then everything seems super obvious,{w=0.1} like...{w=1}{nw}"
-    n 4fllsr "Entonces todo parece superobvio,{w=0.1} en plan...{w=1}{nw}"
+    n 4fllsr "Entonces todo parece clarísimo,{w=0.1} en plan...{w=1}{nw}"
 
 # game/scriptintroduction.rpy:376
 translate spanish introduction_calmed_down_2c7d9dad:
